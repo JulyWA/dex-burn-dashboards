@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T12:11:10.130Z",
-  "lastWeek": "2026-11-23",
+  "generatedAt": "2026-12-07T12:11:07.923Z",
+  "lastWeek": "2026-11-30",
   "weeklyIncome": [
     {
       "week": "2024-01-01",
@@ -761,6 +761,11 @@
       "week": "2026-11-23",
       "fees": 8115039,
       "revenue": 1428078
+    },
+    {
+      "week": "2026-11-30",
+      "fees": 51601219,
+      "revenue": 13180033
     }
   ],
   "weeklyTvl": [
@@ -1371,104 +1376,108 @@
     {
       "week": "2026-11-23",
       "val": 15214601433
+    },
+    {
+      "week": "2026-11-30",
+      "val": 12253590387
     }
   ],
   "kpi": {
-    "fees": 8115039,
-    "rev": 1428078,
-    "tvl": 16271075869.32553,
-    "borrowed": 10600707381.45005,
+    "fees": 51601219,
+    "rev": 13180033,
+    "tvl": 13944592207.143665,
+    "borrowed": 8936838645.75826,
     "borrowedBasis": "total",
     "borrowedFallback": false,
-    "gho": 248194177.25718808,
+    "gho": 304373268.6417866,
     "annualBuyback": 30000000,
     "weeklyBuyback": 576923.0769230769,
-    "reserveUsd": 51165106.8364656,
-    "takeRate": 0.14714908913257713,
-    "buybackRatio": 0.34879632538439187,
-    "utilization": 0.3944921437673508,
-    "avgBorrowRate": 0.05043677038970684,
-    "avgSupplyRate": 0.01657928075864267,
-    "netMargin": 0.03385748963106417,
-    "ghoRevenue": 4278712.9577558655,
+    "reserveUsd": 46678095.95997844,
+    "takeRate": 0.15660947557174965,
+    "buybackRatio": 0.3084328456859973,
+    "utilization": 0.3905716693685199,
+    "avgBorrowRate": 0.11628983893089956,
+    "avgSupplyRate": 0.035294063857210484,
+    "netMargin": 0.08099577507368907,
+    "ghoRevenue": 3659758.8416860276,
     "ghoBorrowRate": 0.045000000000000005,
-    "topChainPct": 0.8603400577207105,
-    "onchainNetTvl": 13049109941.878275,
+    "topChainPct": 0.8544702422768572,
+    "onchainNetTvl": 10996832678.69739,
     "onchainReserveCount": 68,
-    "onchainRevenue": 38150300.07901308,
-    "onchainTakeRate": 0.1251336716287607,
+    "onchainRevenue": 32202500.66799,
+    "onchainTakeRate": 0.1269077006920858,
     "coreTeamTotalStable": 25000000,
     "coreTeamTotalAave": 75000,
-    "coreTeamStableDisbursed": 19204560.502283104,
-    "coreTeamStablePct": 0.7681824200913242,
-    "coreTeamAaveVested": 10270.59075342464,
+    "coreTeamStableDisbursed": 19493053.652968034,
+    "coreTeamStablePct": 0.7797221461187214,
+    "coreTeamAaveVested": 11867.26598173514,
     "actualBuyback30dUsd": 0,
     "actualBuybackPaused": true,
     "actualBuybackLast": "2026-04-19",
-    "umbrellaUsd": 42957836.664037,
+    "umbrellaUsd": 42142630.926626,
     "umbrellaCount": 1,
-    "buybackYield": 0.02119415789593658,
-    "buybackPayback": 47.18281353333333,
-    "earningsYield": 0.06297943466476215,
-    "earningsPayback": 15.878199055342007,
+    "buybackYield": 0.023059821771190966,
+    "buybackPayback": 43.3654696,
+    "earningsYield": 0.17808523614937272,
+    "earningsPayback": 5.615288620339246,
     "daoOpex": 50983148,
     "approvedAnnualSpend": 77615809,
-    "daoNet": 11530598.666666657,
-    "buybackCoverage": 2.6017729753031635,
-    "buybackCoveragePreCut": 4.33628829217194,
+    "daoNet": 154066687.8333333,
+    "buybackCoverage": 0.19472087329126905,
+    "buybackCoveragePreCut": 0.3245347888187818,
     "bbCumAave": 250567.73413290386,
     "bbCumCost": 45474802.188523665,
     "bbCumAvgPrice": 181.48706315236635,
-    "bbCumValue": 23065040.56279603,
-    "bbCumPnlPct": -0.49279514252363515,
+    "bbCumValue": 21364377.21497982,
+    "bbCumPnlPct": -0.5301930698585539,
     "bbCumStart": "2025-04-09",
-    "bbTrail12m": 15795395.015412033,
+    "bbTrail12m": 14795289.554946747,
     "bbLastDate": "2026-04-19",
-    "histYield": 0.011159003199511075,
-    "histPayback": 89.61373898018189,
-    "aaveLockedPct": 0.15412855591017713,
-    "aaveLockedUsd": 226063435.524575,
-    "ghoStaked": 11312139.660325862
+    "histYield": 0.011372558006341175,
+    "histPayback": 87.93096499858821,
+    "aaveLockedPct": 0.154441947778234,
+    "aaveLockedUsd": 208138324.1817704,
+    "ghoStaked": 11230372.505675446
   },
   "now": {
-    "price": 91.67,
-    "marketCap": 1415484406,
+    "price": 84.23,
+    "marketCap": 1300964088,
     "total": 16000000,
-    "circulating": 15441805.8227173,
-    "reserve": 558144.5056885087,
-    "nonCirculating": 558194.1772827003
+    "circulating": 15445825.7632675,
+    "reserve": 554174.2367324996,
+    "nonCirculating": 554174.2367324997
   },
   "dataStale": null,
   "chains": [
     {
       "chain": "Ethereum",
-      "tvl": 13144825649.55135,
-      "borrowed": 9025445287.41798
+      "tvl": 11112739619.67448,
+      "borrowed": 7568857753.74947
     },
     {
       "chain": "Base",
-      "tvl": 431581162.95613,
-      "borrowed": 311753031.94776
+      "tvl": 380218219.95751,
+      "borrowed": 274823501.12666
     },
     {
       "chain": "Arbitrum",
-      "tvl": 392879949.40558,
-      "borrowed": 290851882.29452
+      "tvl": 349986459.92164,
+      "borrowed": 250872889.8943
     },
     {
       "chain": "Plasma",
-      "tvl": 332586383.68449,
-      "borrowed": 415443000.43503
+      "tvl": 299191779.70168,
+      "borrowed": 355145565.80512
     },
     {
       "chain": "Monad",
-      "tvl": 222889084.25045,
-      "borrowed": 176430433.62802
+      "tvl": 205041509.15426,
+      "borrowed": 168653742.94042
     },
     {
       "chain": "Avalanche",
-      "tvl": 209578785.03601,
-      "borrowed": 114138943.33753
+      "tvl": 187624971.0604,
+      "borrowed": 95158071.23755
     }
   ],
   "plan": {
@@ -1480,9 +1489,9 @@
   "spend": {
     "live": true,
     "stale": false,
-    "fetchedAt": "2026-11-30T12:11:10.105Z",
+    "fetchedAt": "2026-12-07T12:11:07.899Z",
     "revenue2025": 145090922.51619092,
-    "ytdRevenue": 91785012.83990258,
+    "ytdRevenue": 104810082.7041304,
     "approvedAnnual": 77615809,
     "serviceProviders": 50983148,
     "daoInitiatives": 26632661,
@@ -1500,15 +1509,15 @@
       "aave": 11038700,
       "eth": 980800
     },
-    "outflowYtd": 1157770002.0107062,
-    "outflow30d": 11683959.276523298,
+    "outflowYtd": 1332627971.0941722,
+    "outflow30d": 185546703.40504202,
     "yearly": [
       {
         "year": 2020,
         "revenue": 550961.8512328399,
-        "outflow": 812225.536414745,
+        "outflow": 812225.5364147449,
         "revenueByItem": {
-          "atoken_interest": 10.092618698371087,
+          "atoken_interest": 10.092618698371089,
           "borrow_interest": 6516.713540789617,
           "gho_interest": 0,
           "liquidation_fees": 0,
@@ -1520,14 +1529,14 @@
       {
         "year": 2021,
         "revenue": 14578466.774974372,
-        "outflow": 391620641.85960686,
+        "outflow": 391620641.859607,
         "revenueByItem": {
-          "atoken_interest": 155470.45393829083,
+          "atoken_interest": 155470.45393829086,
           "borrow_interest": 13658354.060084727,
           "gho_interest": 0,
           "liquidation_fees": 0,
           "svr_liquidation_fees": 0,
-          "others": 764642.2609513546
+          "others": 764642.2609513545
         },
         "nonAaveReserve": 26623040.851692162
       },
@@ -1548,11 +1557,11 @@
       {
         "year": 2023,
         "revenue": 23224337.38687901,
-        "outflow": 121789510.79116629,
+        "outflow": 121789510.7911663,
         "revenueByItem": {
-          "atoken_interest": 738476.5928814439,
+          "atoken_interest": 738476.5928814438,
           "borrow_interest": 21462683.973089557,
-          "gho_interest": 90686.83217380094,
+          "gho_interest": 90686.83217380091,
           "liquidation_fees": 318766.1132518533,
           "svr_liquidation_fees": 0,
           "others": 613723.8754823603
@@ -1562,12 +1571,12 @@
       {
         "year": 2024,
         "revenue": 91333546.69162333,
-        "outflow": 257497366.3835012,
+        "outflow": 257497366.38350123,
         "revenueByItem": {
           "atoken_interest": 1852686.6519777158,
-          "borrow_interest": 80930512.21779862,
+          "borrow_interest": 80930512.21779864,
           "gho_interest": 4272278.445496235,
-          "liquidation_fees": 2679623.0805917154,
+          "liquidation_fees": 2679623.080591715,
           "svr_liquidation_fees": 0,
           "others": 1598446.295758928
         },
@@ -1579,34 +1588,34 @@
         "outflow": 529910710.63889015,
         "revenueByItem": {
           "atoken_interest": 3094270.7786340844,
-          "borrow_interest": 107902635.25463378,
+          "borrow_interest": 107902635.25463375,
           "gho_interest": 12512953.985296825,
           "liquidation_fees": 7180626.797068618,
-          "svr_liquidation_fees": 5991435.511621184,
+          "svr_liquidation_fees": 5991435.511621182,
           "others": 8409000.188936388
         },
         "nonAaveReserve": 142605189.13796508
       },
       {
         "year": 2026,
-        "revenue": 91785012.83990258,
-        "outflow": 1157770002.0107067,
+        "revenue": 104810082.7041304,
+        "outflow": 1332627971.0941753,
         "revenueByItem": {
-          "atoken_interest": 5386038.823821602,
-          "borrow_interest": 55781323.0592298,
-          "gho_interest": 4106639.073257272,
-          "liquidation_fees": 5462925.371482784,
-          "svr_liquidation_fees": 10899595.497670928,
-          "others": 10148491.014440173
+          "atoken_interest": 5507579.560985974,
+          "borrow_interest": 56916883.690829374,
+          "gho_interest": 4189279.963155904,
+          "liquidation_fees": 12174251.095507037,
+          "svr_liquidation_fees": 15511184.303681523,
+          "others": 10510904.089970572
         },
-        "nonAaveReserve": 92241679.29855116
+        "nonAaveReserve": 96164588.11106896
       }
     ],
     "curYear": 2026,
     "ytdBreakdown": [
       {
         "label": "未分类(含回购 swap 等)",
-        "usd": 290065211.6850352
+        "usd": 297775922.28867567
       },
       {
         "label": "GSM Revenue Distribution",
@@ -1618,15 +1627,15 @@
       },
       {
         "label": "Technical",
-        "usd": 22037572.525186095
+        "usd": 22473302.152423434
       },
       {
         "label": "Safety Module",
-        "usd": 7980843.804908477
+        "usd": 8145620.329101132
       },
       {
         "label": "Umbrella",
-        "usd": 5329274.418240092
+        "usd": 5372435.140364565
       },
       {
         "label": "Uniswap v4 LP position movement",
@@ -1638,11 +1647,11 @@
       },
       {
         "label": "Risk",
-        "usd": 3434211.873213646
+        "usd": 3644016.8612235496
       },
       {
         "label": "Finance",
-        "usd": 2803622.8368986184
+        "usd": 2877657.7434599632
       },
       {
         "label": "Security",
@@ -1650,7 +1659,7 @@
       },
       {
         "label": "Merkl Rewards",
-        "usd": 2413978.9467224074
+        "usd": 2501512.3195400075
       },
       {
         "label": "Growth",
@@ -1670,7 +1679,7 @@
       },
       {
         "label": "Staking",
-        "usd": 189989.16815182214
+        "usd": 196371.59565813493
       },
       {
         "label": "Governance",
@@ -1678,7 +1687,7 @@
       },
       {
         "label": "GHO CEX",
-        "usd": 168989.78
+        "usd": 168989.77999999997
       },
       {
         "label": "Aave Robot keeper funding",
@@ -1717,7 +1726,7 @@
         "usd": 10.399156934153288
       }
     ],
-    "ytdPaymentsTotal": 551732181.5301508,
+    "ytdPaymentsTotal": 560464314.7022407,
     "ytdOneOffDonation": 39243759.696814574,
     "coreTeamAnnual": 6250000,
     "coreTeamAaveAnnual": 18750,
