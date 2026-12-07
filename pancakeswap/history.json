@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T13:10:48.575Z",
-  "lastWeek": "2026-11-23",
+  "generatedAt": "2026-12-07T13:10:53.057Z",
+  "lastWeek": "2026-11-30",
   "hasSupplyCurve": true,
   "weeklyVolume": [
     {
@@ -610,6 +610,10 @@
     {
       "week": "2026-11-23",
       "volume": 4587887656
+    },
+    {
+      "week": "2026-11-30",
+      "volume": 6457195444.98
     }
   ],
   "weeklyFees": [
@@ -1521,9 +1525,15 @@
     },
     {
       "week": "2026-11-23",
-      "fees": 2100099.02,
-      "revenue": 686060.6900000001,
-      "burnBudget": 441477.94000000006
+      "fees": 2176590.02,
+      "revenue": 710536.6900000001,
+      "burnBudget": 459070.94000000006
+    },
+    {
+      "week": "2026-11-30",
+      "fees": 2472061.73,
+      "revenue": 806591.03,
+      "burnBudget": 498549.74
     }
   ],
   "weeklySupply": [
@@ -1851,41 +1861,85 @@
       "week": "2026-11-23",
       "net": 362194939.77895534,
       "netTrend": 362194939.77895534
+    },
+    {
+      "week": "2026-11-30",
+      "net": 367727085.7714461,
+      "netTrend": 367727085.7714461
     }
   ],
   "kpi": {
-    "vol7d": 4587887656,
-    "vol30d": 23632213853,
-    "fees7d": 2100099.02,
-    "fees30d": 9718105.909999998,
-    "rev7d": 686060.6900000001,
-    "burnBudget7d": 441477.94000000006,
-    "burnBudget30d": 2106054.079999999,
-    "netDeflationRate": 0.04825650065961854,
-    "netChange4w": 1369304.893229905,
-    "netWeek": -293398.62469624134,
+    "vol7d": 6457195444.98,
+    "vol30d": 24559069760.98,
+    "fees7d": 2472061.73,
+    "fees30d": 9518717.179999998,
+    "rev7d": 806591.03,
+    "burnBudget7d": 498549.74,
+    "burnBudget30d": 1995846.45,
+    "netDeflationRate": null,
+    "netChange4w": -642354.0813459833,
+    "netWeek": -202418.017558578,
     "netSource": "burnstats",
+    "archiveCorrections": [
+      {
+        "week": "2026-11-09",
+        "originalNet": -10672598.010402532,
+        "originalMint": 58797376,
+        "originalBurn": 69469974.01040253,
+        "correctedNet": 147309.9867029172,
+        "mint": 69617284,
+        "burn": 69469974.01329708,
+        "startBlock": 131203504,
+        "endBlock": 132743937,
+        "basis": "相邻实际销毁区块结束状态之间；铸造/销毁完整日志与归档余额闭合"
+      },
+      {
+        "week": "2026-11-16",
+        "originalNet": 14621105.957609888,
+        "originalMint": 64127316,
+        "originalBurn": 49506210.04239011,
+        "correctedNet": 229805.95751011095,
+        "mint": 49736016,
+        "burn": 49506210.042489894,
+        "startBlock": 132743937,
+        "endBlock": 133887006,
+        "basis": "相邻实际销毁区块结束状态之间；铸造/销毁完整日志与归档余额闭合"
+      },
+      {
+        "week": "2026-11-23",
+        "originalNet": -15208352.008213973,
+        "originalMint": 45923504,
+        "originalBurn": 61131856.00821397,
+        "correctedNet": -817052.0080004333,
+        "mint": 60314804,
+        "burn": 61131856.00800043,
+        "startBlock": 133887006,
+        "endBlock": 135245230,
+        "basis": "相邻实际销毁区块结束状态之间；铸造/销毁完整日志与归档余额闭合"
+      }
+    ],
+    "archiveCorrectionConflicts": [],
     "streakMonths": 32,
     "streakAsOf": "2026-04-30",
-    "burnBudgetCake": 288547.6732026144,
-    "burnShareOfFees": 0.21021767821214452
+    "burnBudgetCake": 377689.19696969696,
+    "burnShareOfFees": 0.20167366128029496
   },
   "now": {
-    "net": 328538635.7965126,
-    "onchainNet": 334267626.8046236,
-    "circulating": 317027599.68770194,
+    "net": 328336217.77895546,
+    "onchainNet": 334067003.7970562,
+    "circulating": 317010253.49658746,
     "maxSupply": 400000000,
-    "headroom": 71461364.2034874,
-    "price": 1.53,
-    "marketCap": 485407324.2915521,
-    "rawTotalSupply": 5978996611.751051,
-    "rawDead": 5644728984.946427
+    "headroom": 71663782.22104454,
+    "price": 1.32,
+    "marketCap": 419318086.5100244,
+    "rawTotalSupply": 6036471039.751051,
+    "rawDead": 5702404035.953995
   },
   "feeSplit": {
-    "fees": 9718105.909999998,
-    "lp": 6441257.6099999985,
-    "burn": 2106054.079999999,
-    "treasury": 1170794.2200000007
+    "fees": 9518717.179999998,
+    "lp": 6350862.7799999975,
+    "burn": 1995846.45,
+    "treasury": 1172007.95
   },
   "target": {
     "annualPct": 0.04,
