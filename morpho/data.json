@@ -1,48 +1,25 @@
 {
-  "generatedAt": "2026-11-30T12:20:34.195Z",
+  "generatedAt": "2026-12-07T12:36:35.953Z",
+  "restCollection": {
+    "source": "morpho-read-rest"
+  },
   "scale": {
-    "tvl": 9539516584.138638,
-    "supplied": 6078163854.423658,
-    "borrowed": 5295840716.629455,
-    "collateral": 7375224004.979501,
-    "utilization": 0.8712895610366225,
-    "dlBorrowed": 4846975887,
+    "tvl": 8314354397.834529,
+    "supplied": null,
+    "borrowed": null,
+    "collateral": null,
+    "utilization": null,
+    "dlBorrowed": 3825538586,
     "officialSource": true,
-    "officialAsOf": null,
+    "officialAsOf": "2026-11-30",
     "officialMissingChains": null,
-    "ghost": {
-      "supplyUsd": 131115398914.01938,
-      "count": 63,
-      "top": [
-        {
-          "pair": "K/USDC",
-          "supplyUsd": 43296872825.159904
-        },
-        {
-          "pair": "PAXG/USDC",
-          "supplyUsd": 40489686461.35725
-        },
-        {
-          "pair": "sdeUSD/USDC",
-          "supplyUsd": 29253403163.912918
-        },
-        {
-          "pair": "BONDUSD/USR",
-          "supplyUsd": 5578796514.378816
-        },
-        {
-          "pair": "COPS/cbBTC",
-          "supplyUsd": 2711460432.318872
-        }
-      ],
-      "coverage": "top 1230/8200 市场，剔除 63 个幽灵市场（虚供给 $131.12B）"
-    },
+    "ghost": null,
     "fees": {
-      "total24h": 599415.62,
-      "total7d": 4457498.62,
-      "total30d": 35708780.62,
-      "total1y": 219590117.20000002,
-      "totalAllTime": 418500007.19999987,
+      "total24h": 484316,
+      "total7d": 25261519,
+      "total30d": 54286600.620000005,
+      "total1y": 241977097.20000002,
+      "totalAllTime": 443761526.19999987,
       "series": [
         [
           1707955200,
@@ -4122,7 +4099,35 @@
         ],
         [
           1795996800,
-          638078
+          669464
+        ],
+        [
+          1796083200,
+          635125
+        ],
+        [
+          1796169600,
+          624083
+        ],
+        [
+          1796256000,
+          5784372
+        ],
+        [
+          1796342400,
+          8472311
+        ],
+        [
+          1796428800,
+          8591848
+        ],
+        [
+          1796515200,
+          484316
+        ],
+        [
+          1796601600,
+          481604
         ]
       ]
     },
@@ -8212,52 +8217,80 @@
         [
           1795996800,
           0
+        ],
+        [
+          1796083200,
+          0
+        ],
+        [
+          1796169600,
+          0
+        ],
+        [
+          1796256000,
+          0
+        ],
+        [
+          1796342400,
+          0
+        ],
+        [
+          1796428800,
+          0
+        ],
+        [
+          1796515200,
+          0
+        ],
+        [
+          1796601600,
+          0
         ]
       ]
     }
   },
   "valueCapture": {
     "protocolRevenue1y": 0,
-    "potentialFeeSwitchRevenue1y": 54897529.300000004,
+    "potentialFeeSwitchRevenue1y": 60494274.300000004,
     "takeRate": 0,
     "takeRateCap": 0.25,
     "note": "revenue=$0 是 Morpho 真实口径(fee switch 关)；抽成率=revenue/fees(现0%,上限25%)；potential=fees×25%"
   },
   "token": {
-    "priceUsd": 1.54,
-    "marketCapUsd": 1089774790,
-    "fdvUsd": 1543304242,
-    "circulatingSupply": 706130884.8786016,
+    "priceUsd": 1.2,
+    "marketCapUsd": 848455794,
+    "fdvUsd": 1200070598,
+    "circulatingSupply": 707004901.2021972,
     "totalSupply": 1000000000,
-    "circulatingRate": 0.7061308848786015,
-    "volume24hUsd": 8335763,
-    "turnoverCirc": 0.0076490694008438205
+    "circulatingRate": 0.7070049012021972,
+    "volume24hUsd": 27433509,
+    "turnoverCirc": 0.03233345708049935
   },
   "unlocks": {
     "status": "ok",
     "horizonDays": 365,
-    "future12mTokens": 177743418.8588311,
-    "future12mUsd": 273724865.0425999,
+    "future12mTokens": 175678603.3131493,
+    "future12mUsd": 210814323.97577915,
     "byCategory": [
       {
         "label": "Founders",
-        "tokens": 74126027.39726035,
-        "usd": 114154082.19178094
+        "tokens": 72668493.15068501,
+        "usd": 87202191.78082201
       },
       {
         "label": "Users & Distributors",
-        "tokens": 65397989.087352306,
-        "usd": 100712903.19452256
+        "tokens": 65387575.093307346,
+        "usd": 78465090.11196882
       },
       {
         "label": "Strategic Partners",
-        "tokens": 30269699.042407095,
-        "usd": 46615336.525306925
+        "tokens": 29672831.737345576,
+        "usd": 35607398.08481469
       },
       {
         "label": "Contributors",
-        "tokens": 7949703.331811368,
-        "usd": 12242543.130989507
+        "tokens": 7949703.331811361,
+        "usd": 9539643.998173634
       }
     ],
     "nextEvents": []
@@ -8269,38 +8302,38 @@
       "Founders",
       "Strategic Partners"
     ],
-    "teamAnnualReleaseTokens": 112345429.77147882,
-    "teamAnnualReleaseUsd": 173011961.8480774,
-    "teamCoreReleaseTokens": 82075730.72907172,
-    "teamCoreReleaseUsd": 126396625.32277045,
-    "investorReleaseTokens": 30269699.042407095,
-    "investorReleaseUsd": 46615336.525306925,
-    "teamCumulativeUnlocked": 369923260.3243669,
+    "teamAnnualReleaseTokens": 110291028.21984196,
+    "teamAnnualReleaseUsd": 132349233.86381035,
+    "teamCoreReleaseTokens": 80618196.48249638,
+    "teamCoreReleaseUsd": 96741835.77899565,
+    "investorReleaseTokens": 29672831.737345576,
+    "investorReleaseUsd": 35607398.08481469,
+    "teamCumulativeUnlocked": 372130121.93990153,
     "byLabel": [
       {
         "label": "Contributors",
-        "cumulativeUnlocked": 47418986.76403476,
-        "future12mTokens": 7949703.331811368,
-        "future12mUsd": 12242543.130989507,
-        "progressPct": 60,
+        "cumulativeUnlocked": 47571446.82793252,
+        "future12mTokens": 7949703.331811361,
+        "future12mUsd": 9539643.998173634,
+        "progressPct": 60.2,
         "relockApplied": false,
         "finalAllocationPct": 7.9
       },
       {
         "label": "Founders",
-        "cumulativeUnlocked": 77873972.60273983,
-        "future12mTokens": 74126027.39726035,
-        "future12mUsd": 114154082.19178094,
-        "progressPct": 51.23287671232877,
+        "cumulativeUnlocked": 79331506.84931517,
+        "future12mTokens": 72668493.15068501,
+        "future12mUsd": 87202191.78082201,
+        "progressPct": 52.19178082191781,
         "relockApplied": true,
         "finalAllocationPct": 15.2
       },
       {
         "label": "Strategic Partners",
-        "cumulativeUnlocked": 244630300.9575923,
-        "future12mTokens": 30269699.042407095,
-        "future12mUsd": 46615336.525306925,
-        "progressPct": 89,
+        "cumulativeUnlocked": 245227168.26265383,
+        "future12mTokens": 29672831.737345576,
+        "future12mUsd": 35607398.08481469,
+        "progressPct": 89.2,
         "relockApplied": false,
         "finalAllocationPct": 27.5
       }
@@ -8334,114 +8367,44 @@
       "revenueNote": "商业收入(Berachain 许可费低7位数 USDC+BERA、机构合作、performance fee)经 MIP 94 全部导向 Morpho Association(法国非营利)，不进 DAO 金库、不分持币人。协议费本身=$0。",
       "budgetNote": "MIP 131 官方批准 150M MORPHO 作 Association 2026–2030 运营预算(R&D/生态/机构BD)，官方未披露年度细分。贡献者(Morpho Labs 员工)另占 7.9% 供应，MIP 80/129 年度审批。",
       "sources": "MIP 131 / MIP 94 / MIP 129 (forum.morpho.org)",
-      "budgetValueUsd": 231000000,
+      "budgetValueUsd": 180000000,
       "budgetPerYearTokens": 30000000,
-      "budgetPerYearUsd": 46200000
+      "budgetPerYearUsd": 36000000
     },
     "note": "团队年释放价值=未来12月insiders解锁×现价(可变现估算)；协议手续费贡献≈0；商业收入进Association非DAO；Association运营预算见association(MIP131官方)"
   },
   "risk": {
-    "status": "ok",
-    "marketCount": 8200,
-    "realizedBadDebtUsd": 7699289.22537044,
-    "nominalBadDebtUsd": 50554859020.41451,
-    "distressedMarkets": [
-      {
-        "pair": "K/USDC",
-        "nominalBadDebtUsd": 42210596275.423454,
-        "realizedBadDebtUsd": 0,
-        "supplyUsd": 43296872825.159904,
-        "ratioPct": 97.4910969803223
-      },
-      {
-        "pair": "BONDUSD/USR",
-        "nominalBadDebtUsd": 5492778813.543398,
-        "realizedBadDebtUsd": 0,
-        "supplyUsd": 5578796514.378816,
-        "ratioPct": 98.45813159498262
-      },
-      {
-        "pair": "wstUSR/USDC",
-        "nominalBadDebtUsd": 913443530.8591758,
-        "realizedBadDebtUsd": 0,
-        "supplyUsd": 929349426.3415283,
-        "ratioPct": 98.28849138639193
-      },
-      {
-        "pair": "xUSD/USDC",
-        "nominalBadDebtUsd": 342513786.46765983,
-        "realizedBadDebtUsd": 0,
-        "supplyUsd": 346699331.3255187,
-        "ratioPct": 98.79274504457321
-      },
-      {
-        "pair": "RLP/USDC",
-        "nominalBadDebtUsd": 304027199.16516095,
-        "realizedBadDebtUsd": 1181112.1759588283,
-        "supplyUsd": 309005328.9028287,
-        "ratioPct": 98.38898256048097
-      }
-    ],
-    "top1Pair": "cbBTC/USDC",
-    "top1Share": 0.2708766518041572,
-    "top5Share": 0.4739330197338683,
-    "warnedCount": 695,
-    "pulled": 1230,
-    "pulledSupplyUsd": 6078165819.1662,
-    "tailStatus": "ok",
-    "tailPages": {
-      "ok": 8,
-      "total": 8,
-      "pageSize": 1000,
-      "truncatedByCap": false
-    },
-    "tailOnlyCount": 230,
-    "tailRealizedUsd": 5523599.997008442,
-    "coverage": "按供给 top 1000/8200 市场 + 全量分页 8/8 页（其余市场中带坏账 230 个，已实现损失 $5.52M 已计入）；覆盖 $6.08B 真实供给，集中度已剔幽灵市场",
-    "note": "realized=真实社会化损失(headline)；nominal=名义坏账含抵押品脱锚未实现，勿当系统性损失"
+    "status": "unavailable"
   },
   "apy": {
-    "status": "ok",
-    "supplyApy": 0.042093523253499875,
-    "borrowApy": 0.0491340570961954,
-    "spread": 0.007040533842695526,
-    "spreadRatio": 0.14329233649302484,
-    "estimatedFeesAnnual": 230308501.00854516,
-    "marketsCounted": 1049,
-    "marketsTotal": 1230,
-    "capPct": 50,
-    "window": "7d均",
-    "curatorFee": 0.2512356113875742,
-    "supplyApyChangePp": -0.7562743490779088,
-    "borrowApyChangePp": -0.761527165277024,
-    "prevAt": "2026-11-23"
+    "status": "unavailable"
   },
   "periods": {
     "fees": {
-      "week": 4457498.62,
-      "month": 35521898.62,
-      "year": 219828759.20000002
+      "week": 25261519,
+      "month": 53676106.620000005,
+      "year": 242040154.20000002
     },
     "feesChange": {
-      "week": -0.5499733093453637,
-      "month": 0.4183922395663487,
-      "year": 0.3648520373268124
+      "week": 4.66719614598557,
+      "month": 1.0138688119176857,
+      "year": 0.5000377872441316
     },
     "feesCoverage": {
       "trimmedDays": 0,
       "outage": false,
-      "coveredThrough": "2026-11-30",
+      "coveredThrough": "2026-12-07",
       "lagDays": 0
     },
     "feesWeekRange": {
-      "start": 1795392000,
-      "end": 1795996800,
+      "start": 1795996800,
+      "end": 1796601600,
       "complete": true
     },
     "wow": {
-      "fees": -0.5499733093453637,
-      "tvl": 0.0029420290056521377,
-      "borrowed": -0.0006957468900477713
+      "fees": 4.66719614598557,
+      "tvl": -0.16017845264924388,
+      "borrowed": -0.20792665288820963
     }
   },
   "governance": {
@@ -8489,10 +8452,6 @@
   },
   "charts": {
     "tvlWeekly": [
-      {
-        "t": 1749427200,
-        "v": 3996635567
-      },
       {
         "t": 1750032000,
         "v": 4116515414
@@ -8799,14 +8758,14 @@
       },
       {
         "t": 1795996800,
-        "v": 9539516581
+        "v": 7963009549
+      },
+      {
+        "t": 1796601600,
+        "v": 8314354397
       }
     ],
     "feesWeekly": [
-      {
-        "t": 1748822400,
-        "v": 1752575
-      },
       {
         "t": 1749427200,
         "v": 1961005
@@ -9114,13 +9073,13 @@
       {
         "t": 1795392000,
         "v": 4457498.62
+      },
+      {
+        "t": 1795996800,
+        "v": 25261519
       }
     ],
     "borrowFlowWeekly": [
-      {
-        "t": 1748822400,
-        "v": 214072297
-      },
       {
         "t": 1749427200,
         "v": 140228840
@@ -9428,13 +9387,13 @@
       {
         "t": 1795392000,
         "v": -3359962
+      },
+      {
+        "t": 1795996800,
+        "v": -1003439032
       }
     ],
     "depositFlowWeekly": [
-      {
-        "t": 1748822400,
-        "v": 212981164
-      },
       {
         "t": 1749427200,
         "v": 67760573
@@ -9742,374 +9701,378 @@
       {
         "t": 1795392000,
         "v": 27813865
+      },
+      {
+        "t": 1795996800,
+        "v": -1518778069
       }
     ],
     "allocation": [
       {
         "label": "Founders",
-        "pct": 13.054743208094358,
+        "pct": 13.2214313368577,
         "finalPct": 15.2
       },
       {
         "label": "Merkl Campaigns",
-        "pct": 1.4334643380432466,
+        "pct": 1.4357128719973495,
         "finalPct": 0.9
       },
       {
         "label": "Market Makers",
-        "pct": 1.6093378905559588,
+        "pct": 1.5999411315219412,
         "finalPct": 1
       },
       {
         "label": "URD Rewards",
-        "pct": 4.07490904229885,
+        "pct": 4.0511205147319975,
         "finalPct": 2.4
       },
       {
         "label": "Strategic Partners",
-        "pct": 41.00966796970426,
+        "pct": 40.86969094479914,
         "finalPct": 27.5
       },
       {
         "label": "Contributors",
-        "pct": 7.9492887636596485,
+        "pct": 7.9282827568768965,
         "finalPct": 7.9
       },
       {
         "label": "Users & Distributors",
-        "pct": 30.86858878764368,
+        "pct": 30.89382044321498,
         "finalPct": 45.2
       }
     ],
     "supplyBreakdown": {
-      "circulating": 706130884.8786016,
-      "locked": 293869115.12139845,
+      "circulating": 707004901.2021972,
+      "locked": 292995098.7978028,
       "total": 1000000000
     },
     "unlockTimeline": [
       {
-        "t": 1732969234,
-        "total": 266512203.93702024,
-        "team": 195283654.17448482
+        "t": 1733574995,
+        "total": 270203858.39599055,
+        "team": 196908706.83097517
       },
       {
-        "t": 1735599034,
-        "total": 281521055.4800391,
-        "team": 202248165.55944353
+        "t": 1736204795,
+        "total": 285379936.26324457,
+        "team": 203873218.2159339
       },
       {
-        "t": 1738228834,
-        "total": 297147797.87439895,
-        "team": 209444827.32390082
+        "t": 1738834595,
+        "total": 300548585.36398226,
+        "team": 211069879.9803912
       },
       {
-        "t": 1740858634,
-        "total": 310923585.20756495,
-        "team": 216409338.7088595
+        "t": 1741464395,
+        "total": 313933970.38813007,
+        "team": 218034391.36534986
       },
       {
-        "t": 1743488434,
-        "total": 324801450.2706592,
-        "team": 223606000.4733168
+        "t": 1744094195,
+        "total": 327827273.22669566,
+        "team": 225231053.1298071
       },
       {
-        "t": 1746118234,
-        "total": 337918594.30691457,
-        "team": 230570511.8582754
+        "t": 1746723995,
+        "total": 341001338.8756434,
+        "team": 232195564.5147658
       },
       {
-        "t": 1748748034,
-        "total": 351528301.34386075,
-        "team": 237767173.62273282
+        "t": 1749353795,
+        "total": 354561663.4245564,
+        "team": 239392226.27922314
       },
       {
-        "t": 1751377834,
-        "total": 364533377.09537077,
-        "team": 244731685.00769156
+        "t": 1751983595,
+        "total": 367582022.23522437,
+        "team": 246356737.66418192
       },
       {
-        "t": 1754007634,
-        "total": 375701534.63051665,
-        "team": 249403902.32770443
+        "t": 1754613395,
+        "total": 377538069.56077266,
+        "team": 249556362.39160222
       },
       {
-        "t": 1756637434,
-        "total": 383167629.9568579,
-        "team": 250057302.601552
+        "t": 1757243195,
+        "total": 384901094.334148,
+        "team": 250209762.66544977
       },
       {
-        "t": 1759267234,
-        "total": 390463331.2100549,
-        "team": 250710702.87539956
+        "t": 1759872995,
+        "total": 392105183.46485347,
+        "team": 250863162.93929732
       },
       {
-        "t": 1761897034,
-        "total": 397906596.24448633,
-        "team": 251385883.15837538
+        "t": 1762502795,
+        "total": 399534321.8369942,
+        "team": 251538343.22227314
       },
       {
-        "t": 1764526834,
-        "total": 409642850.8988744,
-        "team": 254851190.37148798
+        "t": 1765132595,
+        "total": 413319119.7895926,
+        "team": 257058051.98702264
       },
       {
-        "t": 1767156634,
-        "total": 426022373.6951132,
-        "team": 264624434.6688558
+        "t": 1767762395,
+        "total": 429685485.9273267,
+        "team": 266831296.28439045
       },
       {
-        "t": 1769786434,
-        "total": 441998748.00512487,
-        "team": 274082413.02114725
+        "t": 1770392195,
+        "total": 445617351.20904046,
+        "team": 276289274.6366819
       },
       {
-        "t": 1772416234,
-        "total": 458461542.3566151,
-        "team": 283855657.31851506
+        "t": 1773021995,
+        "total": 462030092.5188583,
+        "team": 286062518.9340497
       },
       {
-        "t": 1775046034,
-        "total": 473735323.4478977,
-        "team": 293313635.6708065
+        "t": 1775651795,
+        "total": 477256635.42898667,
+        "team": 295520497.2863412
       },
       {
-        "t": 1777675834,
-        "total": 488900630.13354766,
-        "team": 302771614.02309793
+        "t": 1778281595,
+        "total": 492391637.24602747,
+        "team": 304978475.63863266
       },
       {
-        "t": 1780305634,
-        "total": 504326400.80877376,
-        "team": 312544858.3204658
+        "t": 1780911395,
+        "total": 507780883.50444394,
+        "team": 314751719.9360004
       },
       {
-        "t": 1782935434,
-        "total": 519246543.19435984,
-        "team": 322002836.67275715
+        "t": 1783541195,
+        "total": 522727883.52325326,
+        "team": 324209698.2882918
       },
       {
-        "t": 1785565234,
-        "total": 534742227.72286934,
-        "team": 331776080.97012496
+        "t": 1786170995,
+        "total": 538236288.2118627,
+        "team": 333982942.5856596
       },
       {
-        "t": 1788195034,
-        "total": 549857417.1185484,
-        "team": 341234059.3224163
+        "t": 1788800795,
+        "total": 553346289.866255,
+        "team": 343440920.93795097
       },
       {
-        "t": 1790824834,
-        "total": 565398462.7514739,
-        "team": 351007303.6197841
+        "t": 1791430595,
+        "total": 568892721.2806742,
+        "team": 353214165.2353187
       },
       {
-        "t": 1793454634,
-        "total": 580452123.447362,
-        "team": 360465281.97207546
+        "t": 1794060395,
+        "total": 583943522.0023136,
+        "team": 362672143.5876101
       },
       {
-        "t": 1796084434,
-        "total": 597013047.5891062,
-        "team": 370238526.2694433
+        "t": 1796690195,
+        "total": 600516486.477956,
+        "team": 372445387.88497794
       },
       {
-        "t": 1798714234,
-        "total": 611846203.1266594,
-        "team": 379696504.6217346
+        "t": 1799319995,
+        "total": 615348786.0707932,
+        "team": 381903366.2372693
       },
       {
-        "t": 1801344034,
-        "total": 626679358.6642126,
-        "team": 389154482.97402596
+        "t": 1801949795,
+        "total": 630181085.6636304,
+        "team": 391361344.5895606
       },
       {
-        "t": 1803973834,
-        "total": 642006952.7196842,
-        "team": 398927727.27139366
+        "t": 1804579595,
+        "total": 645507795.2428954,
+        "team": 401134588.8869283
       },
       {
-        "t": 1806603634,
-        "total": 656840108.2572374,
-        "team": 408385705.623685
+        "t": 1807209395,
+        "total": 660340094.8357326,
+        "team": 410592567.23921967
       },
       {
-        "t": 1809233434,
-        "total": 672167702.312709,
-        "team": 418158949.9210527
+        "t": 1809839195,
+        "total": 675666804.4149976,
+        "team": 420365811.53658736
       },
       {
-        "t": 1811863234,
-        "total": 687000857.8502622,
-        "team": 427616928.27334404
+        "t": 1812468995,
+        "total": 690499104.0078348,
+        "team": 429823789.8888787
       },
       {
-        "t": 1814493034,
-        "total": 702328451.9057338,
-        "team": 437390172.5707118
+        "t": 1815098795,
+        "total": 705825813.5870998,
+        "team": 439597034.1862464
       },
       {
-        "t": 1817122834,
-        "total": 717161607.443287,
-        "team": 446848150.92300314
+        "t": 1817728595,
+        "total": 720658113.1799369,
+        "team": 449055012.53853774
       },
       {
-        "t": 1819752634,
-        "total": 731994762.9808401,
-        "team": 456306129.2752944
+        "t": 1820358395,
+        "total": 735490412.772774,
+        "team": 458512990.8908291
       },
       {
-        "t": 1822382434,
-        "total": 747322357.0363117,
-        "team": 466079373.5726621
+        "t": 1822988195,
+        "total": 750817122.3520391,
+        "team": 468286235.1881968
       },
       {
-        "t": 1825012234,
-        "total": 762155512.5738649,
-        "team": 475537351.92495346
+        "t": 1825617995,
+        "total": 765649421.9448762,
+        "team": 477744213.5404881
       },
       {
-        "t": 1827642034,
-        "total": 774462980.5119894,
-        "team": 482290470.104974
+        "t": 1828247795,
+        "total": 775901603.8551571,
+        "team": 482442930.1688717
       },
       {
-        "t": 1830271834,
-        "total": 780491557.9710987,
-        "team": 482943870.3788215
+        "t": 1830877595,
+        "total": 781929325.3695505,
+        "team": 483096330.4427192
       },
       {
-        "t": 1832901634,
-        "total": 786721088.0121783,
-        "team": 483619050.6617972
+        "t": 1833507395,
+        "total": 788157970.9344236,
+        "team": 483771510.725695
       },
       {
-        "t": 1835531434,
-        "total": 792749665.4712877,
-        "team": 484272450.93564475
+        "t": 1836137195,
+        "total": 794185692.4488169,
+        "team": 484424910.9995425
       },
       {
-        "t": 1838161234,
-        "total": 798979195.5123672,
-        "team": 484947631.2186205
+        "t": 1838766995,
+        "total": 800414338.01369,
+        "team": 485100091.28251827
       },
       {
-        "t": 1840791034,
-        "total": 805007772.9714767,
-        "team": 485601031.492468
+        "t": 1841396795,
+        "total": 806442059.5280833,
+        "team": 485753491.5563657
       },
       {
-        "t": 1843420834,
-        "total": 811036350.4305861,
-        "team": 486254431.76631546
+        "t": 1844026595,
+        "total": 812469781.0424767,
+        "team": 486406891.83021325
       },
       {
-        "t": 1846050634,
-        "total": 817265880.4716657,
-        "team": 486929612.04929125
+        "t": 1846656395,
+        "total": 818698426.6073496,
+        "team": 487082072.113189
       },
       {
-        "t": 1848680434,
-        "total": 823294457.9307752,
-        "team": 487583012.3231388
+        "t": 1849286195,
+        "total": 824726148.121743,
+        "team": 487735472.3870365
       },
       {
-        "t": 1851310234,
-        "total": 829523987.9718547,
-        "team": 488258192.6061145
+        "t": 1851915995,
+        "total": 830954793.6866162,
+        "team": 488410652.67001224
       },
       {
-        "t": 1853940034,
-        "total": 835552565.430964,
-        "team": 488911592.879962
+        "t": 1854545795,
+        "total": 836982515.2010094,
+        "team": 489064052.94385976
       },
       {
-        "t": 1856569834,
-        "total": 841782095.4720438,
-        "team": 489586773.16293776
+        "t": 1857175595,
+        "total": 843211160.7658825,
+        "team": 489739233.2268355
       },
       {
-        "t": 1859199634,
-        "total": 847810672.931153,
-        "team": 490240173.4367853
+        "t": 1859805395,
+        "total": 849238882.2802758,
+        "team": 490392633.50068307
       },
       {
-        "t": 1861829434,
-        "total": 853839250.3902624,
-        "team": 490893573.7106328
+        "t": 1862435195,
+        "total": 855266603.7946694,
+        "team": 491046033.77453053
       },
       {
-        "t": 1864459234,
-        "total": 860068780.4313421,
-        "team": 491568753.99360853
+        "t": 1865064995,
+        "total": 861495249.3595434,
+        "team": 491721214.0575063
       },
       {
-        "t": 1867089034,
-        "total": 866097357.8904514,
-        "team": 492222154.26745605
+        "t": 1867694795,
+        "total": 867522970.8739376,
+        "team": 492374614.3313538
       },
       {
-        "t": 1869718834,
-        "total": 872326887.9315311,
-        "team": 492897334.5504318
+        "t": 1870324595,
+        "total": 873751616.4388118,
+        "team": 493049794.6143296
       },
       {
-        "t": 1872348634,
-        "total": 878355465.3906405,
-        "team": 493550734.8242793
+        "t": 1872954395,
+        "total": 879779337.9532058,
+        "team": 493703194.88817704
       },
       {
-        "t": 1874978434,
-        "total": 884584995.4317201,
-        "team": 494225915.1072551
+        "t": 1875584195,
+        "total": 886007983.5180799,
+        "team": 494378375.17115283
       },
       {
-        "t": 1877608234,
-        "total": 890613572.8908294,
-        "team": 494879315.38110256
+        "t": 1878213995,
+        "total": 892035705.0324742,
+        "team": 495031775.4450003
       },
       {
-        "t": 1880238034,
-        "total": 896843102.9319091,
-        "team": 495554495.66407835
+        "t": 1880843795,
+        "total": 898264350.5973482,
+        "team": 495706955.7279761
       },
       {
-        "t": 1882867834,
-        "total": 902871680.3910184,
-        "team": 496207895.9379258
+        "t": 1883473595,
+        "total": 904292072.1117424,
+        "team": 496360356.00182354
       },
       {
-        "t": 1885497634,
-        "total": 908900257.8501279,
-        "team": 496861296.21177334
+        "t": 1886103395,
+        "total": 910319793.6261365,
+        "team": 497013756.2756711
       },
       {
-        "t": 1888127434,
-        "total": 915129787.8912075,
-        "team": 497536476.49474907
+        "t": 1888733195,
+        "total": 916548439.1910106,
+        "team": 497688936.55864686
       }
     ],
-    "nowSec": 1796041234
+    "nowSec": 1796646995
   },
   "volume": {
     "borrow": {
-      "week": -3359962,
-      "month": -735666665,
-      "year": 1928649475
+      "week": -1003439032,
+      "month": -1946875254,
+      "year": 895458864
     },
     "deposit": {
-      "week": 27813865,
-      "month": -1495855895,
-      "year": 3532096927
+      "week": -1518778069,
+      "month": -2669225850,
+      "year": 2562431189
     },
     "note": "净流量(存量尾随窗口差分:现在 vs 7/30/365 天前),非gross借款+还款总额"
   },
   "valuation": {
     "pe": null,
-    "ps": 4.962767923692332,
-    "psFdv": 7.02811338542334,
-    "fwdPe": 19.851071694769328,
-    "fwdPeFdv": 28.11245354169336,
-    "mcapToTvl": 0.11423794700582307,
+    "ps": 3.5063475172558602,
+    "psFdv": 4.95943877286912,
+    "fwdPe": 14.025390069023441,
+    "fwdPeFdv": 19.83775509147648,
+    "mcapToTvl": 0.10204710473022176,
     "note": "revenue=$0 → 传统 PE 不适用；PS=市值/fees；Forward PE=市值/潜在fee switch收入(假设未激活)"
   },
   "insiderHoldings": {
@@ -10123,90 +10086,67 @@
         "label": "Association 运营金库",
         "address": "0x6ABfd6139c7C3CC270ee2Ce132E309F59cAaF6a2",
         "kind": "Morpho Association 运营预算金库（MIP 131 落点，链上转账验证）",
-        "balance": 76941211.94549894,
+        "balance": 76257893.74851544,
         "prevBalance": 76941211.94549894,
-        "changeTokens": 0,
-        "changeUsd": 0
+        "changeTokens": -683318.1969835013,
+        "changeUsd": -819981.8363802015
       }
     ],
     "tokenContract": "0x58d97b57bb95320f9a05dc918aef65434969c2b2",
-    "prevAt": "2026-11-23T12:20:40.149Z",
-    "totalUsd": 118489466.39606838,
-    "shareOfCirculating": 0.10896168627254807,
-    "shareOfTotal": 0.07694121194549894
+    "prevAt": "2026-11-30T12:20:34.195Z",
+    "totalUsd": 91509472.49821852,
+    "shareOfCirculating": 0.10786048812228298,
+    "shareOfTotal": 0.07625789374851544
   },
   "crossCheck": [
     {
       "metric": "价格",
       "sourceA": "CoinGecko",
-      "valueA": 1.54,
+      "valueA": 1.2,
       "sourceB": "DefiLlama",
-      "valueB": 1.5441448,
-      "deviation": 0.0026878115450350766,
+      "valueB": 1.2058432430000001,
+      "deviation": 0.004857542582627994,
       "thresholdPct": 1,
       "signFlip": false,
       "status": "ok",
       "approx": false
     },
     {
-      "metric": "净 TVL",
-      "sourceA": "DefiLlama",
-      "valueA": 9539516584.138638,
-      "sourceB": "Morpho 官方",
-      "valueB": 9170534287.5988,
-      "deviation": 0.0394421478668671,
-      "thresholdPct": 5,
-      "signFlip": false,
-      "status": "ok",
-      "approx": false
+      "metric": "净TVL余额路径对照",
+      "sourceA": "DefiLlama协议TVL",
+      "valueA": 8314354397.834529,
+      "sourceB": "REST市场库存净值",
+      "valueB": null,
+      "deviation": null,
+      "status": "missing",
+      "approx": true,
+      "independent": false,
+      "scopeOnly": true,
+      "note": "市场库存不含金库未分配资产，且未消除Morpho内部份额；与协议TVL覆盖不同，仅披露，不以金额接近判一致或差异判资损"
     },
     {
-      "metric": "手续费(年化)",
-      "sourceA": "DefiLlama",
-      "valueA": 219590117.20000002,
-      "sourceB": "Morpho 推算",
-      "valueB": 230308501.00854516,
-      "deviation": 0.04764799612510373,
-      "thresholdPct": 30,
-      "signFlip": false,
-      "status": "ok",
-      "approx": true
+      "metric": "手续费模型口径对照",
+      "sourceA": "DL近1年实际手续费",
+      "valueA": 241977097.20000002,
+      "sourceB": "REST已估值APY样本年化利息",
+      "valueB": null,
+      "deviation": null,
+      "status": "missing",
+      "approx": true,
+      "scopeOnly": true,
+      "note": "采样范围与时间口径不同，仅作参考，不判一致或异常"
     },
     {
       "metric": "借款",
-      "sourceA": "Morpho 市场级(剔幽灵)",
-      "valueA": 5295840716.629455,
-      "sourceB": "DefiLlama",
-      "valueB": 4846975887,
-      "deviation": 0.08850891170975822,
-      "thresholdPct": 10,
-      "signFlip": false,
-      "status": "ok",
-      "approx": false
-    },
-    {
-      "metric": "净恒等(协议级：供给−借款+抵押品)",
-      "sourceA": "Morpho 协议级(官方聚合)",
-      "valueA": 9170534287.59881,
-      "sourceB": "DefiLlama 净TVL",
-      "valueB": 9539516584.138638,
-      "deviation": 0.03944214786686606,
-      "thresholdPct": 5,
-      "signFlip": false,
-      "status": "ok",
-      "approx": false
-    },
-    {
-      "metric": "净值：市场级汇总 vs 协议级",
-      "sourceA": "Morpho 市场级(剔幽灵)",
-      "valueA": 8157547142.773705,
-      "sourceB": "Morpho 协议级(官方聚合)",
-      "valueB": 9170534287.59881,
-      "deviation": 0.11691855776364837,
-      "thresholdPct": 10,
-      "signFlip": false,
-      "status": "warn",
-      "approx": false
+      "sourceA": "REST账本估值",
+      "valueA": null,
+      "sourceB": "DefiLlama存储余额/排除后估值",
+      "valueB": 3825538586,
+      "deviation": null,
+      "status": "missing",
+      "approx": true,
+      "scopeOnly": true,
+      "note": "REST与DL的利息计提和市场/资产排除范围不同；仅披露，不用相同美元数证明口径一致"
     }
   ],
   "coverage": [
@@ -10217,8 +10157,8 @@
     },
     {
       "metric": "净 TVL",
-      "level": "双源精确",
-      "detail": "DefiLlama ↔ Morpho 官方"
+      "level": "余额路径参照",
+      "detail": "市场库存 vs 协议TVL覆盖不同：缺金库未分配资产/内部份额消除；只作口径披露"
     },
     {
       "metric": "总供应量",
@@ -10227,18 +10167,18 @@
     },
     {
       "metric": "资金利用率",
-      "level": "双路径",
-      "detail": "官方协议聚合 ↔ 逐市场汇总 + >100% 上界检查"
+      "level": "单源+边界",
+      "detail": "REST逐市场余额；缺价时完整比率暂缺，未提供独立协议聚合"
     },
     {
       "metric": "手续费",
-      "level": "量级互核",
-      "detail": "DefiLlama ↔ Morpho 市场推算(~25%近似)"
+      "level": "口径参照",
+      "detail": "DL近1年实际费用 vs REST前200市场7天基础APY年化模型；不判一致"
     },
     {
       "metric": "借款/供给/抵押品(绝对值)",
       "level": "单源+间接",
-      "detail": "Morpho 官方；比率(利用率)已双路径核，绝对值单独错会让比率分叉暴露"
+      "detail": "Morpho 官方；美元估值依赖报价覆盖，不能用比率证明绝对值正确"
     },
     {
       "metric": "APY/利差",
@@ -10247,8 +10187,8 @@
     },
     {
       "metric": "坏账",
-      "level": "单源+事件互证",
-      "detail": "Morpho 官方链上直读 + 坏账/TVL<2% 检查；脱锚市场经媒体/事件互证(2025-11 Stream/Elixir 爆雷)，realized $1.2M 与媒体敞口方向一致"
+      "level": "缺源",
+      "detail": "REST没有等价累计已实现/名义坏账；不填0、不沿用历史值判断本期健康"
     },
     {
       "metric": "解锁/分配",
@@ -10256,18 +10196,509 @@
       "detail": "DefiLlama emissions 专业源；分配总量已三源"
     }
   ],
+  "dataInvestigation": {
+    "observedAt": "2026-12-01T03:12:38.198Z",
+    "marketCount": 8203,
+    "marketNet": 8302353521.834442,
+    "protocolNet": 9215083059.536213,
+    "deviation": 0.10420811669127836,
+    "byChain": [
+      {
+        "chain": "X Layer",
+        "marketNet": 74585896.55340895,
+        "protocolNet": 83703490.13624185,
+        "difference": 9117593.582832903,
+        "marketCount": 37,
+        "protocolMarketCount": 37
+      },
+      {
+        "chain": "World Chain",
+        "marketNet": 24445131.621760573,
+        "protocolNet": 23707329.52647983,
+        "difference": -737802.0952807441,
+        "marketCount": 32,
+        "protocolMarketCount": 25
+      },
+      {
+        "chain": "Monad",
+        "marketNet": 140781365.02790707,
+        "protocolNet": 140937245.8521018,
+        "difference": 155880.82419472933,
+        "marketCount": 152,
+        "protocolMarketCount": 148
+      },
+      {
+        "chain": "Katana",
+        "marketNet": 13065861.87284863,
+        "protocolNet": 18204697.789237898,
+        "difference": 5138835.916389268,
+        "marketCount": 114,
+        "protocolMarketCount": 110
+      },
+      {
+        "chain": "OP Mainnet",
+        "marketNet": 2853961.7664315817,
+        "protocolNet": 2802782.5023209597,
+        "difference": -51179.264110621996,
+        "marketCount": 18,
+        "protocolMarketCount": 18
+      },
+      {
+        "chain": "Ethereum",
+        "marketNet": 3454445589.8831024,
+        "protocolNet": 4131805254.787606,
+        "difference": 677359664.9045033,
+        "marketCount": 1905,
+        "protocolMarketCount": 1847
+      },
+      {
+        "chain": "Base",
+        "marketNet": 3353622391.8805375,
+        "protocolNet": 3319744568.1974545,
+        "difference": -33877823.68308306,
+        "marketCount": 3755,
+        "protocolMarketCount": 3668
+      },
+      {
+        "chain": "Stable",
+        "marketNet": 165327441.33630857,
+        "protocolNet": 188376961.56550753,
+        "difference": 23049520.229198962,
+        "marketCount": 20,
+        "protocolMarketCount": 17
+      },
+      {
+        "chain": "Robinhood Chain",
+        "marketNet": 567664932.636555,
+        "protocolNet": 635876942.1887584,
+        "difference": 68212009.55220342,
+        "marketCount": 904,
+        "protocolMarketCount": 876
+      },
+      {
+        "chain": "Unichain",
+        "marketNet": 647898.8107603376,
+        "protocolNet": 636027.22419817,
+        "difference": -11871.58656216762,
+        "marketCount": 53,
+        "protocolMarketCount": 52
+      },
+      {
+        "chain": "Arbitrum One",
+        "marketNet": 153692005.5443249,
+        "protocolNet": 162954689.1002888,
+        "difference": 9262683.555963904,
+        "marketCount": 271,
+        "protocolMarketCount": 265
+      },
+      {
+        "chain": "HyperEVM",
+        "marketNet": 115812402.11666375,
+        "protocolNet": 111800905.67315705,
+        "difference": -4011496.443506703,
+        "marketCount": 224,
+        "protocolMarketCount": 211
+      },
+      {
+        "chain": "Arc",
+        "marketNet": 233111951.6820655,
+        "protocolNet": 317840595.9910364,
+        "difference": 84728644.30897093,
+        "marketCount": 29,
+        "protocolMarketCount": 30
+      },
+      {
+        "chain": "Polygon",
+        "marketNet": 2246187.96329886,
+        "protocolNet": 2414253.5729551474,
+        "difference": 168065.60965628736,
+        "marketCount": 662,
+        "protocolMarketCount": 642
+      },
+      {
+        "chain": "Tempo Mainnet",
+        "marketNet": 50503.138468041645,
+        "protocolNet": 74277315.42886779,
+        "difference": 74226812.29039975,
+        "marketCount": 27,
+        "protocolMarketCount": 27
+      },
+      {
+        "chain": "Alpen",
+        "marketNet": 0,
+        "protocolNet": 0,
+        "difference": 0,
+        "marketCount": 0,
+        "protocolMarketCount": 1
+      }
+    ],
+    "basis": "12月1日补查，逐链两条API路径；非原11月30日历史明细；无共同区块保证；差异尚未解释，不能当作损失或直接消除告警",
+    "aggregateEarliestRemoval": "2026-12-02",
+    "graphqlDocumentedShutdown": "2027-01-29",
+    "apiSource": "https://blue-api.morpho.org/graphql",
+    "migrationSource": "https://docs.morpho.org/developers/api/migrate-from-graphql/",
+    "restMigration": {
+      "revisedAt": "2026-12-01T04:27:30.808Z",
+      "historicalBeforeRest": {
+        "generatedAt": "2026-11-30T12:20:34.195Z",
+        "scale": {
+          "supplied": 6078163854.423658,
+          "borrowed": 5295840716.629455,
+          "collateral": 7375224004.979501,
+          "utilization": 0.8712895610366225,
+          "ghost": {
+            "supplyUsd": 131115398914.01938,
+            "count": 63,
+            "top": [
+              {
+                "pair": "K/USDC",
+                "supplyUsd": 43296872825.159904
+              },
+              {
+                "pair": "PAXG/USDC",
+                "supplyUsd": 40489686461.35725
+              },
+              {
+                "pair": "sdeUSD/USDC",
+                "supplyUsd": 29253403163.912918
+              },
+              {
+                "pair": "BONDUSD/USR",
+                "supplyUsd": 5578796514.378816
+              },
+              {
+                "pair": "COPS/cbBTC",
+                "supplyUsd": 2711460432.318872
+              }
+            ],
+            "coverage": "top 1230/8200 市场，剔除 63 个幽灵市场（虚供给 $131.12B）"
+          }
+        },
+        "risk": {
+          "status": "ok",
+          "marketCount": 8200,
+          "realizedBadDebtUsd": 7699289.22537044,
+          "nominalBadDebtUsd": 50554859020.41451,
+          "distressedMarkets": [
+            {
+              "pair": "K/USDC",
+              "nominalBadDebtUsd": 42210596275.423454,
+              "realizedBadDebtUsd": 0,
+              "supplyUsd": 43296872825.159904,
+              "ratioPct": 97.4910969803223
+            },
+            {
+              "pair": "BONDUSD/USR",
+              "nominalBadDebtUsd": 5492778813.543398,
+              "realizedBadDebtUsd": 0,
+              "supplyUsd": 5578796514.378816,
+              "ratioPct": 98.45813159498262
+            },
+            {
+              "pair": "wstUSR/USDC",
+              "nominalBadDebtUsd": 913443530.8591758,
+              "realizedBadDebtUsd": 0,
+              "supplyUsd": 929349426.3415283,
+              "ratioPct": 98.28849138639193
+            },
+            {
+              "pair": "xUSD/USDC",
+              "nominalBadDebtUsd": 342513786.46765983,
+              "realizedBadDebtUsd": 0,
+              "supplyUsd": 346699331.3255187,
+              "ratioPct": 98.79274504457321
+            },
+            {
+              "pair": "RLP/USDC",
+              "nominalBadDebtUsd": 304027199.16516095,
+              "realizedBadDebtUsd": 1181112.1759588283,
+              "supplyUsd": 309005328.9028287,
+              "ratioPct": 98.38898256048097
+            }
+          ],
+          "top1Pair": "cbBTC/USDC",
+          "top1Share": 0.2708766518041572,
+          "top5Share": 0.4739330197338683,
+          "warnedCount": 695,
+          "pulled": 1230,
+          "pulledSupplyUsd": 6078165819.1662,
+          "tailStatus": "ok",
+          "tailPages": {
+            "ok": 8,
+            "total": 8,
+            "pageSize": 1000,
+            "truncatedByCap": false
+          },
+          "tailOnlyCount": 230,
+          "tailRealizedUsd": 5523599.997008442,
+          "coverage": "按供给 top 1000/8200 市场 + 全量分页 8/8 页（其余市场中带坏账 230 个，已实现损失 $5.52M 已计入）；覆盖 $6.08B 真实供给，集中度已剔幽灵市场",
+          "note": "realized=真实社会化损失(headline)；nominal=名义坏账含抵押品脱锚未实现，勿当系统性损失"
+        },
+        "apy": {
+          "status": "ok",
+          "supplyApy": 0.042093523253499875,
+          "borrowApy": 0.0491340570961954,
+          "spread": 0.007040533842695526,
+          "spreadRatio": 0.14329233649302484,
+          "estimatedFeesAnnual": 230308501.00854516,
+          "marketsCounted": 1049,
+          "marketsTotal": 1230,
+          "capPct": 50,
+          "window": "7d均",
+          "curatorFee": 0.2512356113875742,
+          "supplyApyChangePp": -0.7562743490779088,
+          "borrowApyChangePp": -0.761527165277024,
+          "prevAt": "2026-11-23"
+        },
+        "crossCheck": [
+          {
+            "metric": "价格",
+            "sourceA": "CoinGecko",
+            "valueA": 1.54,
+            "sourceB": "DefiLlama",
+            "valueB": 1.5441448,
+            "deviation": 0.0026878115450350766,
+            "thresholdPct": 1,
+            "signFlip": false,
+            "status": "ok",
+            "approx": false
+          },
+          {
+            "metric": "净 TVL",
+            "sourceA": "DefiLlama",
+            "valueA": 9539516584.138638,
+            "sourceB": "Morpho 官方",
+            "valueB": 9170534287.5988,
+            "deviation": 0.0394421478668671,
+            "thresholdPct": 5,
+            "signFlip": false,
+            "status": "ok",
+            "approx": false
+          },
+          {
+            "metric": "手续费(年化)",
+            "sourceA": "DefiLlama",
+            "valueA": 219590117.20000002,
+            "sourceB": "Morpho 推算",
+            "valueB": 230308501.00854516,
+            "deviation": 0.04764799612510373,
+            "thresholdPct": 30,
+            "signFlip": false,
+            "status": "ok",
+            "approx": true
+          },
+          {
+            "metric": "借款",
+            "sourceA": "Morpho 市场级(剔幽灵)",
+            "valueA": 5295840716.629455,
+            "sourceB": "DefiLlama",
+            "valueB": 4846975887,
+            "deviation": 0.08850891170975822,
+            "thresholdPct": 10,
+            "signFlip": false,
+            "status": "ok",
+            "approx": false
+          },
+          {
+            "metric": "净恒等(协议级：供给−借款+抵押品)",
+            "sourceA": "Morpho 协议级(官方聚合)",
+            "valueA": 9170534287.59881,
+            "sourceB": "DefiLlama 净TVL",
+            "valueB": 9539516584.138638,
+            "deviation": 0.03944214786686606,
+            "thresholdPct": 5,
+            "signFlip": false,
+            "status": "ok",
+            "approx": false
+          },
+          {
+            "metric": "净值：市场级汇总 vs 协议级",
+            "sourceA": "Morpho 市场级(剔幽灵)",
+            "valueA": 8157547142.773705,
+            "sourceB": "Morpho 协议级(官方聚合)",
+            "valueB": 9170534287.59881,
+            "deviation": 0.11691855776364837,
+            "thresholdPct": 10,
+            "signFlip": false,
+            "status": "warn",
+            "approx": false
+          }
+        ],
+        "checks": [
+          {
+            "level": "OK",
+            "msg": "fees 序列有效覆盖到 2026-11-30（滞后 0 天）"
+          },
+          {
+            "level": "OK",
+            "msg": "资金利用率 87.1%(剔幽灵) 在合理区间(2%–100%)"
+          },
+          {
+            "level": "OK",
+            "msg": "幽灵市场剔除 63 个（虚供给 $131.12B，top: K/USDC/PAXG/USDC/sdeUSD/USDC）"
+          },
+          {
+            "level": "OK",
+            "msg": "revenue=0，与 fee switch 关闭一致"
+          },
+          {
+            "level": "OK",
+            "msg": "解锁数据 3 个团队类别就绪，maxSupply 一致"
+          },
+          {
+            "level": "OK",
+            "msg": "APY 在合理区间：供给 4.2% / 借款 4.9%"
+          },
+          {
+            "level": "OK",
+            "msg": "已实现坏账/TVL = 0.081%（健康，<2%；按供给 top 1000/8200 市场 + 全量分页 8/8 页（其余市场中带坏账 230 个，已实现损失 $5.52M 已计入）；覆盖 $6.08B 真实供给，集中度已剔幽灵市场）"
+          },
+          {
+            "level": "OK",
+            "msg": "价格 双源一致（偏差 0.27%，CoinGecko vs DefiLlama）"
+          },
+          {
+            "level": "OK",
+            "msg": "净 TVL 双源一致（偏差 3.94%，DefiLlama vs Morpho 官方）"
+          },
+          {
+            "level": "OK",
+            "msg": "手续费(年化) 量级互核(口径近似)一致（偏差 4.76%，DefiLlama vs Morpho 推算）"
+          },
+          {
+            "level": "OK",
+            "msg": "借款 双源一致（偏差 8.85%，Morpho 市场级(剔幽灵) vs DefiLlama）"
+          },
+          {
+            "level": "OK",
+            "msg": "净恒等(协议级：供给−借款+抵押品) 双源一致（偏差 3.94%，Morpho 协议级(官方聚合) vs DefiLlama 净TVL）"
+          },
+          {
+            "level": "WARN",
+            "msg": "净值：市场级汇总 vs 协议级 双源偏差 11.69% > 10%（Morpho 市场级(剔幽灵) vs Morpho 协议级(官方聚合)）"
+          },
+          {
+            "level": "INFO",
+            "msg": "名义坏账 $50555M 远超已实现 $7.70M —— 集中于脱锚 exotic 市场(K/USDC)，非真实系统性损失"
+          },
+          {
+            "level": "WARN",
+            "code": "morpho-investigation",
+            "msg": "12月1日8203市场全量补查：市场净值$8.302B vs 协议聚合$9.215B仍差10.42%；差额约74%在Ethereum，尚无共同区块/完整定价归因；保留原11月30日11.69%告警，非确认资损"
+          },
+          {
+            "level": "WARN",
+            "code": "morpho-api-retirement",
+            "msg": "Morpho旧API聚合字段最早2026-12-02移除（响应声明）；整体GraphQL文档下线日2027-01-29。已加缺字段保护，缺失即停止协议级互核并保留WARN，不补0；REST迁移仍待完成"
+          }
+        ],
+        "coverage": [
+          {
+            "metric": "价格",
+            "level": "双源精确",
+            "detail": "CoinGecko ↔ DefiLlama"
+          },
+          {
+            "metric": "净 TVL",
+            "level": "双源精确",
+            "detail": "DefiLlama ↔ Morpho 官方"
+          },
+          {
+            "metric": "总供应量",
+            "level": "三源",
+            "detail": "CoinGecko ↔ emissions ↔ 配置"
+          },
+          {
+            "metric": "资金利用率",
+            "level": "双路径",
+            "detail": "官方协议聚合 ↔ 逐市场汇总 + >100% 上界检查"
+          },
+          {
+            "metric": "手续费",
+            "level": "量级互核",
+            "detail": "DefiLlama ↔ Morpho 市场推算(~25%近似)"
+          },
+          {
+            "metric": "借款/供给/抵押品(绝对值)",
+            "level": "单源+间接",
+            "detail": "Morpho 官方；比率(利用率)已双路径核，绝对值单独错会让比率分叉暴露"
+          },
+          {
+            "metric": "APY/利差",
+            "level": "单源+边界检查",
+            "detail": "Morpho 官方；0–30% 合理性检查兜底数量级错误"
+          },
+          {
+            "metric": "坏账",
+            "level": "单源+事件互证",
+            "detail": "Morpho 官方链上直读 + 坏账/TVL<2% 检查；脱锚市场经媒体/事件互证(2025-11 Stream/Elixir 爆雷)，realized $1.2M 与媒体敞口方向一致"
+          },
+          {
+            "metric": "解锁/分配",
+            "level": "单源",
+            "detail": "DefiLlama emissions 专业源；分配总量已三源"
+          }
+        ]
+      },
+      "ghostNetExcludedUsd": 284688.26,
+      "oldGapUsd": 912729537.702,
+      "scope": "历史原值留档；REST补充独立标时，历史差额尚未解释"
+    },
+    "archiveAudit": {
+      "observedAt": "2026-12-01T05:10:32.948Z",
+      "block": 26532435,
+      "blockHash": "0x1ebd2cba529c4ec213f9ff18290f8834cdd05d7a358b4b21e3f8c93944b9c492",
+      "timestamp": 1796093999,
+      "independentHeaderMatches": true,
+      "tokensRead": 601,
+      "pricedTokens": 364,
+      "knownCoreCustodyUsd": 3482453243.0708733,
+      "knownMarketInventoryUsd": 3482679091.9569564,
+      "knownQuantityDifferenceUsd": -225848.8860826415,
+      "missingMarkets": [
+        "1:0x6ce3b99a54d5db5c642361a6cb0419d2b0db7fd3f85e78f6cdd0dec80d21ba19",
+        "1:0x93dcb7701a3cb2c3002f6a3b88311b2158687a08e00cdc4c28803cbae5f1aba0"
+      ],
+      "knownVaultIdleUsd": 730121339.9449811,
+      "knownInternalSharesUsd": 19184154.312077,
+      "knownScopeAdjustmentUsd": 710937185.632904,
+      "knownCombinedCustodyUsd": 4193390428.7037773,
+      "vaultsRead": 170,
+      "basis": "Ethereum同区块余额×既有采集报价；协议范围需加金库未分配资产、消除内部份额；非历史全链精确配平",
+      "source": "NodeReal archive eth_call；PublicNode独立区块头；DefiLlama公开适配器证明范围不同",
+      "residualClosed": false,
+      "wstUsr": {
+        "token": "0x1202f5c7b4b9e47a1a484e8b270be34dbbc75055",
+        "ledgerRaw": "6023455924168836546314296",
+        "custodyRaw": "0",
+        "knownLedgerUsd": 227617.48533907635,
+        "verifiedDirectCall": true,
+        "status": "待核实，非已确认资损"
+      }
+    }
+  },
   "checks": [
     {
-      "level": "OK",
-      "msg": "fees 序列有效覆盖到 2026-11-30（滞后 0 天）"
+      "level": "WARN",
+      "code": "custody-historical-unresolved",
+      "msg": "12月1日Ethereum历史子集仍待核：237币缺估值、2市场缺历史；wstUSR市场账本约6.023M枚而同块ERC20托管为0（账本估值约0.228M），须核代币升级/账本与资产范围，不能据此直接确认损失"
+    },
+    {
+      "level": "WARN",
+      "code": "legacy-net-unresolved",
+      "msg": "旧11.69%/约912.7M差额尚未全链闭合；已证实市场库存与DL协议TVL范围不同（缺金库未分配资产/未消内部份额），停止不等价阈值比较；旧GraphQL聚合仍需同期逐项核实，不确认资损"
+    },
+    {
+      "level": "WARN",
+      "msg": "REST限流，停止本轮请求并保留缺失；不绕过Retry-After"
+    },
+    {
+      "level": "WARN",
+      "msg": "Morpho 协议聚合缺字段/不可用：REST未提供独立协议级USD聚合；逐市场库存汇总仅为同源参考，不能假装独立互核；协议净值互核暂缺，不用零代替"
     },
     {
       "level": "OK",
-      "msg": "资金利用率 87.1%(剔幽灵) 在合理区间(2%–100%)"
-    },
-    {
-      "level": "OK",
-      "msg": "幽灵市场剔除 63 个（虚供给 $131.12B，top: K/USDC/PAXG/USDC/sdeUSD/USDC）"
+      "msg": "fees 序列有效覆盖到 2026-12-07（滞后 0 天）"
     },
     {
       "level": "OK",
@@ -10279,39 +10710,27 @@
     },
     {
       "level": "OK",
-      "msg": "APY 在合理区间：供给 4.2% / 借款 4.9%"
-    },
-    {
-      "level": "OK",
-      "msg": "已实现坏账/TVL = 0.081%（健康，<2%；按供给 top 1000/8200 市场 + 全量分页 8/8 页（其余市场中带坏账 230 个，已实现损失 $5.52M 已计入）；覆盖 $6.08B 真实供给，集中度已剔幽灵市场）"
-    },
-    {
-      "level": "OK",
-      "msg": "价格 双源一致（偏差 0.27%，CoinGecko vs DefiLlama）"
-    },
-    {
-      "level": "OK",
-      "msg": "净 TVL 双源一致（偏差 3.94%，DefiLlama vs Morpho 官方）"
-    },
-    {
-      "level": "OK",
-      "msg": "手续费(年化) 量级互核(口径近似)一致（偏差 4.76%，DefiLlama vs Morpho 推算）"
-    },
-    {
-      "level": "OK",
-      "msg": "借款 双源一致（偏差 8.85%，Morpho 市场级(剔幽灵) vs DefiLlama）"
-    },
-    {
-      "level": "OK",
-      "msg": "净恒等(协议级：供给−借款+抵押品) 双源一致（偏差 3.94%，Morpho 协议级(官方聚合) vs DefiLlama 净TVL）"
-    },
-    {
-      "level": "WARN",
-      "msg": "净值：市场级汇总 vs 协议级 双源偏差 11.69% > 10%（Morpho 市场级(剔幽灵) vs Morpho 协议级(官方聚合)）"
+      "msg": "价格 双源一致（偏差 0.49%，CoinGecko vs DefiLlama）"
     },
     {
       "level": "INFO",
-      "msg": "名义坏账 $50555M 远超已实现 $7.70M —— 集中于脱锚 exotic 市场(K/USDC)，非真实系统性损失"
+      "msg": "净TVL余额路径对照：市场库存不含金库未分配资产，且未消除Morpho内部份额；与协议TVL覆盖不同，仅披露，不以金额接近判一致或差异判资损"
+    },
+    {
+      "level": "INFO",
+      "msg": "手续费模型口径对照：采样范围与时间口径不同，仅作参考，不判一致或异常"
+    },
+    {
+      "level": "INFO",
+      "msg": "借款：REST与DL的利息计提和市场/资产排除范围不同；仅披露，不用相同美元数证明口径一致"
+    },
+    {
+      "level": "WARN",
+      "msg": "风险数据拉取失败: undefined —— 风险板块降级"
+    },
+    {
+      "level": "WARN",
+      "msg": "市场级聚合不可用(unavailable) —— 供给/借款/抵押/利用率沿用 2026-11-30 快照(stale)"
     }
   ]
 }

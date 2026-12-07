@@ -178,7 +178,7 @@
         <li><b>坏账：已实现 vs 名义</b>。已实现坏账 = 真实社会化损失（headline）；名义坏账含抵押品脱锚但未实现清算的部分，会被单个 exotic 死市场（如 K/USDC）灌到 $B 级，<b>不是系统性损失</b>。</li>
         <li><b>APY</b>：剔除 supply/borrow APY &gt; 50% 的异常（脱锚）市场后，按各自资产规模加权。Morpho 有 6000+ permissionless 市场，不过滤会被极端值污染。</li>
         <li><b>"交易量" = 净流量</b>：借贷协议无 DEX swap volume；净借款 / 存款流量 = 借款存量 / 净 TVL 的<b>周度差分</b>，非总额 gross（借款+还款总额）。</li>
-        <li><b>供给 / 借款 / 利用率 = 官方 API 市场级聚合·剔除幽灵市场</b>。幽灵市场 = 无抵押把供给借空的预言机异常死市场（抵押&lt;1%供给·利用率&gt;98%，如 BONDUSD/USR、K/USDC、PAXG/USDC），资金不真实存在（<span id="ghostInfo">…</span>）。官方 morphoBlues.state 聚合<b>不剔幽灵</b>（供给会虚高一倍以上）且主网 state 有故障史，故弃用。剔除后多源互核通过：<b>借款与官方数据站(data.morpho.org) Active Loans、DefiLlama 三源一致（±2%）</b>（<span id="dlCompare">…</span>）、<b>净恒等成立：未借出 + 抵押品 ≈ DefiLlama 净 TVL ≈ 官方站 TVL</b>。注意：<b>官方站 headline 的 Total Deposits 是含幽灵的全量口径，比本站供给大一倍以上</b>——差异即幽灵虚供给，对照时以 Active Loans / TVL 为准。</li>
+        <li><b>供给 / 借款 / 利用率</b>：来自REST全量市场库存。完整发现不代表完整估值；非零持仓缺价、缺精度或余额时，完整美元总数暂缺。净值按同一小时未借出资产与抵押品估值，和取价时刻分别标注。疑似异常市场不自动证明资金不存在（<span id="ghostInfo">…</span>）。历史市场/协议聚合差异仍待核实，不拿同一库存重算值冒充第二个独立来源。借款口径参照：<span id="dlCompare">…</span>。</li>
         <li><b>供给构成三态口径</b>：CoinGecko 的"流通"≈ vesting 已解锁量（实测差 ~4%），其中含 Association 金库持仓（已解锁但未进市场）——故拆三段：<b>市场流通 = CG 流通 − Association 金库</b>。<b>"未解锁"分两处存放</b>：DAO 份额（Users & Distributors 生态池 ~269M，存于 DAO 金库 0x9d03…，治理支配——MIP 131 的 150M 即从此拨，动的是 DAO 自有份额）+ 团队/投资人份额（战略伙伴 ~43M + 贡献者 ~35M，在各自 vesting 合约自动释放，DAO 无权动）。DAO 金库现持 ~392M = 未解锁 DAO 份额 ~269M + 已解锁未分发 ~123M（与图上"未解锁"346M 的 45M 差即由此构成：+123 − 77）。DAO 金库流出 = 新拨款信号，Association 金库流出 = 预算执行。</li>
         <li><b>解锁 USD</b> 按当前币价估算，价格敏感。</li>
         <li><b>颜色约定</b>：<span style="color:var(--alert)">红色</span> = 需警示/注意的异常或真负面（revenue $0 零价值捕获、坏账对币价的传导、互核偏差）；<span style="color:var(--ok)">绿色</span> = 正向/健康（利用率、环比上涨、核对通过）；<span style="color:var(--warn)">琥珀</span> = 近似/待留意（名义坏账账面虚高·别误读、手续费量级互核）。中性指标（PS/PE/估值倍数）不着色。</li>
@@ -207,7 +207,7 @@
             <li><b>① 催化剂（权重最高，决定成败）</b>：fee switch 激活提案（治理区）｜协议 revenue（现 $0，≠0 即开关开了）｜<b>收入归属 DAO 还是 Association</b>（MIP 94 先例进协会=对持币人无用，最大陷阱）。</li>
             <li><b>② 内在价值基数（开关开了值多少）</b>：年化 fees + 增长（决定潜在协议收入 = fees × 25%，实时值见"潜在收入"卡片）｜TVL / 利用率 / 市场份额（护城河）｜Forward PE。</li>
             <li><b>③ 价格（现在贵不贵）</b>：PS 6.3x、市值/TVL 0.18——对 revenue=$0 的项目是纯预期定价，不便宜。</li>
-            <li><b>④ 下行风险</b>：潜在供给（用户与分发 = 治理支配的分发池，最终占 45%、解锁进度仍低，线性释放到 2031——最大长期供给来源，但变现须经治理拨款 + 接收方卖出，节奏盯两级金库流出）｜VC 占比 + 内部人变现｜坏账（现健康）。</li>
+            <li><b>④ 下行风险</b>：潜在供给（用户与分发 = 治理支配的分发池，最终占 45%、解锁进度仍低，线性释放到 2031——最大长期供给来源，但变现须经治理拨款 + 接收方卖出，节奏盯两级金库流出）｜VC 占比 + 内部人变现｜坏账（REST缺等价累计数据，不能判健康）。</li>
             <li><b>买卖锚点</b>：<b>买点</b>=fee switch 提案出现且明确收入给 DAO；<b>警惕</b>=收入又进 Association（MIP 94 重演）、解锁洪峰、增长停滞。一句话：等治理把"好生意"变成"股东回报"的转折点——在此之前是成长/期权逻辑，非价值股逻辑。</li>
           </ul>
         </li>
@@ -240,7 +240,7 @@
           <a href="https://www.coingecko.com/en/coins/morpho" target="_blank" rel="noopener">MORPHO 行情页 ↗</a></li>
         <li><b>坏账 / APY / 市场 · Morpho 官方</b>：
           <a href="https://app.morpho.org" target="_blank" rel="noopener">Morpho App ↗</a>
-          <a href="https://blue-api.morpho.org/graphql" target="_blank" rel="noopener">GraphQL API ↗</a></li>
+          <a href="https://docs.morpho.org/api/" target="_blank" rel="noopener">Read API ↗</a></li>
         <li><b>官方 Dune 看板（docs 指定，替代已下线的 analytics 页）</b>：
           <a href="https://dune.com/morpho/multichain-activity" target="_blank" rel="noopener">多链活动 ↗</a>
           <a href="https://dune.com/morpho/morpho-credit-risk" target="_blank" rel="noopener">信用风险（核坏账）↗</a>
@@ -258,7 +258,7 @@
     <p class="disclaimer">仅供参考，非投资建议。数据可能因源口径调整而变化。</p>
   </div>
 
-  <footer>数据源：DefiLlama · CoinGecko · Morpho GraphQL · Snapshot | 口径见上方说明 | 面板由 run-weekly 生成</footer>
+  <footer>数据源：DefiLlama · CoinGecko · Morpho REST Read API · Snapshot | 口径见上方说明 | 面板由 run-weekly 生成</footer>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" integrity="sha384-9nhczxUqK87bcKHh20fSQcTGD4qq5GhayNYSYWqwBkINBhOfQLg/P5HG5lF1urn4" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
@@ -304,12 +304,12 @@ fetch("./data.json").then(r => r.json()).then(d => {
   const w = d.periods?.wow || {};
   // officialAsOf 非空 = 官方 API 部分链故障，沿用该日完整官方快照（stale），如实标注
   const staleTag = scale.officialAsOf ? ` · <span style="color:var(--warn)">⚠️沿用 ${scale.officialAsOf} 官方快照（API 缺链${scale.officialMissingChains ? "：" + scale.officialMissingChains.join("/") : ""}）</span>` : "";
-  const src = (scale.officialSource ? "官方市场级聚合·剔幽灵" : "DefiLlama") + staleTag;
+  const src = (scale.officialSource ? "REST市场库存（估值完整性见告警）" : "DefiLlama") + staleTag;
   document.getElementById("scale").innerHTML =
     card("存款人供给", fmtUsd(scale.supplied), "可借出的存款总额 · " + src) +
     card("总借款", fmtUsd(scale.borrowed), `已借出 · 资金利用率 <b style="color:var(--ok)">${fmtPct(scale.utilization)}</b>` + staleTag) +
     card("抵押品", scale.collateral != null ? fmtUsd(scale.collateral) : "n/a", "借款人存入的抵押 · " + src) +
-    card("净 TVL", fmtUsd(scale.tvl), "DefiLlama 净口径 · 净恒等互核通过：≈ 未借出供给 + 抵押品（剔幽灵后成立）" + wowInline(w.tvl));
+    card("净 TVL", fmtUsd(scale.tvl), "DefiLlama净口径；REST余额路径及缺价情况见互核，不预设通过" + wowInline(w.tvl));
 
   // 口径栏动态数字：DefiLlama vs 官方 borrowed（避免硬编码过期）
   const dlc = document.getElementById("dlCompare");
@@ -317,7 +317,7 @@ fetch("./data.json").then(r => r.json()).then(d => {
     `本站 ${fmtUsd(scale.borrowed)}${scale.officialAsOf ? `（${scale.officialAsOf} 快照）` : ""} vs DefiLlama ${fmtUsd(scale.dlBorrowed)}`;
   const gh = document.getElementById("ghostInfo");
   if (gh && scale.ghost) gh.innerHTML =
-    `本次剔除 ${scale.ghost.count} 个，虚供给 ${fmtUsd(scale.ghost.supplyUsd)}，top: ${scale.ghost.top.slice(0, 3).map((g) => g.pair).join("、")}`;
+    `本次异常候选 ${scale.ghost.count} 个（${scale.ghost.excluded === false ? "保留，未证明为虚假资金" : "历史筛选已剔除"}），供给估值 ${fmtUsd(scale.ghost.supplyUsd)}，top: ${scale.ghost.top.slice(0, 3).map((g) => g.pair).join("、")}`;
 
   document.getElementById("value").innerHTML =
     card("协议抽成率", vc.takeRate != null ? fmtPct(vc.takeRate) : "n/a", "revenue / fees · fee switch 关") +
@@ -369,14 +369,14 @@ fetch("./data.json").then(r => r.json()).then(d => {
   // 风险
   const rk = d.risk;
   if (rk && rk.status === "ok") {
-    document.getElementById("riskCallout").innerHTML =
+    document.getElementById("riskCallout").innerHTML = rk.lossCoverage === "unavailable" ? "累计已实现/名义坏账暂无等价来源，本期暂缺；不能按0或历史数判断健康。" :
       `已实现坏账（真实社会化损失）仅 <b style="color:var(--ok)">${fmtUsd(rk.realizedBadDebtUsd)}</b>；` +
       `名义坏账 <b style="color:var(--warn)">${fmtUsd(rk.nominalBadDebtUsd)}</b> 集中于抵押品脱锚的 exotic 市场，属未实现、非系统性损失。`;
     document.getElementById("risk").innerHTML =
       card("已实现坏账", fmtUsd(rk.realizedBadDebtUsd), "真实损失") +
-      card("名义坏账", fmtUsd(rk.nominalBadDebtUsd), "含脱锚市场 · 非真实损失（别当真坏账）", "caution") +
+      card("名义坏账", fmtUsd(rk.nominalBadDebtUsd), "估值风险口径；暂缺不等于0", "caution") +
       card("市场总数", fmtNum(rk.marketCount), "permissionless") +
-      card("最大市场集中度", fmtPct(rk.top1Share), rk.top1Pair + " · top5 " + fmtPct(rk.top5Share));
+      card("已估值供给子集集中度", fmtPct(rk.top1Share), rk.top1Pair + " · top5 " + fmtPct(rk.top5Share));
     document.getElementById("distressed").innerHTML = (rk.distressedMarkets || []).map(m =>
       `<li><span class="tag ALERT">脱锚</span><span>${m.pair} · 名义坏账 ${fmtUsd(m.nominalBadDebtUsd)}（占该市场供给 ${m.ratioPct.toFixed(0)}%）· 已实现 ${fmtUsd(m.realizedBadDebtUsd)}</span></li>`).join("");
   }
@@ -389,7 +389,7 @@ fetch("./data.json").then(r => r.json()).then(d => {
       const ok = x.status === "ok";
       // 精确双源 ok=绿；量级近似 ok=琥珀(提示非精确)；偏差/缺源=红
       const color = x.status === "missing" ? "var(--alert)" : (ok ? (x.approx ? "var(--warn)" : "var(--ok)") : "var(--alert)");
-      const badge = x.status === "missing" ? "缺源" : (x.approx ? (ok ? "≈ 量级一致" : "≈ 量级偏差") : (ok ? "✓ 一致" : "⚠ 偏差"));
+      const badge = x.scopeOnly ? "口径参考，不判一致" : x.status === "missing" ? "缺源" : (x.approx ? (ok ? "≈ 量级一致" : "≈ 量级偏差") : (ok ? "✓ 一致" : "⚠ 偏差"));
       return `<div class="card ${ok ? "" : "highlight"}">
         <div class="label">${x.metric} 互核 · ${x.sourceA} ↔ ${x.sourceB}${x.approx ? "（口径近似）" : ""}</div>
         <div class="val" style="font-size:18px;color:${color}">${badge}${x.deviation != null ? " " + (x.deviation * 100).toFixed(2) + "%" : ""}</div>
