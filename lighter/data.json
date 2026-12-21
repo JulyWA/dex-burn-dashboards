@@ -1,158 +1,158 @@
 {
-  "generatedAt": "2026-12-14T12:40:12.486Z",
+  "generatedAt": "2026-12-21T12:40:11.451Z",
   "volume": {
     "daily": {
-      "official": 1149927126.2933722,
-      "cgSeries": 1053548379.3667607,
-      "trades": 1657459,
-      "markets": 506
+      "official": 2025933216.3357189,
+      "cgSeries": 1641174485.7489936,
+      "trades": 2344513,
+      "markets": 997
     },
     "windows": {
-      "week": 11101181169.42,
+      "week": 12709250608.24,
       "weekRange": {
-        "start": 1796601600,
-        "end": 1797206400,
+        "start": 1797206400,
+        "end": 1797811200,
         "complete": true
       },
-      "month": 66403957257.99,
-      "year": 746256006464.3596,
+      "month": 60651711403.659996,
+      "year": 715478137041.6694,
       "yearCovered": true,
-      "allTime": 1973418327916.0603,
+      "allTime": 1986127578524.3005,
       "change": {
-        "week": -0.45011811196683466,
-        "month": 0.091963655195849,
+        "week": 0.14485570627832714,
+        "month": -0.08516300142592993,
         "year": null
       },
       "yoyAvailable": false,
-      "yoy30d": -0.7513339605366799
+      "yoy30d": -0.7492309762394466
     },
-    "seriesDays": 697,
+    "seriesDays": 704,
     "source": "official",
     "note": "日量主口径=官方 exchangeMetrics 精确日序列(2025-01-17 起)；CoinGecko 量表 30d 求和作互核；24h 头条=官方 exchangeStats"
   },
   "feesRevenue": {
     "fees": {
-      "week": 700457,
+      "week": 920692,
       "weekRange": {
-        "start": 1796601600,
-        "end": 1797206400,
+        "start": 1797206400,
+        "end": 1797811200,
         "complete": true
       },
-      "month": 5806871,
-      "year": 55081360,
+      "month": 5229236,
+      "year": 53227139,
       "yearCovered": true,
-      "allTime": 88643765,
+      "allTime": 89564457,
       "change": {
-        "week": -0.7000083942846913,
-        "month": 0.35203208627120264,
+        "week": 0.3144161597357154,
+        "month": 0.0662838087349763,
         "year": null
       },
       "yoyAvailable": false,
-      "yoy30d": -0.6371337012359849
+      "yoy30d": -0.6247319814534539
     },
     "revenue": {
-      "week": 614351,
+      "week": 700237,
       "weekRange": {
-        "start": 1796601600,
-        "end": 1797206400,
+        "start": 1797206400,
+        "end": 1797811200,
         "complete": true
       },
-      "month": 4036779,
-      "year": 41557061,
+      "month": 3712245,
+      "year": 40027389,
       "yearCovered": true,
-      "allTime": 67413972,
+      "allTime": 68114209,
       "change": {
-        "week": -0.572049034386485,
-        "month": 0.2173929957921193,
+        "week": 0.13979956083737147,
+        "month": 0.03389918310087455,
         "year": null
       },
       "yoyAvailable": false,
-      "yoy30d": -0.6917646489291958
+      "yoy30d": -0.6780199359465021
     },
     "holdersRevenue": {
-      "week": 1622647,
+      "week": 697211,
       "weekRange": {
-        "start": 1796601600,
-        "end": 1797206400,
+        "start": 1797206400,
+        "end": 1797811200,
         "complete": true
       },
-      "month": 6165998,
-      "year": 40909590,
+      "month": 5874696,
+      "year": 41606801,
       "yearCovered": true,
-      "allTime": 40909590,
+      "allTime": 41606801,
       "change": {
-        "week": -0.3657900836143212,
-        "month": 0.39261722911542124,
+        "week": -0.5703249073889761,
+        "month": 0.26196750807915814,
         "year": null
       },
       "yoyAvailable": false,
       "yoy30d": null
     },
-    "revenueShare30d": 0.6951728392106523,
-    "buybackShareOfFees30d": 1.0618451830598614,
+    "revenueShare30d": 0.709901981857388,
+    "buybackShareOfFees30d": 1.1234329450803138,
     "nonBuybackScope": {
-      "feesUsd30d": 3860120,
-      "revenueUsd30d": 905211,
-      "shareOfParentRevenue30d": 0.18316730709693868,
-      "parentFees30d": 9666991,
-      "parentRevenue30d": 4941990,
+      "feesUsd30d": 3267525,
+      "revenueUsd30d": 770715,
+      "shareOfParentRevenue30d": 0.17192100754858397,
+      "parentFees30d": 8496761,
+      "parentRevenue30d": 4482960,
       "available": true,
       "note": "父协议 lighter 减去主口径 lighter-perps 的差额=Lighter Robinhood Perps + Lighter Spot 等子协议；它们计入协议收入但 holdersRevenue 恒为 0，不回购 LIT"
     },
     "scopeNote": "口径=DefiLlama 子协议 lighter-perps（zkLighter perp DEX 本体）。Fees=maker/taker 费（散户 0 费，premium/大户付费）；Revenue=maker/taker/transfer/withdraw 费，清算费不计入（归 LLP）；HoldersRevenue=LIT 回购。⚠️ 2026-09-11 改：原用父协议 lighter，但它自 2026-07-21 起并入 Lighter Robinhood Perps、另含 Lighter Spot，这两个子协议的 holdersRevenue 恒为 0（不回购 LIT），父口径会把不回购的收入算进分母——与 README/PLAN 定的\"zkLighter perp DEX\"范围及本条口径描述（逐字对应 lighter-perps 的官方 methodology）都不符。父子差额作为附注单列，不进主口径",
     "offLedgerNote": "金库存款收益(USDC 生息)、Circle 分成(2026-02 起,平台约$9.2亿 USDC)、LLP 收益分成——均无公开可编程口径，周报如实标'不可量化'，勿用第三方年化估算硬填"
   },
-  "tvl": 668439708.3692642,
+  "tvl": 715308588.3224664,
   "burn": {
     "deadTokens": 18090720,
-    "deadValueUsd": 38352326.4,
+    "deadValueUsd": 44322264,
     "burnAnnualTokensMeasured": 9835013.241758242,
     "burnRateWindowDays": 91,
     "burnTrailing4qTokens": null,
     "burnTrailing4qDays": null,
     "buyback": {
       "source": "官方 exchangeMetrics",
-      "annualUsd": 75090232.45087026,
-      "annualTokens": 33544476.495017838,
-      "cumUsd": 41420779.23981584,
-      "lifetimeAnnualUsd": 43254311.62408968,
-      "cumTokens": 22607919.73682443,
-      "week": 1623361.0669837731,
-      "month": 6171799.927468788,
-      "weekChange": -0.36597721793305815,
-      "monthChange": 0.39220950130541876,
-      "weekTokens": 849827.20009941,
-      "inTransitTokens": 4517199.7368244305
+      "annualUsd": 71534336.96341252,
+      "annualTokens": 32858581.455984134,
+      "cumUsd": 42118741.08871848,
+      "lifetimeAnnualUsd": 43119607.952726476,
+      "cumTokens": 22908787.38103688,
+      "week": 697961.8489026461,
+      "month": 5879534.544938016,
+      "weekChange": -0.5700513809910024,
+      "monthChange": 0.26153411516215624,
+      "weekTokens": 300867.64421244996,
+      "inTransitTokens": 4818067.381036881
     },
     "phaseNote": "2026-06-30 前买回持有、之后买回即销毁；年销毁速率在归档差分出数前，以回购年化枚数为前瞻代理（100% 手续费回购→销毁）"
   },
   "staking": {
     "status": "ok",
-    "stakedTokens": 99023371.73262738,
-    "stakedUsd": 209929548.07317004,
-    "poolUsdValue": 209524839.552898,
-    "stakedShareOfCirc": 0.4269918466937907,
+    "stakedTokens": 100919591.30675738,
+    "stakedUsd": 247252998.70155558,
+    "poolUsdValue": 246964974.187966,
+    "stakedShareOfCirc": 0.4351684042430617,
     "targetApr": 0.06,
-    "estRewardAnnualTokens": 5941402.303957642,
-    "estRewardAnnualUsd": 12595772.884390201,
-    "growthAnnualTokens": -32767438.684128206,
+    "estRewardAnnualTokens": 6055175.478405442,
+    "estRewardAnnualUsd": 14835179.922093334,
+    "growthAnnualTokens": -49110694.7423282,
     "growthWindowDays": 91,
     "note": "奖励=生态储备已铸造存量释放(非新铸造,流通盘稀释项)；6%为目标值且团队可调，估算取上限口径；实际发放无公开报表"
   },
   "token": {
-    "priceUsd": 2.12,
+    "priceUsd": 2.45,
     "priceSources": {
-      "coingecko": 2.12,
-      "defillama": 2.0980938528527115
+      "coingecko": 2.45,
+      "defillama": 2.4435172524828137
     },
     "maxSupply": 1000000000,
     "totalSupplyOnchain": 1000000000,
     "circCoinGecko": 250000000,
     "circEffective": 231909280,
     "deadTokens": 18090720,
-    "mcapEffective": 491647673.6,
-    "mcapCoinGecko": 529041555,
-    "fdv": 2081647673.6000001,
+    "mcapEffective": 568177736,
+    "mcapCoinGecko": 611964677,
+    "fdv": 2405677736,
     "officialAllocation": [
       {
         "label": "S1+S2 空投",
@@ -188,23 +188,23 @@
   "unlocks": {
     "status": "ok",
     "horizonDays": 365,
-    "next12mTokens": 150193861.87977302,
-    "next12mUsd": 318410987.1851188,
+    "next12mTokens": 153479352.60839307,
+    "next12mUsd": 376024413.8905631,
     "past12mTokens": 250000000,
     "byCategory": [
       {
         "label": "Team",
         "unlockedTotal": 0,
-        "next12mTokens": 78100808.17748226,
+        "next12mTokens": 79809263.35636465,
         "past12mTokens": 0,
-        "next12mUsd": 165573713.3362624
+        "next12mUsd": 195532695.22309342
       },
       {
         "label": "Investors",
         "unlockedTotal": 0,
-        "next12mTokens": 72093053.70229077,
+        "next12mTokens": 73670089.25202842,
         "past12mTokens": 0,
-        "next12mUsd": 152837273.84885645
+        "next12mUsd": 180491718.66746965
       },
       {
         "label": "Seasons 1 and 2 Airdrop",
@@ -220,14 +220,14 @@
         "category": "insiders",
         "type": "linear",
         "tokens": 1708000,
-        "usd": 3620960
+        "usd": 4184600.0000000005
       },
       {
         "date": "2027-01-28",
         "category": "insiders",
         "type": "linear",
         "tokens": 1577000,
-        "usd": 3343240
+        "usd": 3863650.0000000005
       }
     ],
     "scheduleVerified": false,
@@ -252,22 +252,22 @@
     "unlockedTokens": 0,
     "unlockedPct": 0,
     "remainingTokens": 259827589,
-    "remainingUsd": 550834488.6800001,
+    "remainingUsd": 636577593.0500001,
     "past12mTokens": 0,
-    "next12mTokens": 78100808.17748226,
-    "next12mUsd": 165573713.3362624,
+    "next12mTokens": 79809263.35636465,
+    "next12mUsd": 195532695.22309342,
     "nextReleaseDate": "2027-01-29",
-    "daysToNextRelease": 46,
+    "daysToNextRelease": 39,
     "releaseStarted": false,
     "initialReleaseModelDate": "2027-01-29",
     "cliffEnd": "2027-01-29",
     "scheduleVerified": false,
     "scheduleBasis": "DefiLlama 数据集下一模型释放点（非官方书面确认日）；实际首笔发放可能晚于模型起息日，待官方/链上确认",
-    "daysToCliff": 46,
+    "daysToCliff": 39,
     "investor": {
       "unlockedTokens": 0,
-      "next12mTokens": 72093053.70229077,
-      "next12mUsd": 152837273.84885645
+      "next12mTokens": 73670089.25202842,
+      "next12mUsd": 180491718.66746965
     },
     "protocolFeeShare": 0,
     "offLedgerNote": "金库存款收益/Circle USDC 分成/LLP 结构收益无公开口径，不可量化（≠0）",
@@ -287,11 +287,11 @@
     "note": "Lighter 无 DAO/国库公开报表；可量化的资金流=回购销毁(链上可核)+质押奖励(估算)，其余如实标注不可得"
   },
   "risk": {
-    "openInterestUsd": 333591723.8639081,
+    "openInterestUsd": 360986568.7906373,
     "marketsCounted": 256,
-    "tvlUsd": 668439708.3692642,
-    "oiTvlRatio": 0.4990603037000055,
-    "dailyTrades": 1657459,
+    "tvlUsd": 715308588.3224664,
+    "oiTvlRatio": 0.5046585133798253,
+    "dailyTrades": 2344513,
     "events": [
       {
         "date": "2025-10-10",
@@ -317,28 +317,28 @@
     "llpNote": "LLP 无公开专属端点（数据源待评估）；坏账代理指标=OI/TVL 比值趋势 + 事件台账"
   },
   "valuation": {
-    "priceUsd": 2.12,
+    "priceUsd": 2.45,
     "circEffective": 231909280,
     "circCoinGecko": 250000000,
     "deadTokens": 18090720,
-    "mcapEffective": 491647673.6,
-    "mcapCoinGecko": 529041555,
-    "fdv": 2081647673.6000001,
-    "annualBuybackUsd": 75090232.45087026,
-    "annualHoldersRevenueUsd": 75019642.33333333,
-    "annualFeesUsd": 70650263.83333333,
-    "annualRevenueUsd": 49114144.49999999,
-    "pe": 6.5474251118036335,
-    "peTrailing1y": 11.366443139189528,
-    "buybackYield": 0.15273179653436736,
-    "psFdv": 29.464117480306747,
+    "mcapEffective": 568177736,
+    "mcapCoinGecko": 611964677,
+    "fdv": 2405677736,
+    "annualBuybackUsd": 71534336.96341252,
+    "annualHoldersRevenueUsd": 71475468,
+    "annualFeesUsd": 63622371.333333336,
+    "annualRevenueUsd": 45165647.5,
+    "pe": 7.942727368684557,
+    "peTrailing1y": 13.176783439750032,
+    "buybackYield": 0.1259013376113923,
+    "psFdv": 37.81182130725778,
     "netDeflation": {
       "burnAnnualTokens": 9835013.241758242,
       "burnBasis": "dead余额差分实测(91天窗)",
-      "stakeIssuanceAnnualTokens": 5941402.303957642,
-      "unlockNext12mTokens": 150193861.87977302,
-      "netTokens": -146300250.94197243,
-      "rateOfCirc": -0.6308512145006548,
+      "stakeIssuanceAnnualTokens": 6055175.478405442,
+      "unlockNext12mTokens": 153479352.60839307,
+      "netTokens": -149699514.84504026,
+      "rateOfCirc": -0.6455089457612057,
       "actualBurnTokens": null,
       "actualNetTokens": null,
       "actualRateOfCirc": null,
@@ -748,6 +748,10 @@
       [
         1797206400,
         11101181169.42
+      ],
+      [
+        1797811200,
+        12709250608.24
       ]
     ],
     "buybackWeekly": [
@@ -950,6 +954,10 @@
       [
         1797206400,
         1623361.0669837731
+      ],
+      [
+        1797811200,
+        697961.8489026461
       ]
     ],
     "deadDerivedSeries": [
@@ -2348,6 +2356,34 @@
       [
         1797120000,
         22607919.73682443
+      ],
+      [
+        1797206400,
+        22648024.57359682
+      ],
+      [
+        1797292800,
+        22703149.21693024
+      ],
+      [
+        1797379200,
+        22738898.88970093
+      ],
+      [
+        1797465600,
+        22787968.8321155
+      ],
+      [
+        1797552000,
+        22827809.78095065
+      ],
+      [
+        1797638400,
+        22869517.27738054
+      ],
+      [
+        1797724800,
+        22908787.38103688
       ]
     ],
     "feesWeekly": [
@@ -2598,6 +2634,10 @@
       [
         1797206400,
         700457
+      ],
+      [
+        1797811200,
+        920692
       ]
     ],
     "revenueWeekly": [
@@ -2848,6 +2888,10 @@
       [
         1797206400,
         614351
+      ],
+      [
+        1797811200,
+        700237
       ]
     ],
     "hrevWeekly": [
@@ -3098,6 +3142,10 @@
       [
         1797206400,
         1622647
+      ],
+      [
+        1797811200,
+        697211
       ]
     ],
     "unlockCumulative": {
@@ -4789,11 +4837,11 @@
     "composition": [
       {
         "label": "流通-质押中",
-        "tokens": 99023371.73262738
+        "tokens": 100919591.30675738
       },
       {
         "label": "流通-未质押",
-        "tokens": 132885908.26737262
+        "tokens": 130989688.69324262
       },
       {
         "label": "已销毁(dead)",
@@ -4908,6 +4956,10 @@
       [
         1797252002,
         99023371.73262738
+      ],
+      [
+        1797856805,
+        100919591.30675738
       ]
     ],
     "deadSeries": [
@@ -5005,6 +5057,10 @@
       ],
       [
         1797252002,
+        18090720
+      ],
+      [
+        1797856805,
         18090720
       ]
     ],
@@ -5104,6 +5160,10 @@
       [
         1797252002,
         333591723.8639081
+      ],
+      [
+        1797856805,
+        360986568.7906373
       ]
     ]
   },
@@ -5111,23 +5171,23 @@
     {
       "metric": "价格",
       "sourceA": "CoinGecko",
-      "valueA": 2.12,
+      "valueA": 2.45,
       "sourceB": "DefiLlama",
-      "valueB": 2.0980938528527115,
-      "deviation": 0.010386751889113777,
+      "valueB": 2.4435172524828137,
+      "deviation": 0.002649524741696714,
       "thresholdPct": 1,
-      "status": "warn",
+      "status": "ok",
       "approx": false
     },
     {
       "metric": "24h成交量",
       "sourceA": "官方 exchangeStats",
-      "valueA": 1149927126.2933722,
+      "valueA": 2025933216.3357189,
       "sourceB": "CoinGecko 量表末点",
-      "valueB": 1053548379.3667607,
-      "deviation": 0.08747884574077677,
+      "valueB": 1641174485.7489936,
+      "deviation": 0.20984315806595694,
       "thresholdPct": 15,
-      "status": "ok",
+      "status": "warn",
       "approx": true
     },
     {
@@ -5144,10 +5204,10 @@
     {
       "metric": "质押池价值",
       "sourceA": "官方池 USD 报告",
-      "valueA": 209524839.552898,
+      "valueA": 246964974.187966,
       "sourceB": "staked×现价",
-      "valueB": 209929548.07317004,
-      "deviation": 0.001929690246238801,
+      "valueB": 247252998.70155558,
+      "deviation": 0.0011655768482299867,
       "thresholdPct": 5,
       "status": "ok",
       "approx": true
@@ -5176,10 +5236,10 @@
     {
       "metric": "30d成交量",
       "sourceA": "官方 exchangeMetrics",
-      "valueA": 66403957257.99,
+      "valueA": 60651711403.659996,
       "sourceB": "CoinGecko 量表求和",
-      "valueB": 64341073666.53129,
-      "deviation": 0.03155582398614608,
+      "valueB": 58547051257.68747,
+      "deviation": 0.035313456263837605,
       "thresholdPct": 15,
       "status": "ok",
       "approx": true
@@ -5187,10 +5247,10 @@
     {
       "metric": "30d回购金额",
       "sourceA": "官方 exchangeMetrics",
-      "valueA": 6171799.927468788,
+      "valueA": 5879534.544938016,
       "sourceB": "DefiLlama holdersRevenue",
-      "valueB": 6165998,
-      "deviation": 0.000940512643000986,
+      "valueB": 5874696,
+      "deviation": 0.0008232856960763766,
       "thresholdPct": 15,
       "status": "ok",
       "approx": true
@@ -5267,27 +5327,27 @@
     },
     {
       "level": "OK",
-      "msg": "质押 42.7% 有效流通（区间 10–80%）"
+      "msg": "质押 43.5% 有效流通（区间 10–80%）"
     },
     {
       "level": "OK",
-      "msg": "收入/手续费占比（revenue/fees）= 69.5%（30d，区间 40–100%；差额≈清算费归 LLP）"
+      "msg": "收入/手续费占比（revenue/fees）= 71.0%（30d，区间 40–100%；差额≈清算费归 LLP）"
     },
     {
       "level": "OK",
-      "msg": "回购双源在位：官方 exchangeMetrics 累计 22.61M LIT / $41.42M（DefiLlama 互核见下）"
+      "msg": "回购双源在位：官方 exchangeMetrics 累计 22.91M LIT / $42.12M（DefiLlama 互核见下）"
     },
     {
       "level": "OK",
-      "msg": "季度销毁制：本季在途累积 4517K LIT（回购每日执行、销毁季末后统一批量，下一批预计 1 月上旬；上季批已执行）"
+      "msg": "季度销毁制：本季在途累积 4818K LIT（回购每日执行、销毁季末后统一批量，下一批预计 1 月上旬；上季批已执行）"
     },
     {
       "level": "WARN",
-      "msg": "回购缺口（协议收入→回购金额）30d = -52.9% < −10%（回购超过同窗协议收入）—— 需核回购资金来源、窗口错位或规则变化"
+      "msg": "回购缺口（协议收入→回购金额）30d = -58.4% < −10%（回购超过同窗协议收入）—— 需核回购资金来源、窗口错位或规则变化"
     },
     {
       "level": "OK",
-      "msg": "口径边界：父协议 lighter 30d 协议收入 4.94M，其中 18.3%（0.91M）来自不回购 LIT 的子协议（Robinhood Perps / Spot），已排除在主口径外"
+      "msg": "口径边界：父协议 lighter 30d 协议收入 4.48M，其中 17.2%（0.77M）来自不回购 LIT 的子协议（Robinhood Perps / Spot），已排除在主口径外"
     },
     {
       "level": "OK",
@@ -5295,7 +5355,7 @@
     },
     {
       "level": "OK",
-      "msg": "端点市场数互核：exchangeStats 常规perp 235 vs orderBookDetails 256（差 21；两端点口径本就不同，此处只看有没有突然背离）；另有 UPDOWN 260 + 现货 11 不参与互核"
+      "msg": "端点市场数互核：exchangeStats 常规perp 235 vs orderBookDetails 256（差 21；两端点口径本就不同，此处只看有没有突然背离）；另有 UPDOWN 751 + 现货 11 不参与互核"
     },
     {
       "level": "OK",
@@ -5303,35 +5363,35 @@
     },
     {
       "level": "OK",
-      "msg": "日量序列新鲜：末点 2026-12-13（滞后 1 天）"
+      "msg": "日量序列新鲜：末点 2026-12-20（滞后 1 天）"
     },
     {
       "level": "OK",
-      "msg": "日量序列覆盖 697 天（主口径=官方 exchangeMetrics，起点 2025-01-17；环比要求：周14/月60/年730 天）"
+      "msg": "日量序列覆盖 704 天（主口径=官方 exchangeMetrics，起点 2025-01-17；环比要求：周14/月60/年730 天）"
     },
     {
       "level": "OK",
-      "msg": "手续费(DefiLlama) 序列新鲜：末点 2026-12-13（滞后 1 天）"
+      "msg": "手续费(DefiLlama) 序列新鲜：末点 2026-12-20（滞后 1 天）"
     },
     {
       "level": "OK",
-      "msg": "协议收入(DefiLlama) 序列新鲜：末点 2026-12-13（滞后 1 天）"
+      "msg": "协议收入(DefiLlama) 序列新鲜：末点 2026-12-20（滞后 1 天）"
     },
     {
       "level": "OK",
-      "msg": "holdersRevenue(DefiLlama) 序列新鲜：末点 2026-12-13（滞后 1 天）"
+      "msg": "holdersRevenue(DefiLlama) 序列新鲜：末点 2026-12-20（滞后 1 天）"
     },
     {
       "level": "OK",
-      "msg": "手续费序列起点 2025-10-12（DefiLlama，429 天）"
+      "msg": "手续费序列起点 2025-10-12（DefiLlama，436 天）"
+    },
+    {
+      "level": "OK",
+      "msg": "价格 双源一致（偏差 0.26%，CoinGecko vs DefiLlama）"
     },
     {
       "level": "WARN",
-      "msg": "价格 双源偏差 1.04% > 1%（CoinGecko vs DefiLlama）"
-    },
-    {
-      "level": "OK",
-      "msg": "24h成交量 量级互核一致（偏差 8.75%，官方 exchangeStats vs CoinGecko 量表末点）"
+      "msg": "24h成交量 量级互核偏差 20.98% > 15%（官方 exchangeStats vs CoinGecko 量表末点）"
     },
     {
       "level": "OK",
@@ -5339,7 +5399,7 @@
     },
     {
       "level": "OK",
-      "msg": "质押池价值 量级互核一致（偏差 0.19%，官方池 USD 报告 vs staked×现价）"
+      "msg": "质押池价值 量级互核一致（偏差 0.12%，官方池 USD 报告 vs staked×现价）"
     },
     {
       "level": "OK",
@@ -5347,11 +5407,11 @@
     },
     {
       "level": "OK",
-      "msg": "30d成交量 量级互核一致（偏差 3.16%，官方 exchangeMetrics vs CoinGecko 量表求和）"
+      "msg": "30d成交量 量级互核一致（偏差 3.53%，官方 exchangeMetrics vs CoinGecko 量表求和）"
     },
     {
       "level": "OK",
-      "msg": "30d回购金额 量级互核一致（偏差 0.09%，官方 exchangeMetrics vs DefiLlama holdersRevenue）"
+      "msg": "30d回购金额 量级互核一致（偏差 0.08%，官方 exchangeMetrics vs DefiLlama holdersRevenue）"
     }
   ]
 }
