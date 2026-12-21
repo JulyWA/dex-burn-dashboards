@@ -1,25 +1,791 @@
 {
-  "generatedAt": "2026-12-14T12:25:45.644Z",
+  "generatedAt": "2026-12-21T12:44:43.677Z",
   "restCollection": {
-    "source": "morpho-read-rest"
+    "loanCoverage": {
+      "status": "partial",
+      "observedAt": "2026-12-21T12:37:18.566Z",
+      "completedAt": "2026-12-21T12:44:43.505Z",
+      "totalMarkets": 9112,
+      "readMarkets": 9112,
+      "missingMarkets": 0,
+      "unsupportedMarkets": 0,
+      "nativeQuantityOnly": false,
+      "collateralComplete": false,
+      "valuationComplete": false,
+      "lossComplete": false,
+      "rpcCalls": 119,
+      "loanValuation": {
+        "exclusionStatus": "ok",
+        "lastKnownExcludedLargeIds": [
+          "1:0x0f9563442d64ab3bd3bcb27058db0b0d4046a4c46f0acd811dacae9551d2b129",
+          "1:0x1dca6989b0d2b0a546530b3a739e91402eee2e1536a2d3ded4f5ce589a9cd1c2",
+          "1:0x8eaf7b29f02ba8d8c1d7aeb587403dcb16e2e943e4e2f5f94b0963c2386406c9",
+          "8453:0x00219077aa239da531666a36ada5c92fda9a359750445635e85921624ca67fe5",
+          "8453:0x2f8575b969c805ddf210592d3c0feaa59bd97b89facdd8afc72608d9bf5bf373",
+          "42161:0xfdb8221edcae73f73485d55c30e706906114bc2ff4634870c5c57e8fb83eae6a"
+        ],
+        "excludedMarketCount": 883,
+        "nonExcludedNominalSuppliedUsd": 4949550069.701753,
+        "nonExcludedNominalBorrowedUsd": 4281951969.956181,
+        "largeClassification": [
+          {
+            "id": "1:0x0f9563442d64ab3bd3bcb27058db0b0d4046a4c46f0acd811dacae9551d2b129",
+            "classification": "officially-excluded",
+            "reasons": [
+              {
+                "kind": "market",
+                "chain": "ethereum",
+                "chain_id": 1,
+                "market_id": "0x0f9563442d64ab3bd3bcb27058db0b0d4046a4c46f0acd811dacae9551d2b129",
+                "effective_from": "2025-11-04",
+                "effective_to": "",
+                "reason": "Broken market"
+              }
+            ]
+          },
+          {
+            "id": "1:0x1dca6989b0d2b0a546530b3a739e91402eee2e1536a2d3ded4f5ce589a9cd1c2",
+            "classification": "officially-excluded",
+            "reasons": [
+              {
+                "kind": "asset",
+                "chain": "ethereum",
+                "chain_id": 1,
+                "asset_address": "0x66a1E37c9b0eAddca17d3662D6c05F4DECf3e110",
+                "asset_usage": "all",
+                "effective_from": "2026-03-22",
+                "effective_to": "",
+                "reason": "Broken asset"
+              },
+              {
+                "kind": "asset",
+                "chain": "ethereum",
+                "chain_id": 1,
+                "asset_address": "0x8413D2a624A9fA8b6D3eC7b22CF7F62E55D6Bc83",
+                "asset_usage": "all",
+                "effective_from": "2025-03-31",
+                "effective_to": "",
+                "reason": "Broken asset"
+              }
+            ]
+          },
+          {
+            "id": "1:0x8eaf7b29f02ba8d8c1d7aeb587403dcb16e2e943e4e2f5f94b0963c2386406c9",
+            "classification": "officially-excluded",
+            "reasons": [
+              {
+                "kind": "market",
+                "chain": "ethereum",
+                "chain_id": 1,
+                "market_id": "0x8eaf7b29f02ba8d8c1d7aeb587403dcb16e2e943e4e2f5f94b0963c2386406c9",
+                "effective_from": "2024-10-14",
+                "effective_to": "",
+                "reason": "Broken market"
+              }
+            ]
+          },
+          {
+            "id": "8453:0x00219077aa239da531666a36ada5c92fda9a359750445635e85921624ca67fe5",
+            "classification": "officially-excluded",
+            "reasons": [
+              {
+                "kind": "asset",
+                "chain": "base",
+                "chain_id": 8453,
+                "asset_address": "0xDa1C2c3C8FaD503662e41E324FC644Dc2c5e0CCD",
+                "asset_usage": "all",
+                "effective_from": "2025-04-22",
+                "effective_to": "",
+                "reason": "Broken asset"
+              }
+            ]
+          },
+          {
+            "id": "8453:0x2f8575b969c805ddf210592d3c0feaa59bd97b89facdd8afc72608d9bf5bf373",
+            "classification": "officially-excluded",
+            "reasons": [
+              {
+                "kind": "asset",
+                "chain": "base",
+                "chain_id": 8453,
+                "asset_address": "0x78d1EC04BAE839bb0d2F7653eCf32B1578558B07",
+                "asset_usage": "all",
+                "effective_from": "2026-10-16",
+                "effective_to": "",
+                "reason": "Broken asset"
+              }
+            ]
+          },
+          {
+            "id": "8453:0x9103c3b4e834476c9a62ea009ba2c884ee42e94e6e314a26f04d312434191836",
+            "classification": "listed-large",
+            "reasons": []
+          },
+          {
+            "id": "42161:0xfdb8221edcae73f73485d55c30e706906114bc2ff4634870c5c57e8fb83eae6a",
+            "classification": "officially-excluded",
+            "reasons": [
+              {
+                "kind": "market",
+                "chain": "arbitrum",
+                "chain_id": 42161,
+                "market_id": "0xfdb8221edcae73f73485d55c30e706906114bc2ff4634870c5c57e8fb83eae6a",
+                "effective_from": "2025-07-11",
+                "effective_to": "",
+                "reason": "Broken market"
+              }
+            ]
+          }
+        ],
+        "status": "partial",
+        "pricedAt": "2026-12-21T12:44:43.000Z",
+        "basis": "Unaccrued stored loan claims, not TVL or recoverable NAV; 各链固定区块原币借贷账本×本次新鲜报价；非同一跨链时刻，不含抵押品/托管核验/坏账",
+        "marketCount": 9112,
+        "loanValuedMarkets": 8844,
+        "nominalSuppliedUsd": 248710431613.4355,
+        "nominalBorrowedUsd": 248042810701.59937,
+        "completeLoanSides": false,
+        "valuationComplete": false,
+        "quoteDecimalConflicts": [
+          "1:0x7751e2f4b8ae93ef6b79d86419d42fe3295a4559"
+        ],
+        "largeNominalMarkets": [
+          "1:0x0f9563442d64ab3bd3bcb27058db0b0d4046a4c46f0acd811dacae9551d2b129",
+          "1:0x1dca6989b0d2b0a546530b3a739e91402eee2e1536a2d3ded4f5ce589a9cd1c2",
+          "1:0x8eaf7b29f02ba8d8c1d7aeb587403dcb16e2e943e4e2f5f94b0963c2386406c9",
+          "8453:0x00219077aa239da531666a36ada5c92fda9a359750445635e85921624ca67fe5",
+          "8453:0x2f8575b969c805ddf210592d3c0feaa59bd97b89facdd8afc72608d9bf5bf373",
+          "8453:0x9103c3b4e834476c9a62ea009ba2c884ee42e94e6e314a26f04d312434191836",
+          "42161:0xfdb8221edcae73f73485d55c30e706906114bc2ff4634870c5c57e8fb83eae6a"
+        ],
+        "assetIdentitySource": "official REST market inventory; not independently verified for every asset",
+        "custodyChecked": false,
+        "missingPriceTokens": [
+          "1:0x419d2136c9e84acc918d8894bab6327036c0bf5f",
+          "1:0x28a5a0803bd9b8602f054da95741f44a1fc1e15a",
+          "1:0x437cc33344a0b27a429f795ff6b469c72698b291",
+          "1:0xb6a9c3375b3a57da78f7c467bd7b91cb8665a61e",
+          "1:0xaf5d2cf39f2d4e2f5900d6cf37ab3596866347e4",
+          "1:0xd9d920aa40f578ab794426f5c90f6c731d159def",
+          "1:0x7751e2f4b8ae93ef6b79d86419d42fe3295a4559",
+          "1:0x0000206329b97db379d5e1bf586bbdb969c63274",
+          "1:0x845f64673a2407320c2cc12e23b669dc16f7a473",
+          "1:0x326171f120abcb3dd9a5659533a9db0ea473ddc5",
+          "1:0x774723993c39082d44b7fa212b514006fafe72de",
+          "1:0x59d5c6f5fdf8fa53c6fe44bb053b41ab1eaaaa23",
+          "1:0x7b43e3875440b44613dc3bc08e7763e6da63c8f8",
+          "1:0x47d13fb0803409c7fe169a210d4e906165f1a432",
+          "1:0x69000405f9dce69bd4cbf4f2865b79144a69bfe0",
+          "1:0x5356fb835c247abac68d9ab20321faf1d3a36575",
+          "1:0x9bc2c28df6560c343d3fa9c152bed80d4511dead",
+          "1:0xcbfb9b444d9735c345df3a0f66cd89bd741692e9",
+          "1:0xd32440dbe434def191da5a74581beecce31eb7ca",
+          "1:0xd48cc6043be7d0f2803e9a351bb2821b68afb921",
+          "1:0x88563b651abf39d5e24d8210bcab62014a504108",
+          "1:0x475d94f27bed12291eab466e9fee8217da3d0e01",
+          "1:0x71aceedd2e55aabfc739187a0915a24cb7fc376f",
+          "1:0x34dd66bbaba126e773a56fa6cf470014f1e50725",
+          "1:0x8816f4739ec1a4c53428d9124457dac3f5ff73b5",
+          "1:0xdfcd90269d39e3ed42f47d46f30688d27e05f541",
+          "8453:0x964bb15ab871f87c7021322e7203a6a041afb411",
+          "8453:0xc0d3700000987c99b3c9009069e4f8413fd22330",
+          "8453:0x7b20e626775efead297550a80f6e7b5fe9795f38",
+          "8453:0xbf1aea8670d2528e08334083616dd9c5f3b087ae",
+          "8453:0xd05b21a25c02d6634073e86b543e518ad9256d94",
+          "8453:0xfeafd68f913664c87340390f1eb13d288dc19fd0",
+          "8453:0x57f5e098cad7a3d1eed53991d4d66c45c9af7812",
+          "8453:0x247e14c540a49987114cb152c3c5ebdc7fc86662",
+          "8453:0x19c529229d3bb8340abfe0e7e90e11bbadc5008a",
+          "8453:0xeb6d2c72422e17517d483097a2df29b753a5856c",
+          "8453:0xcaa48373e6d30f9782d8db28af5fea1bdb3e38ea",
+          "8453:0x960717277e6ca67ad9e8cb262b787fed0e03bbc7",
+          "8453:0x4750ecf0f135e4faec92c8ac452d216b767cbdac",
+          "8453:0x0000206329b97db379d5e1bf586bbdb969c63274",
+          "8453:0x0fa90ec17069a7111047622a0088221eb17e8d4d",
+          "8453:0x02d4dc2f9dbf90b1250bb6f637460d77ac2e08dd",
+          "8453:0xb6e715a9a748247e9bf2bb91550ad5d9f26fe327",
+          "8453:0x9ab96a4668456896d45c301bc3a15cee76aa7b8d",
+          "8453:0xc251d43828b03dcee08302dbead3cd9fe162dd55",
+          "8453:0xf9dc39a53f58c6f3e2bcfd44ebbb1585ced0175e",
+          "8453:0xb48bcf35acd74e69bbdef17cdbea9de9983e786b",
+          "8453:0x7e0f7e9d8e75beab54fd0ee00b566306a171a337",
+          "8453:0xf801d09336deb9ab076ee0728fb90b3b32edb858",
+          "8453:0x9d88301612512f89e85aaf22a998671c3439ae11",
+          "8453:0x7bc0d4fb83b2c146f9074ef0703b965a25029ab7",
+          "8453:0x9bc2c28df6560c343d3fa9c152bed80d4511dead",
+          "8453:0x5d81e33bf04162c8fde897f543b265f3c5b51712",
+          "8453:0x07e913936dc5bdb319eb7de75c2e961be4c81563",
+          "8453:0xa6784d8c96c20c0429f5231bbdcbb4c67ad3f24e",
+          "8453:0xdfa429c557b2e96bf5015657e9ffd9d6d09f2f3b",
+          "8453:0xf016413834e6d1a14f3d628b11d6ef725a6bdbdd",
+          "8453:0xfe6cf90bebfb5578ed415a09028241bc93ca31c3",
+          "8453:0x319a49bb274a826f889c6e7221fa82f24ac8bc5d",
+          "8453:0xe8aad0dddb2e856183c8417654bfbf9e507caf8a",
+          "8453:0xe4f45861cdf5d7a6b8e4a7a0ffd78b2f95484b6b",
+          "8453:0xec7de4956a4569c2a1d171e4dd115a611c8e9ee5",
+          "8453:0x5b1820dacf20f10f8772ffef50b913a7fa94daa8",
+          "8453:0x8de23a9d038b7409e31daa14a2cd89156154441f",
+          "8453:0x621c06767cead282ae688b41dc76d17eb7385a2d",
+          "8453:0x69e52ca8e4a3570f7712b9c4ea0589870a87b93d",
+          "8453:0x5f5913aa5e21b1be4f2f4855da708e3f8dec1447",
+          "8453:0xc86322b80a84ebf428daea6976ac65e500776930",
+          "8453:0xcb35be279968f6c53ebf73c8d9d5d7aaf4d34956",
+          "8453:0x350229e6635795b260415a7e4c35df3f267fe673",
+          "8453:0x0eb180272484f41606095827a2b704abe03487ae",
+          "8453:0x1c106445b33a2feba70fc9dec934421e124470ef",
+          "8453:0xe48402050fa19f3022cd73082944e07f6e40bc63",
+          "8453:0xa65cc044383be92522c9ce0287838add3c999cdb",
+          "8453:0xeefab2b43de9c88c17904201b66d79a9880c3efb",
+          "8453:0x317e13caf107fad5b689c71418fd3e5a151a256f",
+          "8453:0x70f8f4a157ba658185ff46601b8e9998f1c06b0a",
+          "8453:0x5486969576db577e69ab8a3603456cf87086835b",
+          "8453:0x2c2c9cc11b7aed2e21ccc8c06e992875a883790a",
+          "8453:0x0a27e060c0406f8ab7b64e3bee036a37e5a62853",
+          "8453:0x998078b86ee9978b596dfe51bcef26ab16abe15e",
+          "8453:0x372117419a8c0f59a79d7ffd8f4a5c6a2b347eda",
+          "8453:0x6fb09847417e33a1ce75d3b324015d4c0aef4d61",
+          "8453:0xb64249da945c3e81f0708069c31b0c0f36d4d806",
+          "8453:0x50b95dbfce8bfdd9f660967b7fd75fe107a58a13",
+          "8453:0x2c28ac6aa2f17e8dfa3e2561338c6357ead53c32",
+          "8453:0x1fdc073ae8c8572ad70ead45f5c95b4767981ca9",
+          "42161:0xc8fb643d18f1e53698cfda5c8fdf0cdc03c1dbec",
+          "42161:0xa60643c90a542a95026c0f1dbdb0615ff42019cf",
+          "42161:0x4653092872be819cdff244db8a474bbaeaa2b024",
+          "42161:0xca4feb7b88c6a9f3bf10ff0176b05178fca58e61",
+          "42161:0x4f2039ae7973c5e5236db3e0a1e892288894c998",
+          "42161:0x69e23aa75911f6693e89307bbdb9b0fe476fba50",
+          "42161:0xfdfc5fa3f087700b7c9d246c871bfde25350508d",
+          "42161:0x5a791652f3b140d357df072d355a98ab754877d1",
+          "42161:0xcc7b0546991e25dda448f8048a1e8e43135cbc39",
+          "42161:0x8e25f1ef537aef95745468f9174587b764452e9c",
+          "42161:0x0e8cc7bb79518d355264688d8cce2895127beb06",
+          "137:0xf7f85a4b8c58fb5cfc491af91bd271747bbb458b",
+          "137:0x6e3f461f40b811a76e3fd04105ab4d70e0d8890e",
+          "137:0xdac671baee0176012ea8e4b30ef824ac8a210c5e",
+          "137:0xec33078263ef1d7657319090923c73e6cd42471a",
+          "137:0x0c09d749763fee4c8233fd3da5b3b30969679346",
+          "137:0xac5e7adedd10655355275955287bb080809417cd",
+          "137:0x89c31867c878e4268c65de3cdf8ea201310c5851",
+          "137:0xd79e06d5ad10a1dc5e6e2ae203896d4803f85b72",
+          "137:0x891e48c62c5a4819ca6ff935eff6b09e218b627d",
+          "137:0x96e040d6f2c2d542fbe016eaf59acb086cccf7c7",
+          "137:0xd96008c07c018db76455abc9fa11562e557e333b",
+          "137:0x5e749d596d2a4cf1e9aa48fbba5843ccd9b7994d",
+          "137:0x33eef5d955da603208dec0d710c7285ff4a4f379",
+          "999:0x669abe85f96a9e3b34723f7be9bc6f250abc0cc1",
+          "999:0x9ab96a4668456896d45c301bc3a15cee76aa7b8d",
+          "4663:0x5be5b092ad0d1f0c81f394f0e00086196115779c",
+          "4663:0x66402e9d09522e86a817b1940b32db1551f3041c",
+          "4663:0x67240805b8477a514c3f9707f20fc05f34145505",
+          "4663:0xab7c5de616fe66ce2ca8592889a0deb992b8b7d3",
+          "4663:0x0339f5459fc690ac85f1782e15782a151b4a9e1b",
+          "4663:0x8c864e587d054cba3fc8d79054a700dc93988796",
+          "4663:0x51250b135174ca09450ec01c4aff73cf69dbb590",
+          "4663:0x0dd4364136cf704479d8509795730b5d16f24e5c",
+          "143:0xacf0f6d14a427160700b87666ee13c048a060234",
+          "143:0x7c86b2437a91064dce69c4cb7e4bf3bc34932429",
+          "143:0x62413d87cb81cf60a7b1599eacfbdeae1e569b93",
+          "143:0x32592610debefe0616bd29de21d6baf5cd6b3026",
+          "143:0x4288a1124145965116822ca74e8e34ac6da49c40",
+          "747474:0x1b6e79f9da388387ed67a89cba06948e78d16796",
+          "747474:0x4df153a15efb41c7a1b444ad40ba921f4e53bf8b",
+          "747474:0xf6870cda4a368a837160145665c54b68fc83b797",
+          "747474:0xcd6863bb697d7cee5b7ed8dea7d803374f7e4aa6",
+          "130:0xf9876a59d279fac5f41ec780e73e7ecd45ff8ae8",
+          "130:0xa06137104da0eff7c9b096d286bf2a1f19a82229",
+          "130:0xddf8b45fbc386001ec686836e417d5af8d68e6c1",
+          "130:0x9cb28fd578602a51870f60c08f99820b4ea897ce",
+          "130:0x77bdd936be01aceefe4a304d4495f203eb91cb7b",
+          "5042:0xef33282ea70215bf8200a2364c5deb716126fe91",
+          "4217:0x4043b05407175c3631d5d06faf92e3b1df7aa4a9",
+          "4217:0xdc53ad29a59144dd92c6a1294f80272f394a4815",
+          "4217:0xacf0f6d14a427160700b87666ee13c048a060234",
+          "4217:0x20c00000000000000000000003f62f76a9970462",
+          "4217:0x20c0000000000000000000000c4919c6da5a13e2",
+          "4217:0x20c00000000000000000000026b9afe9db05c998",
+          "4217:0x9c8387a3d5da476217a0e72800200a5f4b11c613",
+          "4217:0x20c000000000000000000000ab9af5fc6b4a0ddf",
+          "4217:0x5ddac4e20be3cf83a5893dedfa7c6338197011f0",
+          "988:0x4b3477a41d87f9f6ba38200d63221091254d9959",
+          "988:0x81073467cc5d100517931f0da8ec0ff3209cea01",
+          "988:0x790789cd280b32849eb6b3fa85960e6ee0b60755"
+        ],
+        "missingDecimalTokens": [],
+        "suppliedUsd": null,
+        "borrowedUsd": null
+      },
+      "byChain": [
+        {
+          "chainId": 1,
+          "name": "Ethereum",
+          "core": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+          "block": 26678801,
+          "blockHash": "0x39c293d008181a0715644a819afcdba230227c5a05a5efa9ad1ac0e772f05688",
+          "timestamp": 1797856631,
+          "markets": 1948,
+          "read": 1948,
+          "loanActive": 1560,
+          "error": null
+        },
+        {
+          "chainId": 8453,
+          "name": "Base",
+          "core": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+          "block": 73331428,
+          "blockHash": "0x6deebfae1d388d2835048b12f58843cbf0ae9c2ef4829df24b5f26d6f640e5f1",
+          "timestamp": 1797856661,
+          "markets": 4527,
+          "read": 4527,
+          "loanActive": 1421,
+          "error": null
+        },
+        {
+          "chainId": 42161,
+          "name": "Arbitrum One",
+          "core": "0x6c247b1f6182318877311737bac0844baa518f5e",
+          "block": 535360348,
+          "blockHash": "0x97607bd7b3f6680600763ed85e93f03e45c3c7cee56afa19a0e383e4bc2677be",
+          "timestamp": 1797856701,
+          "markets": 276,
+          "read": 276,
+          "loanActive": 181,
+          "error": null
+        },
+        {
+          "chainId": 137,
+          "name": "Polygon",
+          "core": "0x1bf0c2541f820e775182832f06c0b7fc27a25f67",
+          "block": 99434124,
+          "blockHash": "0xa521906dd41b013f75c31e8aa29bb215a368806714a84924d7b7d8f9b6e3c8f6",
+          "timestamp": 1797856710,
+          "markets": 699,
+          "read": 699,
+          "loanActive": 344,
+          "error": null
+        },
+        {
+          "chainId": 999,
+          "name": "HyperEVM",
+          "core": "0x68e37de8d93d3496ae143f2e900490f6280c57cd",
+          "block": 54492819,
+          "blockHash": "0xa80a16dd5faac9fcd7fa7f46783729f178bc298b49173c807fa8a241f865c60f",
+          "timestamp": 1797856723,
+          "markets": 225,
+          "read": 225,
+          "loanActive": 157,
+          "error": null
+        },
+        {
+          "chainId": 4663,
+          "name": "Robinhood Chain",
+          "core": "0x9d53d5e3bd5e8d4cbfa6db1ca238aea02e651010",
+          "block": 143327832,
+          "blockHash": "0x6b2ee04eac50b6953c4711be75d4c2b2e79472e19fc26152c7533b00cdbdd9ce",
+          "timestamp": 1797856733,
+          "markets": 917,
+          "read": 917,
+          "loanActive": 335,
+          "error": null
+        },
+        {
+          "chainId": 143,
+          "name": "Monad",
+          "core": "0xd5d960e8c380b724a48ac59e2dff1b2cb4a1eaee",
+          "block": 132730534,
+          "blockHash": "0x94730149275e09356bb5284b8c4f25727b81a4c399888aac08ea8810e459e262",
+          "timestamp": 1797856751,
+          "markets": 165,
+          "read": 165,
+          "loanActive": 133,
+          "error": null
+        },
+        {
+          "chainId": 747474,
+          "name": "Katana",
+          "core": "0xd50f2dfffd62f94ee4aed9ca05c61d0753268abc",
+          "block": 51113948,
+          "blockHash": "0x781a39fc64bdc08fb70019720f3e9d9ef8a200661461d9057c33dc00bc7ddcd2",
+          "timestamp": 1797856759,
+          "markets": 116,
+          "read": 116,
+          "loanActive": 94,
+          "error": null
+        },
+        {
+          "chainId": 130,
+          "name": "Unichain",
+          "core": "0x8f5ae9cddb9f68de460c77730b018ae7e04a140a",
+          "block": 67108407,
+          "blockHash": "0x8ca5c515f5f4deb5b8da860681e3c798a860e149463f9aba74e6bbc2dbe1456e",
+          "timestamp": 1797856766,
+          "markets": 53,
+          "read": 53,
+          "loanActive": 39,
+          "error": null
+        },
+        {
+          "chainId": 196,
+          "name": "X Layer",
+          "core": "0xeb00c490e888286357dc5b0a35d37d9260d11ab5",
+          "block": 79087738,
+          "blockHash": "0x351f1b8ff743038ad2745f31fdcfbd995a23203fb0af1366e2b63c2910645a51",
+          "timestamp": 1797856774,
+          "markets": 46,
+          "read": 46,
+          "loanActive": 29,
+          "error": null
+        },
+        {
+          "chainId": 5042,
+          "name": "Arc",
+          "core": "0x34cd04070dd72b14e241112f6d83812df5af7fcd",
+          "block": 37527252,
+          "blockHash": "0x321f9edb38926ddc2e93c53799476adc873a45a08ed610e0f9fe52111ccc0c18",
+          "timestamp": 1797856781,
+          "markets": 39,
+          "read": 39,
+          "loanActive": 26,
+          "error": null
+        },
+        {
+          "chainId": 480,
+          "name": "World Chain",
+          "core": "0xe741bc7c34758b4cae05062794e8ae24978af432",
+          "block": 39260574,
+          "blockHash": "0xec94fbdb3eeb3f957c8dd5072bad47802191ef17f09300c28f04ca0c652c10be",
+          "timestamp": 1797856787,
+          "markets": 32,
+          "read": 32,
+          "loanActive": 24,
+          "error": null
+        },
+        {
+          "chainId": 4217,
+          "name": "Tempo Mainnet",
+          "core": "0x10ee9aac980a180dd4dcfc96c746d60b0ea88f97",
+          "block": 54934096,
+          "blockHash": "0x890ac04a3211135786731f848b67e561be735fdbacaf77a40484c07550349532",
+          "timestamp": 1797856794,
+          "markets": 30,
+          "read": 30,
+          "loanActive": 26,
+          "error": null
+        },
+        {
+          "chainId": 988,
+          "name": "Stable",
+          "core": "0xa40103088a899514e3fe474cd3cc5bf811b1102e",
+          "block": 51412347,
+          "blockHash": "0x83638e2f56f7aac30476167518643ff2900ded9f6aff3a8f0263195597f85ec6",
+          "timestamp": 1797856803,
+          "markets": 20,
+          "read": 20,
+          "loanActive": 17,
+          "error": null
+        },
+        {
+          "chainId": 10,
+          "name": "OP Mainnet",
+          "core": "0xce95afbb8ea029495c66020883f87aae8864af92",
+          "block": 161129017,
+          "blockHash": "0x2f337b2849e38c8d4d26ae88d2de55bb65aed9271389ecac8b8434451323776f",
+          "timestamp": 1797856811,
+          "markets": 18,
+          "read": 18,
+          "loanActive": 15,
+          "error": null
+        },
+        {
+          "chainId": 29032,
+          "name": "Alpen",
+          "core": "0x056bc53136978bc5c4e5223376e5bb597acd1c7d",
+          "block": 2128941,
+          "blockHash": "0xb2138fe96c23e0943fa2d2ec927ac89e2aa14ebfee972fa07b649c6142ff9d5b",
+          "timestamp": 1797856820,
+          "markets": 1,
+          "read": 1,
+          "loanActive": 0,
+          "error": null
+        }
+      ],
+      "evidenceFile": "2026-12-21T12-37-18-566Z.json"
+    },
+    "source": "morpho-read-rest",
+    "status": "ok",
+    "attemptedAt": "2026-12-21T12:44:43.677Z",
+    "sampledMarkets": 774,
+    "notSampled": 8338,
+    "collectionMode": "listed-plus-watchlist",
+    "observedAt": "2026-12-21T12:20:03.000Z",
+    "completedAt": "2026-12-21T12:37:18.000Z",
+    "stateWindow": {
+      "anchorSec": 1797850800,
+      "minSec": 1797850800,
+      "maxSec": 1797850800,
+      "olderThanAnchor": 0,
+      "maxAllowedAgeSec": 7200
+    },
+    "requestStats": {
+      "calls": 931,
+      "requestsPerSecond": 0.9,
+      "requestBudget": 2000
+    },
+    "priceBasis": "采样余额×本次采集现价；价格新鲜度按取价时刻检查",
+    "anchorSec": 1797850800,
+    "marketCount": 9112,
+    "valuationComplete": false,
+    "missingStates": 0,
+    "unpricedTokens": [
+      "1:0xdc169abe56461a2e0c034da431ac2a3ebf596094",
+      "1:0x65a44528e8868166401ea08b549e19552af589db",
+      "1:0x9db38d74a0d29380899ad354121dfb521adb0548",
+      "1:0x890a5122aa1da30fec4286de7904ff808f0bd74a",
+      "1:0xc1906aecf868749a2dee203f59b904c0cf212140",
+      "1:0x12b004719fb632f1e7c010c6f5d6009fb4258442",
+      "1:0x9bf45ab47747f4b4dd09b3c2c73953484b4eb375",
+      "1:0xbd373c9d3d8976a4fecc504a93c768bbe8c3227c",
+      "1:0x2d3c279e5fcdf5b793c0a75ed90738d7369b0b83",
+      "1:0x1d69402390657308c91179aa184bf992908c1e08",
+      "1:0x928fb6ed39100a92b2480f5cbb93453f98d9f4ce",
+      "1:0x917459337caac939d41d7493b3999f571d20d667",
+      "1:0x619d75e3b790ebc21c289f2805bb7177a7d732e2",
+      "1:0x3eaa0f0f0a5d3d595ae4e4b0d27f439d01c3e7b2",
+      "1:0xaf76b3af3477e4a2cd0b7f80c3152108c19a25e5",
+      "1:0x08efcc2f3e61185d0ea7f8830b3fec9bfa2ee313",
+      "1:0x079c3469143804af5d0d645a878c371dbe8d038e",
+      "1:0x6c65db1d88c8eda1e3debf2b2ef3d0ece8600466",
+      "1:0x3b3fb9c57858ef816833dc91565efcd85d96f634",
+      "1:0x7191878f1fe834b28f4d0cead0e4375b814c4abb",
+      "1:0x459bcab2490843ad1fe1e4feff7f7ea16a14408b",
+      "143:0x217ef6d9b7c9d99e9086e8394245e87325404cf0",
+      "999:0x50fc4edc6346f36993bb30fe60e932504ed17391",
+      "999:0x31a75680de78bb2787ffe9840da569dbdf4504f5",
+      "42161:0x1cdde40e29da213f42a7fa109ccadca372d9ee1b",
+      "747474:0x87f658d0e9d500214f3848536e070f45af10ae7e",
+      "747474:0x9893989433e7a383cb313953e4c2365107dc19a7",
+      "747474:0x7fb4d0f51544f24f385a421db6e7d4fc71ad8e5c"
+    ],
+    "pricedMarkets": 735,
+    "byChain": [
+      {
+        "chainId": 1,
+        "network": "Ethereum",
+        "markets": 1948,
+        "pricedMarkets": 353,
+        "knownSupplyUsd": 4145650183.479118,
+        "knownBorrowUsd": 3871160568.7949724,
+        "knownCollateralUsd": 2557315327.6221786,
+        "knownLiquidityUsd": 274489614.68414235,
+        "complete": false
+      },
+      {
+        "chainId": 8453,
+        "network": "Base",
+        "markets": 4527,
+        "pricedMarkets": 99,
+        "knownSupplyUsd": 1662006687.8235276,
+        "knownBorrowUsd": 1486813761.4299357,
+        "knownCollateralUsd": 2519959917.441343,
+        "knownLiquidityUsd": 175192926.39359227,
+        "complete": false
+      },
+      {
+        "chainId": 747474,
+        "network": "Katana",
+        "markets": 116,
+        "pricedMarkets": 26,
+        "knownSupplyUsd": 5420985.553944235,
+        "knownBorrowUsd": 4579279.448298902,
+        "knownCollateralUsd": 6504319.100358931,
+        "knownLiquidityUsd": 841706.1056453313,
+        "complete": false
+      },
+      {
+        "chainId": 999,
+        "network": "HyperEVM",
+        "markets": 225,
+        "pricedMarkets": 45,
+        "knownSupplyUsd": 47934871.674663685,
+        "knownBorrowUsd": 42967152.85630873,
+        "knownCollateralUsd": 110697616.6200597,
+        "knownLiquidityUsd": 4967718.818354954,
+        "complete": false
+      },
+      {
+        "chainId": 42161,
+        "network": "Arbitrum One",
+        "markets": 276,
+        "pricedMarkets": 50,
+        "knownSupplyUsd": 120688710.5616362,
+        "knownBorrowUsd": 105842986.36044309,
+        "knownCollateralUsd": 126220017.09695601,
+        "knownLiquidityUsd": 14845724.201193124,
+        "complete": false
+      },
+      {
+        "chainId": 137,
+        "network": "Polygon",
+        "markets": 699,
+        "pricedMarkets": 15,
+        "knownSupplyUsd": 994843.4914026601,
+        "knownBorrowUsd": 551884.3488801905,
+        "knownCollateralUsd": 1124894.4623336915,
+        "knownLiquidityUsd": 442959.1425224697,
+        "complete": false
+      },
+      {
+        "chainId": 130,
+        "network": "Unichain",
+        "markets": 53,
+        "pricedMarkets": 4,
+        "knownSupplyUsd": 540475.4744684759,
+        "knownBorrowUsd": 364501.83050170494,
+        "knownCollateralUsd": 391301.02144235565,
+        "knownLiquidityUsd": 175973.643966771,
+        "complete": false
+      },
+      {
+        "chainId": 10,
+        "network": "OP Mainnet",
+        "markets": 18,
+        "pricedMarkets": 10,
+        "knownSupplyUsd": 1679889.126529398,
+        "knownBorrowUsd": 1394944.168318372,
+        "knownCollateralUsd": 1651393.5232516802,
+        "knownLiquidityUsd": 284944.95821102604,
+        "complete": false
+      },
+      {
+        "chainId": 480,
+        "network": "World Chain",
+        "markets": 32,
+        "pricedMarkets": 0,
+        "knownSupplyUsd": 0,
+        "knownBorrowUsd": 0,
+        "knownCollateralUsd": 0,
+        "knownLiquidityUsd": 0,
+        "complete": false
+      },
+      {
+        "chainId": 143,
+        "network": "Monad",
+        "markets": 165,
+        "pricedMarkets": 74,
+        "knownSupplyUsd": 82530385.89882365,
+        "knownBorrowUsd": 70499939.11375134,
+        "knownCollateralUsd": 90303381.49898976,
+        "knownLiquidityUsd": 12030446.785072343,
+        "complete": false
+      },
+      {
+        "chainId": 988,
+        "network": "Stable",
+        "markets": 20,
+        "pricedMarkets": 4,
+        "knownSupplyUsd": 172663239.1473627,
+        "knownBorrowUsd": 154335415.52009246,
+        "knownCollateralUsd": 357983840.6878955,
+        "knownLiquidityUsd": 18327823.62727026,
+        "complete": false
+      },
+      {
+        "chainId": 4217,
+        "network": "Tempo Mainnet",
+        "markets": 30,
+        "pricedMarkets": 3,
+        "knownSupplyUsd": 20233.06976394809,
+        "knownBorrowUsd": 10455.93533336568,
+        "knownCollateralUsd": 19387.434683327712,
+        "knownLiquidityUsd": 9777.134430582411,
+        "complete": false
+      },
+      {
+        "chainId": 4663,
+        "network": "Robinhood Chain",
+        "markets": 917,
+        "pricedMarkets": 24,
+        "knownSupplyUsd": 479007563.49548036,
+        "knownBorrowUsd": 425687173.8280511,
+        "knownCollateralUsd": 480926719.3759608,
+        "knownLiquidityUsd": 53320389.66742934,
+        "complete": false
+      },
+      {
+        "chainId": 5042,
+        "network": "Arc",
+        "markets": 39,
+        "pricedMarkets": 11,
+        "knownSupplyUsd": 157771212.22093716,
+        "knownBorrowUsd": 77007181.48522432,
+        "knownCollateralUsd": 132118568.16415259,
+        "knownLiquidityUsd": 80764030.73571284,
+        "complete": false
+      },
+      {
+        "chainId": 196,
+        "network": "X Layer",
+        "markets": 46,
+        "pricedMarkets": 17,
+        "knownSupplyUsd": 105398060.93158473,
+        "knownBorrowUsd": 92843470.96749496,
+        "knownCollateralUsd": 108962156.17600128,
+        "knownLiquidityUsd": 12554589.964089759,
+        "complete": false
+      },
+      {
+        "chainId": 29032,
+        "network": "Alpen",
+        "markets": 1,
+        "pricedMarkets": 0,
+        "knownSupplyUsd": 0,
+        "knownBorrowUsd": 0,
+        "knownCollateralUsd": 0,
+        "knownLiquidityUsd": 0,
+        "complete": false
+      }
+    ],
+    "coverage": "全量库存 9112/9112 市场；估值不完整，合计只列可估值子集；异常候选保留，不能据此认定资金不存在",
+    "known": {
+      "supplied": 6982307341.949249,
+      "borrowed": 6334058716.087606,
+      "collateral": 6494178840.225612,
+      "netIdentity": 7142226421.460631
+    },
+    "missing": {
+      "supply": 8338,
+      "borrow": 8338,
+      "collateral": 8377,
+      "net": 8377
+    }
   },
   "scale": {
-    "tvl": 8585725413.962841,
+    "tvl": 8685844209.107721,
     "supplied": null,
     "borrowed": null,
     "collateral": null,
     "utilization": null,
-    "dlBorrowed": 4006724565,
+    "dlBorrowed": 4231424069,
     "officialSource": true,
-    "officialAsOf": "2026-11-30",
+    "officialAsOf": null,
     "officialMissingChains": null,
-    "ghost": null,
+    "ghost": {
+      "supplyUsd": 1443447662.7505536,
+      "count": 1,
+      "top": [
+        {
+          "pair": "wstUSR/USDC",
+          "supplyUsd": 1443447662.7505536
+        }
+      ],
+      "excluded": false,
+      "coverage": "全量库存 9112/9112 市场；估值不完整，合计只列可估值子集；异常候选保留，不能据此认定资金不存在"
+    },
     "fees": {
-      "total24h": 451174,
-      "total7d": 3520535,
-      "total30d": 48335836.620000005,
-      "total1y": 242778985.20000002,
-      "totalAllTime": 447282061.19999987,
+      "total24h": 505205,
+      "total7d": 3766975,
+      "total30d": 40414853.05,
+      "total1y": 243587706.33000004,
+      "totalAllTime": 451006959.33000004,
       "series": [
         [
           1707955200,
@@ -3551,15 +4317,15 @@
         ],
         [
           1784160000,
-          476623.61
+          476623.04
         ],
         [
           1784246400,
-          447790.72
+          447790.64
         ],
         [
           1784332800,
-          447642.74
+          447642.38
         ],
         [
           1784419200,
@@ -3571,19 +4337,19 @@
         ],
         [
           1784592000,
-          484576.99
+          484570
         ],
         [
           1784678400,
-          463026.84
+          463026.01
         ],
         [
           1784764800,
-          520362.49
+          520362
         ],
         [
           1784851200,
-          493026.82
+          493026.66
         ],
         [
           1784937600,
@@ -3595,23 +4361,23 @@
         ],
         [
           1785110400,
-          543009.32
+          543008
         ],
         [
           1785196800,
-          515693.69
+          515693.37
         ],
         [
           1785283200,
-          522004.16
+          522004.1
         ],
         [
           1785369600,
-          574839.59
+          574838.99
         ],
         [
           1785456000,
-          532591.01
+          532591
         ],
         [
           1785542400,
@@ -3623,15 +4389,15 @@
         ],
         [
           1785715200,
-          545540.93
+          545538.24
         ],
         [
           1785801600,
-          524375
+          524220
         ],
         [
           1785888000,
-          508753.94
+          508698.56
         ],
         [
           1785974400,
@@ -3651,23 +4417,23 @@
         ],
         [
           1786320000,
-          536259.62
+          536259.12
         ],
         [
           1786406400,
-          572592
+          571734.05
         ],
         [
           1786492800,
-          548399.57
+          548399.29
         ],
         [
           1786579200,
-          537388.64
+          537388.65
         ],
         [
           1786665600,
-          529921.95
+          529921.73
         ],
         [
           1786752000,
@@ -3679,27 +4445,27 @@
         ],
         [
           1786924800,
-          536909.8
+          536909.91
         ],
         [
           1787011200,
-          540369.02
+          540366
         ],
         [
           1787097600,
-          574298.32
+          574297.53
         ],
         [
           1787184000,
-          590636.49
+          590631.45
         ],
         [
           1787270400,
-          600322.78
+          600313.64
         ],
         [
           1787356800,
-          639436.01
+          639436
         ],
         [
           1787443200,
@@ -3707,23 +4473,23 @@
         ],
         [
           1787529600,
-          615793.16
+          615790.66
         ],
         [
           1787616000,
-          1534639
+          1534548
         ],
         [
           1787702400,
-          708818.28
+          708817
         ],
         [
           1787788800,
-          592887.1
+          592886.75
         ],
         [
           1787875200,
-          601697
+          601686
         ],
         [
           1787961600,
@@ -3731,59 +4497,59 @@
         ],
         [
           1788048000,
-          567200
+          567098
         ],
         [
           1788134400,
-          627467.16
+          627467
         ],
         [
           1788220800,
-          576248.35
+          576247.94
         ],
         [
           1788307200,
-          621876
+          621861
         ],
         [
           1788393600,
-          566317
+          566337
         ],
         [
           1788480000,
-          647569
+          647411
         ],
         [
           1788566400,
-          610458.82
+          610445.01
         ],
         [
           1788652800,
-          576199.53
+          576138
         ],
         [
           1788739200,
-          650379
+          650362
         ],
         [
           1788825600,
-          618768.57
+          618768.33
         ],
         [
           1788912000,
-          610361
+          610379
         ],
         [
           1788998400,
-          607015.08
+          607014.21
         ],
         [
           1789084800,
-          627960.44
+          627959
         ],
         [
           1789171200,
-          624497.65
+          624493.01
         ],
         [
           1789257600,
@@ -3791,167 +4557,167 @@
         ],
         [
           1789344000,
-          674810.13
+          674809.41
         ],
         [
           1789430400,
-          729389.99
+          729388.89
         ],
         [
           1789516800,
-          658814.02
+          658812
         ],
         [
           1789603200,
-          624598.83
+          624594.06
         ],
         [
           1789689600,
-          644883
+          644879
         ],
         [
           1789776000,
-          619202
+          619198
         ],
         [
           1789862400,
-          642965
+          642903
         ],
         [
           1789948800,
-          704123
+          704085
         ],
         [
           1790035200,
-          720071
+          720064
         ],
         [
           1790121600,
-          663735
+          663178
         ],
         [
           1790208000,
-          730490
+          730365
         ],
         [
           1790294400,
-          669030
+          669039
         ],
         [
           1790380800,
-          638947
+          638941
         ],
         [
           1790467200,
-          720485
+          720444
         ],
         [
           1790553600,
-          764774
+          762790
         ],
         [
           1790640000,
-          745884
+          745838
         ],
         [
           1790726400,
-          709603
+          709590
         ],
         [
           1790812800,
-          779166
+          779130
         ],
         [
           1790899200,
-          718795
+          718787
         ],
         [
           1790985600,
-          658102.77
+          658093
         ],
         [
           1791072000,
-          648397
+          648456
         ],
         [
           1791158400,
-          714236
+          714225
         ],
         [
           1791244800,
-          634064
+          634026
         ],
         [
           1791331200,
-          849135
+          849061
         ],
         [
           1791417600,
-          1118655
+          1118589
         ],
         [
           1791504000,
-          797031
+          796895
         ],
         [
           1791590400,
-          639682
+          639664
         ],
         [
           1791676800,
-          785494
+          785487
         ],
         [
           1791763200,
-          764641
+          764582
         ],
         [
           1791849600,
-          813002
+          812973
         ],
         [
           1791936000,
-          745066
+          745047
         ],
         [
           1792022400,
-          853068
+          853057
         ],
         [
           1792108800,
-          741360
+          741347
         ],
         [
           1792195200,
-          815617
+          815606
         ],
         [
           1792281600,
-          825629
+          825622
         ],
         [
           1792368000,
-          731994
+          731980
         ],
         [
           1792454400,
-          736560
+          736540
         ],
         [
           1792540800,
-          758397
+          758377
         ],
         [
           1792627200,
-          901324
+          901311
         ],
         [
           1792713600,
-          932399
+          932375
         ],
         [
           1792800000,
-          765892
+          765889
         ],
         [
           1792886400,
@@ -3959,203 +4725,231 @@
         ],
         [
           1792972800,
-          827876
+          827752
         ],
         [
           1793059200,
-          947231
+          945921
         ],
         [
           1793145600,
-          921093
+          920661
         ],
         [
           1793232000,
-          1179480
+          1173393
         ],
         [
           1793318400,
-          1651795
+          1650068
         ],
         [
           1793404800,
-          824960
+          824821
         ],
         [
           1793491200,
-          819860
+          819055
         ],
         [
           1793577600,
-          889706
+          889629
         ],
         [
           1793664000,
-          790904
+          790673
         ],
         [
           1793750400,
-          950165
+          949239
         ],
         [
           1793836800,
-          1355355
+          1354945
         ],
         [
           1793923200,
-          1052749
+          1052676
         ],
         [
           1794009600,
-          1092098
+          1091997
         ],
         [
           1794096000,
-          1844818
+          1844245
         ],
         [
           1794182400,
-          918419
+          917881
         ],
         [
           1794268800,
-          1262516
+          1260746
         ],
         [
           1794355200,
-          803368
+          803279
         ],
         [
           1794441600,
-          1295119
+          1294555
         ],
         [
           1794528000,
-          2254961
+          2254060
         ],
         [
           1794614400,
-          3791209
+          3790282
         ],
         [
           1794700800,
-          1400110
+          1399665
         ],
         [
           1794787200,
-          864677
+          864528
         ],
         [
           1794873600,
-          737975
+          737931
         ],
         [
           1794960000,
-          754234
+          754106
         ],
         [
           1795046400,
-          1051745
+          1051582
         ],
         [
           1795132800,
-          3070065
+          3069684
         ],
         [
           1795219200,
-          2771831
+          2771558
         ],
         [
           1795305600,
-          654438
+          654366
         ],
         [
           1795392000,
-          663380
+          661772
         ],
         [
           1795478400,
-          680058
+          680033
         ],
         [
           1795564800,
-          634288
+          634237
         ],
         [
           1795651200,
-          645682
+          633574
         ],
         [
           1795737600,
-          632120
+          632089
         ],
         [
           1795824000,
-          602555
+          602286
         ],
         [
           1795910400,
-          599415.62
+          599387.05
         ],
         [
           1795996800,
-          669464
+          669154
         ],
         [
           1796083200,
-          635125
+          634224
         ],
         [
           1796169600,
-          624083
+          624048
         ],
         [
           1796256000,
-          5784372
+          5783996
         ],
         [
           1796342400,
-          8472311
+          8472040
         ],
         [
           1796428800,
-          8591848
+          8591394
         ],
         [
           1796515200,
-          484316
+          484238
         ],
         [
           1796601600,
-          525396
+          524616
         ],
         [
           1796688000,
-          497799
+          497749
         ],
         [
           1796774400,
-          582921
+          582907
         ],
         [
           1796860800,
-          533118
+          533094
         ],
         [
           1796947200,
-          480201
+          480100
         ],
         [
           1797033600,
-          449926
+          449855
         ],
         [
           1797120000,
-          451174
+          451161
         ],
         [
           1797206400,
-          456149
+          549423
+        ],
+        [
+          1797292800,
+          527602
+        ],
+        [
+          1797379200,
+          568997
+        ],
+        [
+          1797465600,
+          627008
+        ],
+        [
+          1797552000,
+          517990
+        ],
+        [
+          1797638400,
+          470750
+        ],
+        [
+          1797724800,
+          505205
+        ],
+        [
+          1797811200,
+          523266
         ]
       ]
     },
@@ -8301,52 +9095,80 @@
         [
           1797206400,
           0
+        ],
+        [
+          1797292800,
+          0
+        ],
+        [
+          1797379200,
+          0
+        ],
+        [
+          1797465600,
+          0
+        ],
+        [
+          1797552000,
+          0
+        ],
+        [
+          1797638400,
+          0
+        ],
+        [
+          1797724800,
+          0
+        ],
+        [
+          1797811200,
+          0
         ]
       ]
     }
   },
   "valueCapture": {
     "protocolRevenue1y": 0,
-    "potentialFeeSwitchRevenue1y": 60694746.300000004,
+    "potentialFeeSwitchRevenue1y": 60896926.58250001,
     "takeRate": 0,
     "takeRateCap": 0.25,
     "note": "revenue=$0 是 Morpho 真实口径(fee switch 关)；抽成率=revenue/fees(现0%,上限25%)；potential=fees×25%"
   },
   "token": {
-    "priceUsd": 1.36,
-    "marketCapUsd": 961750954,
-    "fdvUsd": 1359522925,
-    "circulatingSupply": 707417974.6067524,
+    "priceUsd": 1.64,
+    "marketCapUsd": 1162233202,
+    "fdvUsd": 1636752818,
+    "circulatingSupply": 710084741.7465599,
     "totalSupply": 1000000000,
-    "circulatingRate": 0.7074179746067524,
-    "volume24hUsd": 11685625,
-    "turnoverCirc": 0.012150364864623779
+    "circulatingRate": 0.7100847417465599,
+    "volume24hUsd": 13457216,
+    "turnoverCirc": 0.01157875715204357
   },
   "unlocks": {
     "status": "ok",
     "horizonDays": 365,
-    "future12mTokens": 173613711.4770206,
-    "future12mUsd": 236114647.60874802,
+    "future12mTokens": 171550524.88705853,
+    "future12mUsd": 281342860.81477594,
     "byCategory": [
       {
         "label": "Founders",
-        "tokens": 71210958.90410967,
-        "usd": 96846904.10958916
+        "tokens": 69753424.65753433,
+        "usd": 114395616.4383563
       },
       {
         "label": "Users & Distributors",
-        "tokens": 65377084.80881557,
-        "usd": 88912835.33998919
+        "tokens": 65368299.77049038,
+        "usd": 107204011.62360421
       },
       {
         "label": "Strategic Partners",
-        "tokens": 29075964.432283998,
-        "usd": 39543311.62790624
+        "tokens": 28479097.12722248,
+        "usd": 46705719.288644865
       },
       {
         "label": "Contributors",
-        "tokens": 7949703.331811346,
-        "usd": 10811596.531263432
+        "tokens": 7949703.331811331,
+        "usd": 13037513.464170583
       }
     ],
     "nextEvents": []
@@ -8358,38 +9180,38 @@
       "Founders",
       "Strategic Partners"
     ],
-    "teamAnnualReleaseTokens": 108236626.66820502,
-    "teamAnnualReleaseUsd": 147201812.26875883,
-    "teamCoreReleaseTokens": 79160662.23592103,
-    "teamCoreReleaseUsd": 107658500.6408526,
-    "investorReleaseTokens": 29075964.432283998,
-    "investorReleaseUsd": 39543311.62790624,
-    "teamCumulativeUnlocked": 374336983.5554362,
+    "teamAnnualReleaseTokens": 106182225.11656815,
+    "teamAnnualReleaseUsd": 174138849.19117177,
+    "teamCoreReleaseTokens": 77703127.98934567,
+    "teamCoreReleaseUsd": 127433129.90252689,
+    "investorReleaseTokens": 28479097.12722248,
+    "investorReleaseUsd": 46705719.288644865,
+    "teamCumulativeUnlocked": 376543845.1709708,
     "byLabel": [
       {
         "label": "Contributors",
-        "cumulativeUnlocked": 47723906.89183029,
-        "future12mTokens": 7949703.331811346,
-        "future12mUsd": 10811596.531263432,
-        "progressPct": 60.4,
+        "cumulativeUnlocked": 47876366.955728054,
+        "future12mTokens": 7949703.331811331,
+        "future12mUsd": 13037513.464170583,
+        "progressPct": 60.6,
         "relockApplied": false,
         "finalAllocationPct": 7.9
       },
       {
         "label": "Founders",
-        "cumulativeUnlocked": 80789041.0958905,
-        "future12mTokens": 71210958.90410967,
-        "future12mUsd": 96846904.10958916,
-        "progressPct": 53.15068493150685,
+        "cumulativeUnlocked": 82246575.34246585,
+        "future12mTokens": 69753424.65753433,
+        "future12mUsd": 114395616.4383563,
+        "progressPct": 54.10958904109589,
         "relockApplied": true,
         "finalAllocationPct": 15.2
       },
       {
         "label": "Strategic Partners",
-        "cumulativeUnlocked": 245824035.5677154,
-        "future12mTokens": 29075964.432283998,
-        "future12mUsd": 39543311.62790624,
-        "progressPct": 89.4,
+        "cumulativeUnlocked": 246420902.87277693,
+        "future12mTokens": 28479097.12722248,
+        "future12mUsd": 46705719.288644865,
+        "progressPct": 89.6,
         "relockApplied": false,
         "finalAllocationPct": 27.5
       }
@@ -8423,44 +9245,81 @@
       "revenueNote": "商业收入(Berachain 许可费低7位数 USDC+BERA、机构合作、performance fee)经 MIP 94 全部导向 Morpho Association(法国非营利)，不进 DAO 金库、不分持币人。协议费本身=$0。",
       "budgetNote": "MIP 131 官方批准 150M MORPHO 作 Association 2026–2030 运营预算(R&D/生态/机构BD)，官方未披露年度细分。贡献者(Morpho Labs 员工)另占 7.9% 供应，MIP 80/129 年度审批。",
       "sources": "MIP 131 / MIP 94 / MIP 129 (forum.morpho.org)",
-      "budgetValueUsd": 204000000,
+      "budgetValueUsd": 246000000,
       "budgetPerYearTokens": 30000000,
-      "budgetPerYearUsd": 40800000
+      "budgetPerYearUsd": 49200000
     },
     "note": "团队年释放价值=未来12月insiders解锁×现价(可变现估算)；协议手续费贡献≈0；商业收入进Association非DAO；Association运营预算见association(MIP131官方)"
   },
   "risk": {
-    "status": "unavailable"
+    "status": "ok",
+    "marketCount": 9112,
+    "lossCoverage": "unavailable",
+    "concentrationBasis": "已估值供给子集，非所有市场的完整集中度",
+    "realizedBadDebtUsd": null,
+    "nominalBadDebtUsd": null,
+    "distressedMarkets": [],
+    "top1Pair": "wstUSR/USDC",
+    "top1Share": 0.20672932199337798,
+    "top5Share": 0.5572646950681107,
+    "warnedCount": 0,
+    "pulled": 774,
+    "pulledSupplyUsd": 6982307341.949249,
+    "tailStatus": "partial",
+    "tailPages": {
+      "ok": 10,
+      "total": 10,
+      "pageSize": 1000,
+      "truncatedByCap": false
+    },
+    "tailOnlyCount": 0,
+    "tailRealizedUsd": null,
+    "coverage": "REST库存9112市场；坏账旧口径暂无等价来源，不提供0值或健康判断；集中度仅针对已估值供给子集",
+    "note": "realized=真实社会化损失(headline)；nominal=名义坏账含抵押品脱锚未实现，勿当系统性损失"
   },
   "apy": {
-    "status": "unavailable"
+    "status": "ok",
+    "supplyApy": 0.04192837502269088,
+    "borrowApy": 0.048245340165914634,
+    "spread": 0.006316965143223753,
+    "spreadRatio": 0.13093420258826766,
+    "estimatedFeesAnnual": 183551330.13021278,
+    "marketsCounted": 77,
+    "marketsTotal": 9112,
+    "capPct": 50,
+    "window": "7天已实现基础APY（不含Merkl）",
+    "coverageBasis": "7天已实现基础APY，不含Merkl奖励；按已估值供给取前80市场",
+    "curatorFee": null,
+    "supplyApyChangePp": 0.16648653254997398,
+    "borrowApyChangePp": 0.1140770255184706,
+    "prevAt": "2026-12-14"
   },
   "periods": {
     "fees": {
-      "week": 3520535,
-      "month": 45000776.62,
-      "year": 242857353.20000002
+      "week": 3766975,
+      "month": 38166561.05,
+      "year": 243750246.33000004
     },
     "feesChange": {
-      "week": -0.8606364486632812,
-      "month": 0.34629453394406173,
-      "year": 0.5077003171898068
+      "week": 0.07032085971742433,
+      "month": -0.009843718661629195,
+      "year": 0.5131064329225111
     },
     "feesCoverage": {
       "trimmedDays": 0,
       "outage": false,
-      "coveredThrough": "2026-12-14",
+      "coveredThrough": "2026-12-21",
       "lagDays": 0
     },
     "feesWeekRange": {
-      "start": 1796601600,
-      "end": 1797206400,
+      "start": 1797206400,
+      "end": 1797811200,
       "complete": true
     },
     "wow": {
-      "fees": -0.8606364486632812,
-      "tvl": 0.08627830040543884,
-      "borrowed": 0.04028775726041019
+      "fees": 0.07032085971742433,
+      "tvl": 0.02473865761690321,
+      "borrowed": 0.0594891723065642
     }
   },
   "governance": {
@@ -8508,10 +9367,6 @@
   },
   "charts": {
     "tvlWeekly": [
-      {
-        "t": 1750636800,
-        "v": 4177197066
-      },
       {
         "t": 1751241600,
         "v": 4519457435
@@ -8758,74 +9613,74 @@
       },
       {
         "t": 1788134400,
-        "v": 9772696719
+        "v": 9772693391
       },
       {
         "t": 1788739200,
-        "v": 9725474231
+        "v": 9725474470
       },
       {
         "t": 1789344000,
-        "v": 10732032308
+        "v": 10732034327
       },
       {
         "t": 1789948800,
-        "v": 11035605286
+        "v": 11035610989
       },
       {
         "t": 1790553600,
-        "v": 11308620065
+        "v": 11308619897
       },
       {
         "t": 1791158400,
-        "v": 11276078346
+        "v": 11276079693
       },
       {
         "t": 1791763200,
-        "v": 11022155189
+        "v": 11022151129
       },
       {
         "t": 1792368000,
-        "v": 11303479526
+        "v": 11303555851
       },
       {
         "t": 1792972800,
-        "v": 11125446422
+        "v": 11125482801
       },
       {
         "t": 1793577600,
-        "v": 11088498936
+        "v": 11088623503
       },
       {
         "t": 1794182400,
-        "v": 10094447963
+        "v": 10094466046
       },
       {
         "t": 1794787200,
-        "v": 9453973753
+        "v": 9453999687
       },
       {
         "t": 1795392000,
-        "v": 9481787618
+        "v": 9482368782
       },
       {
         "t": 1795996800,
-        "v": 7963009549
+        "v": 7962932138
       },
       {
         "t": 1796601600,
-        "v": 8650044479
+        "v": 8649362278
       },
       {
         "t": 1797206400,
-        "v": 8585725412
+        "v": 8863335890
+      },
+      {
+        "t": 1797811200,
+        "v": 8685844206
       }
     ],
     "feesWeekly": [
-      {
-        "t": 1750032000,
-        "v": 2007968
-      },
       {
         "t": 1750636800,
         "v": 1905590
@@ -9048,98 +9903,98 @@
       },
       {
         "t": 1783900800,
-        "v": 3270681.0700000003
+        "v": 3270680.06
       },
       {
         "t": 1784505600,
-        "v": 3500397.85
+        "v": 3500389.38
       },
       {
         "t": 1785110400,
-        "v": 3685665.8
+        "v": 3685663.49
       },
       {
         "t": 1785715200,
-        "v": 3752857.05
+        "v": 3752643.9799999995
       },
       {
         "t": 1786320000,
-        "v": 3851588.8600000003
+        "v": 3850729.92
       },
       {
         "t": 1786924800,
-        "v": 4027940.42
+        "v": 4027922.5300000003
       },
       {
         "t": 1787529600,
-        "v": 5172041.19
+        "v": 5171833.0600000005
       },
       {
         "t": 1788134400,
-        "v": 4226135.859999999
+        "v": 4225906.95
       },
       {
         "t": 1788739200,
-        "v": 4327426.74
+        "v": 4327420.55
       },
       {
         "t": 1789344000,
-        "v": 4594662.970000001
+        "v": 4594584.36
       },
       {
         "t": 1789948800,
-        "v": 4846881
+        "v": 4846116
       },
       {
         "t": 1790553600,
-        "v": 5024721.77
+        "v": 5022684
       },
       {
         "t": 1791158400,
-        "v": 5538297
+        "v": 5537947
       },
       {
         "t": 1791763200,
-        "v": 5558383
+        "v": 5558234
       },
       {
         "t": 1792368000,
-        "v": 5569367
+        "v": 5569273
       },
       {
         "t": 1792972800,
-        "v": 7172295
+        "v": 7161671
       },
       {
         "t": 1793577600,
-        "v": 7975795
+        "v": 7973404
       },
       {
         "t": 1794182400,
-        "v": 11725702
+        "v": 11720468
       },
       {
         "t": 1794787200,
-        "v": 9904965
+        "v": 9903755
       },
       {
         "t": 1795392000,
-        "v": 4457498.62
+        "v": 4443378.05
       },
       {
         "t": 1795996800,
-        "v": 25261519
+        "v": 25259094
       },
       {
         "t": 1796601600,
-        "v": 3520535
+        "v": 3519482
+      },
+      {
+        "t": 1797206400,
+        "v": 3766975
       }
     ],
     "borrowFlowWeekly": [
-      {
-        "t": 1750032000,
-        "v": 67554350
-      },
       {
         "t": 1750636800,
         "v": 31449116
@@ -9390,70 +10245,70 @@
       },
       {
         "t": 1788134400,
-        "v": 55082358
+        "v": 55010651
       },
       {
         "t": 1788739200,
-        "v": 118198312
+        "v": 118143137
       },
       {
         "t": 1789344000,
-        "v": 191170104
+        "v": 191156176
       },
       {
         "t": 1789948800,
-        "v": 255605629
+        "v": 255106873
       },
       {
         "t": 1790553600,
-        "v": 90555952
+        "v": 90954764
       },
       {
         "t": 1791158400,
-        "v": 226071919
+        "v": 226019820
       },
       {
         "t": 1791763200,
-        "v": -134211199
+        "v": -133918698
       },
       {
         "t": 1792368000,
-        "v": 171873568
+        "v": 171873589
       },
       {
         "t": 1792972800,
-        "v": -179274343
+        "v": -179268476
       },
       {
         "t": 1793577600,
-        "v": 143308567
+        "v": 143269646
       },
       {
         "t": 1794182400,
-        "v": -240969656
+        "v": -240929695
       },
       {
         "t": 1794787200,
-        "v": -677439392
+        "v": -677524363
       },
       {
         "t": 1795392000,
-        "v": -3359962
+        "v": -3291898
       },
       {
         "t": 1795996800,
-        "v": -1003439032
+        "v": -1003471658
       },
       {
         "t": 1796601600,
-        "v": 153999503
+        "v": 154041688
+      },
+      {
+        "t": 1797206400,
+        "v": 236557955
       }
     ],
     "depositFlowWeekly": [
-      {
-        "t": 1750032000,
-        "v": 119879847
-      },
       {
         "t": 1750636800,
         "v": 60681652
@@ -9704,431 +10559,435 @@
       },
       {
         "t": 1788134400,
-        "v": 193927266
+        "v": 193923938
       },
       {
         "t": 1788739200,
-        "v": -47222488
+        "v": -47218921
       },
       {
         "t": 1789344000,
-        "v": 1006558077
+        "v": 1006559857
       },
       {
         "t": 1789948800,
-        "v": 303572978
+        "v": 303576662
       },
       {
         "t": 1790553600,
-        "v": 273014779
+        "v": 273008908
       },
       {
         "t": 1791158400,
-        "v": -32541719
+        "v": -32540204
       },
       {
         "t": 1791763200,
-        "v": -253923157
+        "v": -253928564
       },
       {
         "t": 1792368000,
-        "v": 281324337
+        "v": 281404722
       },
       {
         "t": 1792972800,
-        "v": -178033104
+        "v": -178073050
       },
       {
         "t": 1793577600,
-        "v": -36947486
+        "v": -36859298
       },
       {
         "t": 1794182400,
-        "v": -994050973
+        "v": -994157457
       },
       {
         "t": 1794787200,
-        "v": -640474210
+        "v": -640466359
       },
       {
         "t": 1795392000,
-        "v": 27813865
+        "v": 28369095
       },
       {
         "t": 1795996800,
-        "v": -1518778069
+        "v": -1519436644
       },
       {
         "t": 1796601600,
-        "v": 687034930
+        "v": 686430140
+      },
+      {
+        "t": 1797206400,
+        "v": 213973612
       }
     ],
     "allocation": [
       {
         "label": "Founders",
-        "pct": 13.386186218566346,
+        "pct": 13.549201863763907,
         "finalPct": 15.2
       },
       {
         "label": "Merkl Campaigns",
-        "pct": 1.4380012024694202,
+        "pct": 1.4385710757613477,
         "finalPct": 0.9
       },
       {
         "label": "Market Makers",
-        "pct": 1.590653706926764,
+        "pct": 1.5814924493880307,
         "finalPct": 1
       },
       {
         "label": "URD Rewards",
-        "pct": 4.02762045654775,
+        "pct": 4.004429603094734,
         "finalPct": 2.4
       },
       {
         "label": "Strategic Partners",
-        "pct": 40.73134514869617,
+        "pct": 40.59508304840396,
         "finalPct": 27.5
       },
       {
         "label": "Contributors",
-        "pct": 7.907521813178915,
+        "pct": 7.887095087980681,
         "finalPct": 7.9
       },
       {
         "label": "Users & Distributors",
-        "pct": 30.918671453614632,
-        "finalPct": 45.2
+        "pct": 30.944126871607335,
+        "finalPct": 45.1
       }
     ],
     "supplyBreakdown": {
-      "circulating": 707417974.6067524,
-      "locked": 292582025.3932476,
+      "circulating": 710084741.7465599,
+      "locked": 289915258.25344014,
       "total": 1000000000
     },
     "unlockTimeline": [
       {
-        "t": 1734179145,
-        "total": 273315644.79990155,
-        "team": 198533759.48746556
+        "t": 1734785083,
+        "total": 277134314.8574077,
+        "team": 200158812.14395592
       },
       {
-        "t": 1736808945,
-        "total": 288518114.48175323,
-        "team": 205498270.87242424
+        "t": 1737414883,
+        "total": 292173487.63108057,
+        "team": 207123323.5289146
       },
       {
-        "t": 1739438745,
-        "total": 303763080.2386706,
-        "team": 212694932.63688156
+        "t": 1740044683,
+        "total": 306874541.9920422,
+        "team": 214319985.29337192
       },
       {
-        "t": 1742068545,
-        "total": 317146653.19133127,
-        "team": 219659444.02184018
+        "t": 1742674483,
+        "total": 320316516.88329196,
+        "team": 221284496.67833054
       },
       {
-        "t": 1744698345,
-        "total": 330927721.7421267,
-        "team": 226856105.78629747
+        "t": 1745304283,
+        "total": 333960748.8213986,
+        "team": 228481158.44278783
       },
       {
-        "t": 1747328145,
-        "total": 344117473.87718135,
-        "team": 233820617.17125615
+        "t": 1747934083,
+        "total": 347191241.79513687,
+        "team": 235445669.82774654
       },
       {
-        "t": 1749957945,
-        "total": 357636905.5887868,
-        "team": 241017278.93571356
+        "t": 1750563883,
+        "total": 360643975.5677787,
+        "team": 242642331.59220392
       },
       {
-        "t": 1752587745,
-        "total": 370731725.1110429,
-        "team": 247981790.3206723
+        "t": 1753193683,
+        "total": 373359389.49268514,
+        "team": 249186102.23642194
       },
       {
-        "t": 1755217545,
-        "total": 379282226.5380789,
-        "team": 249708822.45549998
+        "t": 1755823483,
+        "total": 380971956.76196504,
+        "team": 249861282.51939774
       },
       {
-        "t": 1757847345,
-        "total": 386566373.0218758,
-        "team": 250362222.72934753
+        "t": 1758453283,
+        "total": 388239485.9589263,
+        "team": 250514682.79324532
       },
       {
-        "t": 1760477145,
-        "total": 393823592.91864944,
-        "team": 251015623.0031951
+        "t": 1761083083,
+        "total": 395492315.1392438,
+        "team": 251168083.06709287
       },
       {
-        "t": 1763106945,
-        "total": 401128626.4189677,
-        "team": 251690803.2861709
+        "t": 1763712883,
+        "total": 404901110.9321331,
+        "team": 252013796.86580056
       },
       {
-        "t": 1765736745,
-        "total": 417006402.19182,
-        "team": 259264913.6025573
+        "t": 1766342683,
+        "total": 420695486.36298907,
+        "team": 261471775.218092
       },
       {
-        "t": 1768366545,
-        "total": 433329277.81671596,
-        "team": 269038157.8999251
+        "t": 1768972483,
+        "total": 436981340.22972167,
+        "team": 271245019.5154598
       },
       {
-        "t": 1770996345,
-        "total": 449238925.12148654,
-        "team": 278496136.2522166
+        "t": 1771602283,
+        "total": 452846715.6063793,
+        "team": 280702997.86775124
       },
       {
-        "t": 1773626145,
-        "total": 465577294.05490506,
-        "team": 288269380.5495844
+        "t": 1774232083,
+        "total": 469131031.2884793,
+        "team": 290476242.16511905
       },
       {
-        "t": 1776255945,
-        "total": 480791098.455594,
-        "team": 297727358.90187585
+        "t": 1776861883,
+        "total": 484322909.28409934,
+        "team": 299934220.5174105
       },
       {
-        "t": 1778885745,
-        "total": 495861885.3437439,
-        "team": 307185337.25416726
+        "t": 1779491683,
+        "total": 499321528.94062114,
+        "team": 309392198.869702
       },
       {
-        "t": 1781515545,
-        "total": 511238785.0211183,
-        "team": 316958581.5515351
+        "t": 1782121483,
+        "total": 514704591.5873354,
+        "team": 319165443.16706973
       },
       {
-        "t": 1784145345,
-        "total": 526205021.3421116,
-        "team": 326416559.9038265
+        "t": 1784751283,
+        "total": 529683476.23079526,
+        "team": 328623421.51936114
       },
       {
-        "t": 1786775145,
-        "total": 541723676.8134508,
-        "team": 336189804.2011942
+        "t": 1787381083,
+        "total": 545290599.4962077,
+        "team": 338396665.81672895
       },
       {
-        "t": 1789404945,
-        "total": 556834694.8897074,
-        "team": 345647782.55348563
+        "t": 1790010883,
+        "total": 560325771.2673845,
+        "team": 347854644.1690203
       },
       {
-        "t": 1792034745,
-        "total": 572386505.6061575,
-        "team": 355421026.85085344
+        "t": 1792640683,
+        "total": 575879936.987227,
+        "team": 357627888.46638805
       },
       {
-        "t": 1794664545,
-        "total": 587434440.0830998,
-        "team": 364879005.2031448
+        "t": 1795270483,
+        "total": 591932443.4188685,
+        "team": 367085866.81867945
       },
       {
-        "t": 1797294345,
-        "total": 604019834.8500109,
-        "team": 374652249.50051254
+        "t": 1797900283,
+        "total": 607515908.4793736,
+        "team": 376859111.11604726
       },
       {
-        "t": 1799924145,
-        "total": 618851272.2276843,
-        "team": 384110227.8528039
+        "t": 1800530083,
+        "total": 622346623.7991025,
+        "team": 386317089.4683386
       },
       {
-        "t": 1802553945,
-        "total": 633682709.6053576,
-        "team": 393568206.20509523
+        "t": 1803159883,
+        "total": 637177339.1188314,
+        "team": 395775067.82062995
       },
       {
-        "t": 1805183745,
-        "total": 649008528.2289536,
-        "team": 403341450.502463
+        "t": 1805789683,
+        "total": 652502411.6158845,
+        "team": 405548312.1179976
       },
       {
-        "t": 1807813545,
-        "total": 663839965.6066271,
-        "team": 412799428.8547543
+        "t": 1808419483,
+        "total": 667333126.9356134,
+        "team": 415006290.47028893
       },
       {
-        "t": 1810443345,
-        "total": 679165784.230223,
-        "team": 422572673.152122
+        "t": 1811049283,
+        "total": 682658199.4326667,
+        "team": 424779534.7676567
       },
       {
-        "t": 1813073145,
-        "total": 693997221.6078963,
-        "team": 432030651.50441337
+        "t": 1813679083,
+        "total": 697488914.7523956,
+        "team": 434237513.119948
       },
       {
-        "t": 1815702945,
-        "total": 709323040.2314923,
-        "team": 441803895.80178106
+        "t": 1816308883,
+        "total": 712813987.2494487,
+        "team": 444010757.41731566
       },
       {
-        "t": 1818332745,
-        "total": 724154477.6091657,
-        "team": 451261874.1540724
+        "t": 1818938683,
+        "total": 727644702.5691776,
+        "team": 453468735.769607
       },
       {
-        "t": 1820962545,
-        "total": 738985914.986839,
-        "team": 460719852.50636375
+        "t": 1821568483,
+        "total": 742475417.8889065,
+        "team": 462926714.12189835
       },
       {
-        "t": 1823592345,
-        "total": 754311733.610435,
-        "team": 470493096.80373144
+        "t": 1824198283,
+        "total": 757800490.3859597,
+        "team": 472699958.4192661
       },
       {
-        "t": 1826222145,
-        "total": 769143170.9881084,
-        "team": 479951075.1560228
+        "t": 1826828083,
+        "total": 772545938.9478227,
+        "team": 482072670.0136914
       },
       {
-        "t": 1828851945,
-        "total": 777340060.3910834,
-        "team": 482595390.2327695
+        "t": 1829457883,
+        "total": 778772947.4304839,
+        "team": 482747850.2966672
       },
       {
-        "t": 1831481745,
-        "total": 783366919.6903129,
-        "team": 483248790.50661695
+        "t": 1832087683,
+        "total": 784799084.671769,
+        "team": 483401250.57051474
       },
       {
-        "t": 1834111545,
-        "total": 789594674.2995169,
-        "team": 483923970.78959274
+        "t": 1834717483,
+        "total": 791026093.1544302,
+        "team": 484076430.8534905
       },
       {
-        "t": 1836741345,
-        "total": 795621533.5987464,
-        "team": 484577371.0634402
+        "t": 1837347283,
+        "total": 797052230.3957152,
+        "team": 484729831.127338
       },
       {
-        "t": 1839371145,
-        "total": 801849288.2079504,
-        "team": 485252551.346416
+        "t": 1839977083,
+        "total": 803279238.8783765,
+        "team": 485405011.4103137
       },
       {
-        "t": 1842000945,
-        "total": 807876147.50718,
-        "team": 485905951.62026346
+        "t": 1842606883,
+        "total": 809305376.1196616,
+        "team": 486058411.68416125
       },
       {
-        "t": 1844630745,
-        "total": 813903006.8064096,
-        "team": 486559351.89411104
+        "t": 1845236683,
+        "total": 815331513.3609467,
+        "team": 486711811.95800877
       },
       {
-        "t": 1847260545,
-        "total": 820130761.4156135,
-        "team": 487234532.1770868
+        "t": 1847866483,
+        "total": 821558521.8436079,
+        "team": 487386992.2409845
       },
       {
-        "t": 1849890345,
-        "total": 826157620.7148432,
-        "team": 487887932.4509343
+        "t": 1850496283,
+        "total": 827584659.084893,
+        "team": 488040392.514832
       },
       {
-        "t": 1852520145,
-        "total": 832385375.3240471,
-        "team": 488563112.73391
+        "t": 1853126083,
+        "total": 833811667.5675542,
+        "team": 488715572.79780775
       },
       {
-        "t": 1855149945,
-        "total": 838412234.6232767,
-        "team": 489216513.00775754
+        "t": 1855755883,
+        "total": 839837804.8088393,
+        "team": 489368973.0716553
       },
       {
-        "t": 1857779745,
-        "total": 844639989.2324805,
-        "team": 489891693.2907333
+        "t": 1858385683,
+        "total": 846064813.2915006,
+        "team": 490044153.35463107
       },
       {
-        "t": 1860409545,
-        "total": 850666848.5317101,
-        "team": 490545093.5645808
+        "t": 1861015483,
+        "total": 852090950.5327857,
+        "team": 490697553.6284785
       },
       {
-        "t": 1863039345,
-        "total": 856693707.8309402,
-        "team": 491198493.83842826
+        "t": 1863645283,
+        "total": 858117087.77407,
+        "team": 491350953.90232605
       },
       {
-        "t": 1865669145,
-        "total": 862921462.4401453,
-        "team": 491873674.12140405
+        "t": 1866275083,
+        "total": 864344096.2567303,
+        "team": 492026134.1853018
       },
       {
-        "t": 1868298945,
-        "total": 868948321.7393757,
-        "team": 492527074.3952515
+        "t": 1868904883,
+        "total": 870370233.4980145,
+        "team": 492679534.4591493
       },
       {
-        "t": 1870928745,
-        "total": 875176076.3485806,
-        "team": 493202254.6782273
+        "t": 1871534683,
+        "total": 876597241.9806747,
+        "team": 493354714.74212503
       },
       {
-        "t": 1873558545,
-        "total": 881202935.647811,
-        "team": 493855654.9520748
+        "t": 1874164483,
+        "total": 882623379.2219589,
+        "team": 494008115.01597255
       },
       {
-        "t": 1876188345,
-        "total": 887430690.257016,
-        "team": 494530835.23505056
+        "t": 1876794283,
+        "total": 888850387.7046193,
+        "team": 494683295.2989483
       },
       {
-        "t": 1878818145,
-        "total": 893457549.5562465,
-        "team": 495184235.5088981
+        "t": 1879424083,
+        "total": 894876524.9459034,
+        "team": 495336695.5727958
       },
       {
-        "t": 1881447945,
-        "total": 899685304.1654513,
-        "team": 495859415.7918738
+        "t": 1882053883,
+        "total": 901103533.4285638,
+        "team": 496011875.85577154
       },
       {
-        "t": 1884077745,
-        "total": 905712163.4646819,
-        "team": 496512816.06572133
+        "t": 1884683683,
+        "total": 907129670.669848,
+        "team": 496665276.1296191
       },
       {
-        "t": 1886707545,
-        "total": 911739022.7639122,
-        "team": 497166216.33956885
+        "t": 1887313483,
+        "total": 913155807.9111321,
+        "team": 497318676.4034666
       },
       {
-        "t": 1889337345,
-        "total": 917966777.3731172,
-        "team": 497841396.6225446
+        "t": 1889943283,
+        "total": 919382816.3937924,
+        "team": 497993856.6864424
       }
     ],
-    "nowSec": 1797251145
+    "nowSec": 1797857083
   },
   "volume": {
     "borrow": {
-      "week": 153999503,
-      "month": -1660058250,
-      "year": 921705250
+      "week": 236557955,
+      "month": -797149473,
+      "year": 1174465990
     },
     "deposit": {
-      "week": 687034930,
-      "month": -2028665013,
-      "year": 2865668090
+      "week": 213973612,
+      "month": -703532205,
+      "year": 3125283271
     },
     "note": "净流量(存量尾随窗口差分:现在 vs 7/30/365 天前),非gross借款+还款总额"
   },
   "valuation": {
     "pe": null,
-    "ps": 3.961425875504483,
-    "psFdv": 5.599837744935099,
-    "fwdPe": 15.845703502017932,
-    "fwdPeFdv": 22.399350979740397,
-    "mcapToTvl": 0.11201743680690257,
+    "ps": 4.771313049869054,
+    "psFdv": 6.719357239575185,
+    "fwdPe": 19.085252199476216,
+    "fwdPeFdv": 26.87742895830074,
+    "mcapToTvl": 0.13380774211691668,
     "note": "revenue=$0 → 传统 PE 不适用；PS=市值/fees；Forward PE=市值/潜在fee switch收入(假设未激活)"
   },
   "insiderHoldings": {
@@ -10142,26 +11001,26 @@
         "label": "Association 运营金库",
         "address": "0x6ABfd6139c7C3CC270ee2Ce132E309F59cAaF6a2",
         "kind": "Morpho Association 运营预算金库（MIP 131 落点，链上转账验证）",
-        "balance": 76043327.2416491,
-        "prevBalance": 76257893.74851544,
-        "changeTokens": -214566.50686633587,
-        "changeUsd": -291810.4493382168
+        "balance": 73800184.06561948,
+        "prevBalance": 76043327.2416491,
+        "changeTokens": -2243143.1760296226,
+        "changeUsd": -3678754.808688581
       }
     ],
     "tokenContract": "0x58d97b57bb95320f9a05dc918aef65434969c2b2",
-    "prevAt": "2026-12-07T12:36:35.953Z",
-    "totalUsd": 103418925.04864278,
-    "shareOfCirculating": 0.10749419716670465,
-    "shareOfTotal": 0.07604332724164911
+    "prevAt": "2026-12-14T12:25:45.644Z",
+    "totalUsd": 121032301.86761595,
+    "shareOfCirculating": 0.10393151651744674,
+    "shareOfTotal": 0.07380018406561949
   },
   "crossCheck": [
     {
       "metric": "价格",
       "sourceA": "CoinGecko",
-      "valueA": 1.36,
+      "valueA": 1.64,
       "sourceB": "DefiLlama",
-      "valueB": 1.355137169,
-      "deviation": 0.0035820149755388417,
+      "valueB": 1.6344904961035016,
+      "deviation": 0.003365106054242244,
       "thresholdPct": 1,
       "signFlip": false,
       "status": "ok",
@@ -10170,7 +11029,7 @@
     {
       "metric": "净TVL余额路径对照",
       "sourceA": "DefiLlama协议TVL",
-      "valueA": 8585725413.962841,
+      "valueA": 8685844209.107721,
       "sourceB": "REST市场库存净值",
       "valueB": null,
       "deviation": null,
@@ -10183,11 +11042,13 @@
     {
       "metric": "手续费模型口径对照",
       "sourceA": "DL近1年实际手续费",
-      "valueA": 242778985.20000002,
+      "valueA": 243587706.33000004,
       "sourceB": "REST已估值APY样本年化利息",
-      "valueB": null,
-      "deviation": null,
-      "status": "missing",
+      "valueB": 183551330.13021278,
+      "deviation": 0.28110929264307377,
+      "thresholdPct": 30,
+      "signFlip": false,
+      "status": "ok",
       "approx": true,
       "scopeOnly": true,
       "note": "采样范围与时间口径不同，仅作参考，不判一致或异常"
@@ -10197,7 +11058,7 @@
       "sourceA": "REST账本估值",
       "valueA": null,
       "sourceB": "DefiLlama存储余额/排除后估值",
-      "valueB": 4006724565,
+      "valueB": 4231424069,
       "deviation": null,
       "status": "missing",
       "approx": true,
@@ -10729,24 +11590,132 @@
         "custodyRaw": "0",
         "knownLedgerUsd": 227617.48533907635,
         "verifiedDirectCall": true,
-        "status": "待核实，非已确认资损"
-      }
+        "status": "已知事件，非待核实",
+        "category": "known",
+        "attribution": "2026-05-29 01:51:59 SGT Resolv 将 Morpho 拉黑并销毁其持有的 6,023,455.92 wstUSR（tx 0x19388c23…），Morpho 账本未同步扣减；按脱锚价约 $0.228M；Morpho 标记未实现坏账",
+        "evidence": {
+          "burnTx": "0x19388c23f35f575fe80013508735072e03f905e9c334a505f98eb3c6f2f7040e",
+          "burnBlock": 25195458,
+          "burnTimeSgt": "2026-05-29 01:51:59",
+          "balanceBeforeRaw": "6023455924168836546314296",
+          "balanceAfterRaw": "0",
+          "events": [
+            "AddedToBlacklist(Morpho)",
+            "BurnedFromBlacklist(Morpho, 6023455924168836546314296)"
+          ],
+          "verifiedAt": "2026-12-17",
+          "source": "Ethereum 归档 eth_call（drpc 公共节点）+ Blockscout 交易日志"
+        }
+      },
+      "emptyMarketsVerified": {
+        "block": 26532435,
+        "markets": [
+          "1:0x6ce3b99a54d5db5c642361a6cb0419d2b0db7fd3f85e78f6cdd0dec80d21ba19",
+          "1:0x93dcb7701a3cb2c3002f6a3b88311b2158687a08e00cdc4c28803cbae5f1aba0"
+        ],
+        "result": "链上 market() 供给、份额、借出全为 0（空市场），不再列为历史缺口",
+        "verifiedAt": "2026-12-17"
+      },
+      "unpricedTokensNote": "237币缺估值：上游价格源缺口，缺失不按0计"
     }
   },
   "checks": [
     {
-      "level": "WARN",
-      "code": "custody-historical-unresolved",
-      "msg": "12月1日Ethereum历史子集仍待核：237币缺估值、2市场缺历史；wstUSR市场账本约6.023M枚而同块ERC20托管为0（账本估值约0.228M），须核代币升级/账本与资产范围，不能据此直接确认损失"
+      "level": "INFO",
+      "category": "known",
+      "scopes": [
+        "risk"
+      ],
+      "code": "custody-historical-wstusr-known",
+      "msg": "wstUSR托管差异已归因（已知事件）：2026-05-29 01:51:59 SGT Resolv 将 Morpho 拉黑并销毁其持有的 6,023,455.92 wstUSR（tx 0x19388c23…），Morpho 账本未同步扣减；按脱锚价约 $0.228M；Morpho 标记未实现坏账"
     },
     {
       "level": "WARN",
-      "code": "legacy-net-unresolved",
-      "msg": "旧11.69%/约912.7M差额尚未全链闭合；已证实市场库存与DL协议TVL范围不同（缺金库未分配资产/未消内部份额），停止不等价阈值比较；旧GraphQL聚合仍需同期逐项核实，不确认资损"
+      "category": "data",
+      "scopes": [
+        "risk"
+      ],
+      "code": "custody-historical-price-gap",
+      "msg": "12月1日Ethereum历史子集：237币缺估值（上游价格源缺口，缺失不按0计）；2个缺历史市场已于区块26532435链上核实供给与借出全为0（空市场），不再列为缺口"
+    },
+    {
+      "level": "INFO",
+      "category": "known",
+      "scopes": [
+        "risk"
+      ],
+      "code": "legacy-net-scope",
+      "msg": "原11月30日报11.69%对应1012.99M美元；后续分页补采912.73M属另一轮次；均为非同范围比较，不作实际亏损结论"
     },
     {
       "level": "WARN",
-      "msg": "REST限流，停止本轮请求并保留缺失；不绕过Retry-After"
+      "category": "data",
+      "scopes": [
+        "risk"
+      ],
+      "code": "legacy-net-archive-gap",
+      "msg": "原报告聚合值已恢复，但完整同期市场ID/固定区块/报价时点未恢复；可用分页补采8203行亦缺这些字段，净残差未闭合，不用后采值覆盖原报"
+    },
+    {
+      "level": "INFO",
+      "category": "known",
+      "scopes": [
+        "risk"
+      ],
+      "code": "legacy-reference-time",
+      "msg": "现有Ethereum归档块较原11月30日报晚14.66小时，属于补采范围参考；官方REST历史样本有原币余额但未恢复原报市场集合/报价，不能据此扣减历史差额"
+    },
+    {
+      "level": "INFO",
+      "category": "known",
+      "scopes": [
+        "risk"
+      ],
+      "code": "native-loan-coverage",
+      "msg": "原币存储账本9112/9112市场，各链固定区块；未模拟滚息，不代表完整美元净值/抵押品/坏账"
+    },
+    {
+      "level": "WARN",
+      "category": "data",
+      "scopes": [
+        "risk"
+      ],
+      "code": "loan-valuation-limits",
+      "msg": "借贷侧名义换算8844市场；缺有效报价148币（含精度冲突1币）；大额未归因0项，清单ok；未滚息账面值不当作TVL/可回收净值"
+    },
+    {
+      "level": "WARN",
+      "category": "risk",
+      "scopes": [
+        "risk"
+      ],
+      "code": "loan-broken-markets",
+      "msg": "官方有效清单确认6个大额市场/资产Broken，相关金库/仓位敞口需核对；按清单与非排除名义汇总分开，不等于协议已实现损失"
+    },
+    {
+      "level": "INFO",
+      "category": "known",
+      "scopes": [
+        "risk"
+      ],
+      "code": "loan-listed-large",
+      "msg": "1个大额市场在官方注册清单且未命中排除；仅规模大不作为异常结论，注册不代表无风险"
+    },
+    {
+      "level": "WARN",
+      "msg": "公共API限额下采集注册及风险观察市场774/9112；未采样8338，不得视为全量风险/规模估值"
+    },
+    {
+      "level": "WARN",
+      "msg": "REST没有旧接口等价的累计已实现/名义坏账和独立协议级USD聚合：本期暂缺，不填0，不以同一库存重算伪装双源"
+    },
+    {
+      "level": "WARN",
+      "msg": "REST库存9112市场；缺同一时点余额0个，非零持仓缺价/精度28币；全量发现不等于全量估值，美元合计仅为已覆盖子集"
+    },
+    {
+      "level": "WARN",
+      "msg": "V1金库费用仅覆盖可估值/可读取子集"
     },
     {
       "level": "WARN",
@@ -10754,7 +11723,11 @@
     },
     {
       "level": "OK",
-      "msg": "fees 序列有效覆盖到 2026-12-14（滞后 0 天）"
+      "msg": "fees 序列有效覆盖到 2026-12-21（滞后 0 天）"
+    },
+    {
+      "level": "WARN",
+      "msg": "市场规模估值不完整（分页、余额或报价有缺失），完整规模与净值暂缺，已覆盖子集单列"
     },
     {
       "level": "OK",
@@ -10766,7 +11739,11 @@
     },
     {
       "level": "OK",
-      "msg": "价格 双源一致（偏差 0.36%，CoinGecko vs DefiLlama）"
+      "msg": "APY 在合理区间：供给 4.2% / 借款 4.8%"
+    },
+    {
+      "level": "OK",
+      "msg": "价格 双源一致（偏差 0.34%，CoinGecko vs DefiLlama）"
     },
     {
       "level": "INFO",
@@ -10782,11 +11759,7 @@
     },
     {
       "level": "WARN",
-      "msg": "风险数据拉取失败: undefined —— 风险板块降级"
-    },
-    {
-      "level": "WARN",
-      "msg": "市场级聚合不可用(unavailable) —— 供给/借款/抵押/利用率沿用 2026-11-30 快照(stale)"
+      "msg": "REST未提供等价累计坏账数据：已实现/名义坏账本期暂缺，不能按0或历史数判健康"
     }
   ]
 }
