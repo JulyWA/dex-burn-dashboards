@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T12:11:30.024Z",
-  "lastWeek": "2026-12-07",
+  "generatedAt": "2026-12-21T12:11:03.825Z",
+  "lastWeek": "2026-12-14",
   "weeklyIncome": [
     {
       "week": "2024-01-01",
@@ -134,418 +134,418 @@
     },
     {
       "week": "2024-07-01",
-      "fees": 9754001,
-      "revenue": 1507964
+      "fees": 10015613,
+      "revenue": 1664746
     },
     {
       "week": "2024-07-08",
-      "fees": 7080521,
-      "revenue": 1138753
+      "fees": 7374559,
+      "revenue": 1327624
     },
     {
       "week": "2024-07-15",
-      "fees": 7636679,
-      "revenue": 1202411
+      "fees": 7961577,
+      "revenue": 1412391
     },
     {
       "week": "2024-07-22",
-      "fees": 7544783,
-      "revenue": 1234563
+      "fees": 7951696,
+      "revenue": 1492948
     },
     {
       "week": "2024-07-29",
-      "fees": 8224235,
-      "revenue": 1324471
+      "fees": 8701409,
+      "revenue": 1624373
     },
     {
       "week": "2024-08-05",
-      "fees": 19410995,
-      "revenue": 2331374
+      "fees": 19699269,
+      "revenue": 2517781
     },
     {
       "week": "2024-08-12",
-      "fees": 5523166,
-      "revenue": 975135
+      "fees": 5938320,
+      "revenue": 1249293
     },
     {
       "week": "2024-08-19",
-      "fees": 5808531,
-      "revenue": 1024395
+      "fees": 6318278,
+      "revenue": 1375850
     },
     {
       "week": "2024-08-26",
-      "fees": 6046093,
-      "revenue": 1014299
+      "fees": 6462057,
+      "revenue": 1309881
     },
     {
       "week": "2024-09-02",
-      "fees": 6261831,
-      "revenue": 1057871
+      "fees": 6736546,
+      "revenue": 1395662
     },
     {
       "week": "2024-09-09",
-      "fees": 5077133,
-      "revenue": 872342
+      "fees": 5393042,
+      "revenue": 1106994
     },
     {
       "week": "2024-09-16",
-      "fees": 5443249,
-      "revenue": 955485
+      "fees": 5901624,
+      "revenue": 1304262
     },
     {
       "week": "2024-09-23",
-      "fees": 5887776,
-      "revenue": 961366
+      "fees": 6270453,
+      "revenue": 1258715
     },
     {
       "week": "2024-09-30",
-      "fees": 6535620,
-      "revenue": 999144
+      "fees": 6914011,
+      "revenue": 1306391
     },
     {
       "week": "2024-10-07",
-      "fees": 6609334,
-      "revenue": 1041626
+      "fees": 7064719,
+      "revenue": 1410551
     },
     {
       "week": "2024-10-14",
-      "fees": 7255085,
-      "revenue": 1159011
+      "fees": 7943383,
+      "revenue": 1714690
     },
     {
       "week": "2024-10-21",
-      "fees": 8014019,
-      "revenue": 1290530
+      "fees": 9030241,
+      "revenue": 2139773
     },
     {
       "week": "2024-10-28",
-      "fees": 7927999,
-      "revenue": 1229722
+      "fees": 8658935,
+      "revenue": 1854909
     },
     {
       "week": "2024-11-04",
-      "fees": 9271816,
-      "revenue": 1546193
+      "fees": 10752394,
+      "revenue": 2809051
     },
     {
       "week": "2024-11-11",
-      "fees": 10824078,
-      "revenue": 1753796
+      "fees": 12404498,
+      "revenue": 3101129
     },
     {
       "week": "2024-11-18",
-      "fees": 13616688,
-      "revenue": 2074274
+      "fees": 14692590,
+      "revenue": 2992967
     },
     {
       "week": "2024-11-25",
-      "fees": 14809990,
-      "revenue": 2206858
+      "fees": 15406831,
+      "revenue": 2719061
     },
     {
       "week": "2024-12-02",
-      "fees": 22966784,
-      "revenue": 3183810
+      "fees": 23900019,
+      "revenue": 3982458
     },
     {
       "week": "2024-12-09",
-      "fees": 22143004,
-      "revenue": 3174752
+      "fees": 22811145,
+      "revenue": 3747635
     },
     {
       "week": "2024-12-16",
-      "fees": 21368273,
-      "revenue": 3052953
+      "fees": 22189879,
+      "revenue": 3756944
     },
     {
       "week": "2024-12-23",
-      "fees": 18539475,
-      "revenue": 2711402
+      "fees": 19561912,
+      "revenue": 3585996
     },
     {
       "week": "2024-12-30",
-      "fees": 17897193,
-      "revenue": 2625091
+      "fees": 19136281,
+      "revenue": 3683848
     },
     {
       "week": "2025-01-06",
-      "fees": 18202315,
-      "revenue": 2679503
+      "fees": 19747789,
+      "revenue": 3998642
     },
     {
       "week": "2025-01-13",
-      "fees": 17425093,
-      "revenue": 2505160
+      "fees": 18599546,
+      "revenue": 3508850
     },
     {
       "week": "2025-01-20",
-      "fees": 17595645,
-      "revenue": 2529848
+      "fees": 18902874,
+      "revenue": 3658560
     },
     {
       "week": "2025-01-27",
-      "fees": 18220941,
-      "revenue": 2496090
+      "fees": 19011016,
+      "revenue": 3198599
     },
     {
       "week": "2025-02-03",
-      "fees": 27704516,
-      "revenue": 3438587
+      "fees": 28150105,
+      "revenue": 3836123
     },
     {
       "week": "2025-02-10",
-      "fees": 11278756,
-      "revenue": 1647973
+      "fees": 11804415,
+      "revenue": 2118389
     },
     {
       "week": "2025-02-17",
-      "fees": 11451674,
-      "revenue": 1661115
+      "fees": 11962450,
+      "revenue": 2116594
     },
     {
       "week": "2025-02-24",
-      "fees": 17380135,
-      "revenue": 2340632
+      "fees": 17794529,
+      "revenue": 2714060
     },
     {
       "week": "2025-03-03",
-      "fees": 10976706,
-      "revenue": 1644175
+      "fees": 11311831,
+      "revenue": 1950732
     },
     {
       "week": "2025-03-10",
-      "fees": 11985737,
-      "revenue": 1704756
+      "fees": 12178043,
+      "revenue": 1863424
     },
     {
       "week": "2025-03-17",
-      "fees": 8186808,
-      "revenue": 1239685
+      "fees": 8326225,
+      "revenue": 1348337
     },
     {
       "week": "2025-03-24",
-      "fees": 8228960,
-      "revenue": 1220388
+      "fees": 8364918,
+      "revenue": 1324751
     },
     {
       "week": "2025-03-31",
-      "fees": 10493507,
-      "revenue": 1448947
+      "fees": 10631321,
+      "revenue": 1556908
     },
     {
       "week": "2025-04-07",
-      "fees": 10871820,
-      "revenue": 1493160
+      "fees": 10971390,
+      "revenue": 1571730
     },
     {
       "week": "2025-04-14",
-      "fees": 6899687,
-      "revenue": 1007610
+      "fees": 6984673,
+      "revenue": 1073065
     },
     {
       "week": "2025-04-21",
-      "fees": 7456462,
-      "revenue": 1094062
+      "fees": 7549783,
+      "revenue": 1166179
     },
     {
       "week": "2025-04-28",
-      "fees": 7502227,
-      "revenue": 1099134
+      "fees": 7609839,
+      "revenue": 1181418
     },
     {
       "week": "2025-05-05",
-      "fees": 8995500,
-      "revenue": 1322678
+      "fees": 9113903,
+      "revenue": 1412631
     },
     {
       "week": "2025-05-12",
-      "fees": 11424974,
-      "revenue": 1611420
+      "fees": 11519361,
+      "revenue": 1684288
     },
     {
       "week": "2025-05-19",
-      "fees": 11182160,
-      "revenue": 1606253
+      "fees": 11275671,
+      "revenue": 1678233
     },
     {
       "week": "2025-05-26",
-      "fees": 11648607,
-      "revenue": 1669613
+      "fees": 11739840,
+      "revenue": 1740044
     },
     {
       "week": "2025-06-02",
-      "fees": 13061132,
-      "revenue": 1855312
+      "fees": 13165792,
+      "revenue": 1935224
     },
     {
       "week": "2025-06-09",
-      "fees": 13517313,
-      "revenue": 1933289
+      "fees": 13613779,
+      "revenue": 2008349
     },
     {
       "week": "2025-06-16",
-      "fees": 12897548,
-      "revenue": 1853938
+      "fees": 12969010,
+      "revenue": 1910512
     },
     {
       "week": "2025-06-23",
-      "fees": 11900281,
-      "revenue": 1692841
+      "fees": 11954175,
+      "revenue": 1735746
     },
     {
       "week": "2025-06-30",
-      "fees": 12328374,
-      "revenue": 1740158
+      "fees": 12382108,
+      "revenue": 1783243
     },
     {
       "week": "2025-07-07",
-      "fees": 14222479,
-      "revenue": 2021046
+      "fees": 14277682,
+      "revenue": 2065354
     },
     {
       "week": "2025-07-14",
-      "fees": 19698778,
-      "revenue": 2826433
+      "fees": 19757517,
+      "revenue": 2873932
     },
     {
       "week": "2025-07-21",
-      "fees": 19660541,
-      "revenue": 2815842
+      "fees": 19717672,
+      "revenue": 2862138
     },
     {
       "week": "2025-07-28",
-      "fees": 19874731,
-      "revenue": 2812403
+      "fees": 19942251,
+      "revenue": 2867635
     },
     {
       "week": "2025-08-04",
-      "fees": 21134416,
-      "revenue": 3049407
+      "fees": 21193388,
+      "revenue": 3097589
     },
     {
       "week": "2025-08-11",
-      "fees": 27512755,
-      "revenue": 3797121
+      "fees": 27577533,
+      "revenue": 3849991
     },
     {
       "week": "2025-08-18",
-      "fees": 25903033,
-      "revenue": 3715284
+      "fees": 25972455,
+      "revenue": 3772276
     },
     {
       "week": "2025-08-25",
-      "fees": 24305060,
-      "revenue": 3481045
+      "fees": 24363806,
+      "revenue": 3529102
     },
     {
       "week": "2025-09-01",
-      "fees": 24657632,
-      "revenue": 3459751
+      "fees": 24719053,
+      "revenue": 3509531
     },
     {
       "week": "2025-09-08",
-      "fees": 25856270,
-      "revenue": 3572233
+      "fees": 25916549,
+      "revenue": 3621217
     },
     {
       "week": "2025-09-15",
-      "fees": 28585291,
-      "revenue": 3867458
+      "fees": 28645185,
+      "revenue": 3916340
     },
     {
       "week": "2025-09-22",
-      "fees": 27168630,
-      "revenue": 3588867
+      "fees": 27227270,
+      "revenue": 3636559
     },
     {
       "week": "2025-09-29",
-      "fees": 24281328,
-      "revenue": 3240463
+      "fees": 24339073,
+      "revenue": 3287483
     },
     {
       "week": "2025-10-06",
-      "fees": 38305448,
-      "revenue": 4790564
+      "fees": 38415269,
+      "revenue": 4885760
     },
     {
       "week": "2025-10-13",
-      "fees": 22343246,
-      "revenue": 3046697
+      "fees": 22482284,
+      "revenue": 3169061
     },
     {
       "week": "2025-10-20",
-      "fees": 21569999,
-      "revenue": 2896533
+      "fees": 21699783,
+      "revenue": 3011230
     },
     {
       "week": "2025-10-27",
-      "fees": 21030610,
-      "revenue": 2768867
+      "fees": 21139310,
+      "revenue": 2866739
     },
     {
       "week": "2025-11-03",
-      "fees": 27289175,
-      "revenue": 3423557
+      "fees": 27390141,
+      "revenue": 3514663
     },
     {
       "week": "2025-11-10",
-      "fees": 21969116,
-      "revenue": 2845131
+      "fees": 22068959,
+      "revenue": 2935508
     },
     {
       "week": "2025-11-17",
-      "fees": 24527734,
-      "revenue": 3029959
+      "fees": 24616326,
+      "revenue": 3110908
     },
     {
       "week": "2025-11-24",
-      "fees": 16385601,
-      "revenue": 3294837
+      "fees": 16474411,
+      "revenue": 3376180
     },
     {
       "week": "2025-12-01",
-      "fees": 15022263,
-      "revenue": 1914699
+      "fees": 15104885,
+      "revenue": 1990674
     },
     {
       "week": "2025-12-08",
-      "fees": 15449665,
-      "revenue": 1987151
+      "fees": 15536584,
+      "revenue": 2066911
     },
     {
       "week": "2025-12-15",
-      "fees": 14161991,
-      "revenue": 1845123
+      "fees": 14243017,
+      "revenue": 1919008
     },
     {
       "week": "2025-12-22",
-      "fees": 13824135,
-      "revenue": 1736614
+      "fees": 13902019,
+      "revenue": 1808135
     },
     {
       "week": "2025-12-29",
-      "fees": 14347001,
-      "revenue": 1773520
+      "fees": 14432827,
+      "revenue": 1852020
     },
     {
       "week": "2026-01-05",
-      "fees": 14185128,
-      "revenue": 1794500
+      "fees": 14266884,
+      "revenue": 1869898
     },
     {
       "week": "2026-01-12",
-      "fees": 14737994,
-      "revenue": 1887698
+      "fees": 14828088,
+      "revenue": 1970662
     },
     {
       "week": "2026-01-19",
-      "fees": 16169348,
-      "revenue": 2132124
+      "fees": 16253467,
+      "revenue": 2209838
     },
     {
       "week": "2026-01-26",
-      "fees": 24260529,
-      "revenue": 3025741
+      "fees": 24322648,
+      "revenue": 3083247
     },
     {
       "week": "2026-02-02",
@@ -559,8 +559,8 @@
     },
     {
       "week": "2026-02-16",
-      "fees": 10649068,
-      "revenue": 1459862
+      "fees": 10650781,
+      "revenue": 1461575
     },
     {
       "week": "2026-02-23",
@@ -674,28 +674,28 @@
     },
     {
       "week": "2026-07-27",
-      "fees": 6891289,
-      "revenue": 945780
+      "fees": 6905361,
+      "revenue": 957817
     },
     {
       "week": "2026-08-03",
-      "fees": 7041549,
-      "revenue": 958143
+      "fees": 7059884,
+      "revenue": 973824
     },
     {
       "week": "2026-08-10",
-      "fees": 7102386,
-      "revenue": 989901
+      "fees": 7127384,
+      "revenue": 1011277
     },
     {
       "week": "2026-08-17",
-      "fees": 7508680,
-      "revenue": 1017620
+      "fees": 7532460,
+      "revenue": 1037966
     },
     {
       "week": "2026-08-24",
-      "fees": 8189652,
-      "revenue": 1234003
+      "fees": 8198204,
+      "revenue": 1241334
     },
     {
       "week": "2026-08-31",
@@ -771,6 +771,11 @@
       "week": "2026-12-07",
       "fees": 6905170,
       "revenue": 1371727
+    },
+    {
+      "week": "2026-12-14",
+      "fees": 15269160,
+      "revenue": 3852226
     }
   ],
   "weeklyTvl": [
@@ -1389,32 +1394,36 @@
     {
       "week": "2026-12-07",
       "val": 12953096853
+    },
+    {
+      "week": "2026-12-14",
+      "val": 12790422513
     }
   ],
   "kpi": {
-    "fees": 6905170,
-    "rev": 1371727,
-    "tvl": 13445388497.274353,
-    "borrowed": 8686518037.40357,
+    "fees": 15269160,
+    "rev": 3852226,
+    "tvl": 13377949779.836878,
+    "borrowed": 8704838496.83131,
     "borrowedBasis": "total",
     "borrowedFallback": false,
-    "gho": 309467319.40137076,
+    "gho": 312043211.11136496,
     "annualBuyback": 30000000,
     "weeklyBuyback": 576923.0769230769,
-    "reserveUsd": 49498806.71306332,
-    "takeRate": 0.15778255372443858,
-    "buybackRatio": 0.3103626891837148,
-    "utilization": 0.3924884656363827,
-    "avgBorrowRate": 0.1146241185531397,
-    "avgSupplyRate": 0.03469238665138375,
-    "netMargin": 0.07993173190175595,
-    "ghoRevenue": 3586301.0770413233,
+    "reserveUsd": 51718220.72113427,
+    "takeRate": 0.16149934436312316,
+    "buybackRatio": 0.3024749454953835,
+    "utilization": 0.39419109524445795,
+    "avgBorrowRate": 0.11976344606655556,
+    "avgSupplyRate": 0.035953482996779286,
+    "netMargin": 0.08380996306977628,
+    "ghoRevenue": 3291986.7340206285,
     "ghoBorrowRate": 0.045000000000000005,
-    "topChainPct": 0.8505659562534983,
-    "onchainNetTvl": 10777025763.830301,
-    "onchainReserveCount": 68,
-    "onchainRevenue": 31182548.65661334,
-    "onchainTakeRate": 0.12658435898113785,
+    "topChainPct": 0.8518115052839833,
+    "onchainNetTvl": 10503842867.221123,
+    "onchainReserveCount": 69,
+    "onchainRevenue": 31579583.28915744,
+    "onchainTakeRate": 0.12653048482241464,
     "coreTeamTotalStable": 25000000,
     "coreTeamTotalAave": 75000,
     "coreTeamStableDisbursed": 19493053.652968034,
@@ -1423,70 +1432,70 @@
     "actualBuyback30dUsd": 0,
     "actualBuybackPaused": true,
     "actualBuybackLast": "2026-04-19",
-    "umbrellaUsd": 37939547.384327,
+    "umbrellaUsd": 38908494.908593,
     "umbrellaCount": 1,
-    "buybackYield": 0.02172033504190219,
-    "buybackPayback": 46.039805466666664,
-    "earningsYield": 0.16498296976586413,
-    "earningsPayback": 6.061231661783951,
+    "buybackYield": 0.0207716028703004,
+    "buybackPayback": 48.142649666666664,
+    "earningsYield": 0.17210394956172922,
+    "earningsPayback": 5.810441901807291,
     "daoOpex": 50983148,
     "approvedAnnualSpend": 77615809,
-    "daoNet": 150257706,
-    "buybackCoverage": 0.1996569813198133,
-    "buybackCoveragePreCut": 0.3327616355330222,
+    "daoNet": 170950395.5,
+    "buybackCoverage": 0.17548950332788205,
+    "buybackCoveragePreCut": 0.29248250554647004,
     "bbCumAave": 250567.73413290386,
     "bbCumCost": 45474802.188523665,
     "bbCumAvgPrice": 181.48706315236635,
-    "bbCumValue": 22504837.640019625,
-    "bbCumPnlPct": -0.5051141168966073,
+    "bbCumValue": 23442360.310508635,
+    "bbCumPnlPct": -0.4844978057667129,
     "bbCumStart": "2025-04-09",
-    "bbTrail12m": 14223797.152482662,
+    "bbTrail12m": 13402605.713203523,
     "bbLastDate": "2026-04-19",
-    "histYield": 0.010298187990665925,
-    "histPayback": 97.10446157191734,
-    "aaveLockedPct": 0.15181436906480356,
-    "aaveLockedUsd": 217203854.10839576,
-    "ghoStaked": 8283458.8367464775
+    "histYield": 0.009279786776729429,
+    "histPayback": 107.76109667817609,
+    "aaveLockedPct": 0.15254386292604072,
+    "aaveLockedUsd": 228205618.93735692,
+    "ghoStaked": 7779722.866559658
   },
   "now": {
-    "price": 89.42,
-    "marketCap": 1381194164,
+    "price": 93.5,
+    "marketCap": 1444279490,
     "total": 16000000,
-    "circulating": 15446445.898589067,
-    "reserve": 553554.0898351971,
-    "nonCirculating": 553554.1014109328
+    "circulating": 15446863.949506585,
+    "reserve": 553136.0504934146,
+    "nonCirculating": 553136.0504934154
   },
   "dataStale": null,
   "chains": [
     {
       "chain": "Ethereum",
-      "tvl": 10605478766.89736,
-      "borrowed": 7387332632.43023
+      "tvl": 10526040719.64598,
+      "borrowed": 7397157293.58109
     },
     {
       "chain": "Base",
-      "tvl": 373511330.67864,
-      "borrowed": 265499626.37503
+      "tvl": 370090254.54035,
+      "borrowed": 270813853.02596
     },
     {
       "chain": "Arbitrum",
-      "tvl": 345263141.69712,
-      "borrowed": 247156830.67755
+      "tvl": 356002604.3448,
+      "borrowed": 251159330.29392
     },
     {
       "chain": "Plasma",
-      "tvl": 280419308.01108,
-      "borrowed": 313130437.05411
+      "tvl": 281774613.33412,
+      "borrowed": 317036912.30201
     },
     {
       "chain": "Monad",
-      "tvl": 215284910.31611,
-      "borrowed": 167013400.75295
+      "tvl": 227335483.72684,
+      "borrowed": 166985118.94806
     },
     {
       "chain": "Avalanche",
-      "tvl": 184654358.16558,
-      "borrowed": 92742006.5321
+      "tvl": 184530364.24073,
+      "borrowed": 91682322.65501
     }
   ],
   "plan": {
@@ -1498,9 +1507,9 @@
   "spend": {
     "live": true,
     "stale": false,
-    "fetchedAt": "2026-12-14T12:11:29.987Z",
+    "fetchedAt": "2026-12-21T12:11:03.796Z",
     "revenue2025": 145242864.3261909,
-    "ytdRevenue": 106437765.70317349,
+    "ytdRevenue": 110249722.01505524,
     "approvedAnnual": 77615809,
     "serviceProviders": 50983148,
     "daoInitiatives": 26632661,
@@ -1518,20 +1527,20 @@
       "aave": 11038700,
       "eth": 980800
     },
-    "outflowYtd": 1335019247.255472,
-    "outflow30d": 180902374.87673596,
+    "outflowYtd": 1447458027.9350493,
+    "outflow30d": 292464672.5315668,
     "yearly": [
       {
         "year": 2020,
         "revenue": 550961.8512328399,
-        "outflow": 812225.5364147449,
+        "outflow": 812225.536414745,
         "revenueByItem": {
           "atoken_interest": 10.092618698371087,
           "borrow_interest": 6516.713540789617,
           "gho_interest": 0,
           "liquidation_fees": 0,
           "svr_liquidation_fees": 0,
-          "others": 544435.0450733517
+          "others": 544435.0450733516
         },
         "nonAaveReserve": 149340.89273244495
       },
@@ -1540,8 +1549,8 @@
         "revenue": 14578466.774974372,
         "outflow": 391620641.85960686,
         "revenueByItem": {
-          "atoken_interest": 155470.4539382908,
-          "borrow_interest": 13658354.060084725,
+          "atoken_interest": 155470.45393829083,
+          "borrow_interest": 13658354.060084729,
           "gho_interest": 0,
           "liquidation_fees": 0,
           "svr_liquidation_fees": 0,
@@ -1551,8 +1560,8 @@
       },
       {
         "year": 2022,
-        "revenue": 22993703.357434537,
-        "outflow": 118482490.56129177,
+        "revenue": 22993703.35743454,
+        "outflow": 118482490.56129175,
         "revenueByItem": {
           "atoken_interest": 841273.3773328371,
           "borrow_interest": 21497707.238720894,
@@ -1566,11 +1575,11 @@
       {
         "year": 2023,
         "revenue": 23224337.38687901,
-        "outflow": 121789510.7911663,
+        "outflow": 121789510.79116629,
         "revenueByItem": {
           "atoken_interest": 738476.5928814438,
           "borrow_interest": 21462683.973089557,
-          "gho_interest": 90686.83217380093,
+          "gho_interest": 90686.83217380094,
           "liquidation_fees": 318766.1132518533,
           "svr_liquidation_fees": 0,
           "others": 613723.8754823603
@@ -1593,38 +1602,38 @@
       },
       {
         "year": 2025,
-        "revenue": 145242864.32619098,
-        "outflow": 529910710.6388902,
+        "revenue": 145242864.326191,
+        "outflow": 529910710.63889015,
         "revenueByItem": {
-          "atoken_interest": 3094270.778634085,
-          "borrow_interest": 107902635.25463375,
-          "gho_interest": 12512953.985296829,
+          "atoken_interest": 3094270.7786340844,
+          "borrow_interest": 107902635.25463378,
+          "gho_interest": 12512953.985296825,
           "liquidation_fees": 7180626.797068618,
-          "svr_liquidation_fees": 5991435.511621183,
+          "svr_liquidation_fees": 5991435.511621182,
           "others": 8560941.998936389
         },
         "nonAaveReserve": 142605189.13796508
       },
       {
         "year": 2026,
-        "revenue": 106437765.70317343,
-        "outflow": 1335019247.2554743,
+        "revenue": 110249722.01505536,
+        "outflow": 1447458027.93505,
         "revenueByItem": {
-          "atoken_interest": 5617057.654444035,
-          "borrow_interest": 57755190.13351142,
-          "gho_interest": 4262998.412187847,
-          "liquidation_fees": 12174617.434429597,
-          "svr_liquidation_fees": 15512220.833521146,
-          "others": 11115681.235079447
+          "atoken_interest": 5754382.223874036,
+          "borrow_interest": 58537132.891263,
+          "gho_interest": 4328991.198055719,
+          "liquidation_fees": 13723023.29764853,
+          "svr_liquidation_fees": 16629578.347746598,
+          "others": 11276614.056467345
         },
-        "nonAaveReserve": 101401694.01402526
+        "nonAaveReserve": 105659867.03440145
       }
     ],
     "curYear": 2026,
     "ytdBreakdown": [
       {
         "label": "未分类(含回购 swap 等)",
-        "usd": 298853431.9298412
+        "usd": 301258662.64961857
       },
       {
         "label": "GSM Revenue Distribution",
@@ -1640,19 +1649,19 @@
       },
       {
         "label": "Safety Module",
-        "usd": 8209159.330319038
+        "usd": 8246119.524749815
       },
       {
         "label": "Umbrella",
-        "usd": 5415126.194841065
+        "usd": 5461273.086928966
+      },
+      {
+        "label": "sGHO",
+        "usd": 4639195.81068157
       },
       {
         "label": "Uniswap v4 LP position movement",
         "usd": 3999690.7781034904
-      },
-      {
-        "label": "sGHO",
-        "usd": 3959937.592069837
       },
       {
         "label": "Risk",
@@ -1660,19 +1669,19 @@
       },
       {
         "label": "Finance",
-        "usd": 2920651.507773682
+        "usd": 2977252.006649259
+      },
+      {
+        "label": "Merkl Rewards",
+        "usd": 2585706.3560283165
       },
       {
         "label": "Security",
         "usd": 2580566.761223812
       },
       {
-        "label": "Merkl Rewards",
-        "usd": 2543457.3807697603
-      },
-      {
         "label": "Growth",
-        "usd": 2083027.8287176425
+        "usd": 2083027.8287176427
       },
       {
         "label": "GHO Liquidity",
@@ -1688,7 +1697,7 @@
       },
       {
         "label": "Staking",
-        "usd": 197168.95579582854
+        "usd": 198376.68588732407
       },
       {
         "label": "Governance",
@@ -1696,7 +1705,7 @@
       },
       {
         "label": "GHO CEX",
-        "usd": 168989.77999999997
+        "usd": 168989.78
       },
       {
         "label": "Aave Robot keeper funding",
@@ -1723,6 +1732,10 @@
         "usd": 1506.948842875608
       },
       {
+        "label": "Bug Bounty",
+        "usd": 799.849496
+      },
+      {
         "label": "Reserve seed amount received",
         "usd": 100.006413
       },
@@ -1739,7 +1752,7 @@
         "usd": 10.399156934153288
       }
     ],
-    "ytdPaymentsTotal": 561741843.9750803,
+    "ytdPaymentsTotal": 565010297.0537094,
     "ytdOneOffDonation": 39243759.696814574,
     "coreTeamAnnual": 6250000,
     "coreTeamAaveAnnual": 18750,
