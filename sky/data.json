@@ -1,64 +1,64 @@
 {
-  "generatedAt": "2026-12-21T12:50:20.350Z",
-  "nowSec": 1797857404,
+  "generatedAt": "2026-12-28T12:50:24.527Z",
+  "nowSec": 1798462204,
   "token": {
-    "priceUsd": 0.04586942,
-    "priceLlama": 0.045859344999999996,
-    "marketCapUsd": 1066035085,
-    "fdvUsd": 1075422853,
-    "priceChange7d": 0.0676026,
-    "priceChange30d": 0.0271232,
-    "volume24hUsd": 14479920,
-    "totalSupply": 23444661704.60597,
-    "cgTotalSupply": 23444661704.60597,
-    "cgCirculating": 23240004483.201084,
-    "treasury": 204729204.43833637,
-    "converterHeld": 1961632134.1434052,
-    "staked": 17379198745.80876,
-    "stakedPct": 0.7412859679862398,
-    "effectiveCirculating": 21278300366.024227,
-    "effectiveCircPct": 0.9075968181636788,
+    "priceUsd": 0.04506805,
+    "priceLlama": 0.045149329,
+    "marketCapUsd": 1040725555,
+    "fdvUsd": 1050525913,
+    "priceChange7d": -0.0215975,
+    "priceChange30d": -0.1084812,
+    "volume24hUsd": 11390155,
+    "totalSupply": 23309771024.60597,
+    "cgTotalSupply": 23309771024.60597,
+    "cgCirculating": 23092314124.886433,
+    "treasury": 86897344.18970041,
+    "converterHeld": 1954329383.2292087,
+    "staked": 17324595918.918934,
+    "stakedPct": 0.7432332089676454,
+    "effectiveCirculating": 21268544297.187057,
+    "effectiveCircPct": 0.9124304256243368,
     "pendingRewards": {
-      "skyRewardsContract": 77065252.81919129,
-      "usdsFarmContract": 9616688.055793839
+      "skyRewardsContract": 81212293.8091656,
+      "usdsFarmContract": 9469677.16254709
     },
     "mkr": {
-      "unconverted": 79861.13955811075,
-      "potentialSky": 1916667349.394658,
+      "unconverted": 79537.43606014106,
+      "potentialSky": 1908898465.4433854,
       "penaltyPct": 0.06,
       "rate": 24000,
-      "convertedViaV2Mkr": 576445.8483972178,
-      "convertedPctApprox": 0.9181964413237146
+      "convertedViaV2Mkr": 576769.5518951876,
+      "convertedPctApprox": 0.918056343263483
     },
-    "turnoverCirc": 0.013582967581221775,
+    "turnoverCirc": 0.010944436739616719,
     "supplyNote": "总量=链上；CoinGecko 流通=总量−金库(32.7M)，未扣转换合约里 2.06B 未领 SKY（属未转换 MKR 持有人、MKR 可交易，不算新增稀释）。有效流通=总量−金库−转换合约。"
   },
   "scale": {
-    "stableTotalOfficial": 7552374898.218345,
-    "usdsOfficial": 4019033073.773897,
-    "daiOfficial": 3533341824.4444475,
-    "usdsChain": 4531563479.026637,
-    "daiChain": 4210387579.1405272,
-    "vatDebt": 9659020795.354223,
-    "vatLine": 13309808139.040741,
-    "susdsTvl": 3138018068.095995,
+    "stableTotalOfficial": 7823398287.5472,
+    "usdsOfficial": 4228406898.9875236,
+    "daiOfficial": 3594991388.559676,
+    "usdsChain": 4750346510.851161,
+    "daiChain": 4289608110.432362,
+    "vatDebt": 9976191531.108728,
+    "vatLine": 13581552420.402117,
+    "susdsTvl": 3371435428.853871,
     "ssr": 0.037999998803906365,
     "dsr": 0.012500001331042565,
-    "ecosystemTvl": 13029299344.010431,
-    "dlTvl": 4336300288,
-    "collateral": 9268926835.266033,
-    "collateralRatio": 1.1474629188899443,
-    "debt": 8077757182.979642,
+    "ecosystemTvl": 13513112199.10521,
+    "dlTvl": 4571598164,
+    "collateral": 9548682741.686754,
+    "collateralRatio": 1.1414380117945344,
+    "debt": 8365485153.832053,
     "change": {
       "stable": {
-        "week": 0.03728217984318156,
-        "month": 0.18400006206951386,
-        "year": -0.2204414796484968
+        "week": 0.03887372235943423,
+        "month": 0.22467601377499236,
+        "year": -0.1682580253900045
       },
       "usds": {
-        "week": 0.06993995979376916,
-        "month": 0.5071229599431519,
-        "year": -0.2887946281412412
+        "week": 0.05988169482063179,
+        "month": 0.5527624991977478,
+        "year": -0.21742442060370284
       }
     },
     "note": "官方 total = DAI+USDS 去重后的稳定币总量（链上 DAI totalSupply 含锁在 DAI→USDS 迁移合约里的部分，不能直接相加）"
@@ -66,63 +66,63 @@
   "income": {
     "windows": {
       "fees": {
-        "week": 6548050,
-        "month": 27020987,
-        "year": 377001315,
+        "week": 6404985,
+        "month": 27064642,
+        "year": 375502122,
         "change": {
-          "week": 0.07711300388534131,
-          "month": -0.15729079322985542,
-          "year": -0.08791825730325074
+          "week": -0.0218484892448897,
+          "month": -0.11002578016323326,
+          "year": -0.0877765321186359
         }
       },
       "revenue": {
-        "week": 3605079,
-        "month": 15500168,
-        "year": 187647542,
+        "week": 3657140,
+        "month": 15461124,
+        "year": 186862181,
         "change": {
-          "week": -0.0064336489984767485,
-          "month": -0.12692433647813656,
-          "year": -0.22443492410860966
+          "week": 0.01444101502352653,
+          "month": -0.10003511703378704,
+          "year": -0.22309544962179542
         }
       },
       "holdersRevenue": {
-        "week": 1704572,
-        "month": 11473026,
-        "year": 57423255,
+        "week": 1753383,
+        "month": 7304935,
+        "year": 57262213,
         "change": {
-          "week": 0.0020799113950691166,
-          "month": 0.840603725637885,
-          "year": -0.5649202802521335
+          "week": 0.028635340718960536,
+          "month": -0.32842708409179,
+          "year": -0.5723436291521619
         }
       },
       "protocolRevenue": {
-        "week": 1900505,
-        "month": 4027139,
-        "year": 130224267,
+        "week": 1903758,
+        "month": 8156188,
+        "year": 129599951,
         "change": {
-          "week": -0.013947892173241714,
-          "month": -0.6504287286799917,
-          "year": 0.18422136840798067
+          "week": 0.0017116503245190094,
+          "month": 0.29415192003226737,
+          "year": 0.21548925744842204
         }
       },
       "supplySideRevenue": {
-        "week": 2942974,
-        "month": 11520824,
-        "year": 189353779,
+        "week": 2747845,
+        "month": 11603522,
+        "year": 188639945,
         "change": {
-          "week": 0.20080364381637783,
-          "month": -0.19496182770843826,
-          "year": 0.10479856338794552
+          "week": -0.0663033380519162,
+          "month": -0.12299788661295298,
+          "year": 0.10243228869895536
         }
       },
       "netRevenueOfficial": {
-        "week": 3491996.5962755326,
-        "month": 15019154.686871722,
-        "year": 119346506.56165221,
+        "week": 3227321.0323929777,
+        "month": 14125940.94793501,
+        "year": 119567621.16809729,
         "change": {
-          "week": 0.15371970398114873,
-          "month": 0.5268020894180035,
-          "year": -0.14942836858282235
+          "week": -0.07579490889677572,
+          "month": 0.1867728556331257,
+          "year": -0.13995968871114425
         }
       }
     },
@@ -130,54 +130,54 @@
       "fees": {
         "trimmedDays": 0,
         "outage": false,
-        "coveredThrough": "2026-12-20",
+        "coveredThrough": "2026-12-27",
         "lagDays": 1
       },
       "revenue": {
         "trimmedDays": 0,
         "outage": false,
-        "coveredThrough": "2026-12-20",
+        "coveredThrough": "2026-12-27",
         "lagDays": 1
       },
       "holdersRevenue": {
         "trimmedDays": 0,
         "outage": false,
-        "coveredThrough": "2026-12-20",
+        "coveredThrough": "2026-12-27",
         "lagDays": 1
       },
       "protocolRevenue": {
         "trimmedDays": 0,
         "outage": false,
-        "coveredThrough": "2026-12-20",
+        "coveredThrough": "2026-12-27",
         "lagDays": 1
       },
       "supplySideRevenue": {
         "trimmedDays": 0,
         "outage": false,
-        "coveredThrough": "2026-12-20",
+        "coveredThrough": "2026-12-27",
         "lagDays": 1
       },
       "netRevenueOfficial": {
         "trimmedDays": 0,
         "outage": false,
-        "coveredThrough": "2026-12-21",
+        "coveredThrough": "2026-12-28",
         "lagDays": 0
       }
     },
     "runRate": {
-      "asOf": "2026-12-21",
-      "stabilityFee": 339959388.5266744,
+      "asOf": "2026-12-28",
+      "stabilityFee": 332497584.2327234,
       "liquidation": 734136.5357480637,
       "psm": 0,
-      "ssrCost": 121388168.51394647,
-      "daiExpenses": 40707105.91744428,
-      "netRevenue": 178598250.6310317,
-      "gross": 340693525.06242245
+      "ssrCost": 130249768.3331963,
+      "daiExpenses": 44762431.91744428,
+      "netRevenue": 158219520.51783094,
+      "gross": 333231720.7684715
     },
     "rrChange": {
-      "stabilityFee30d": 0.1296583671904481,
-      "stabilityFee1y": -0.1334811887238624,
-      "netRevenue30d": 0.02651158619517391
+      "stabilityFee30d": -0.03409611465004825,
+      "stabilityFee1y": -0.152984490491211,
+      "netRevenue30d": -0.26611591115218736
     },
     "settlements": {
       "months": [
@@ -353,51 +353,51 @@
     "revenueByGroup": [
       {
         "name": "stablecoins",
-        "revenueAnnual": 123930588.60469837,
-        "debt": 3537697875.62775,
-        "collateral": 3538455636.666994,
-        "share": 0.3960302776436365,
+        "revenueAnnual": 131652562.2539771,
+        "debt": 3758127795.974882,
+        "collateral": 3758885557.014126,
+        "share": 0.41602463838629233,
         "yieldOnDebt": 0.0350314224
       },
       {
         "name": "spark",
-        "revenueAnnual": 75624754.75179487,
-        "debt": 2197205198.5638247,
-        "collateral": 2197205198.5638247,
-        "share": 0.24166505588556375,
-        "yieldOnDebt": 0.0344186127
+        "revenueAnnual": 78259409.40394138,
+        "debt": 2216113647.150893,
+        "collateral": 2216113647.150893,
+        "share": 0.24730124458034217,
+        "yieldOnDebt": 0.0353138069
       },
       {
         "name": "grove",
-        "revenueAnnual": 69470594.87276642,
-        "debt": 1584115039.263523,
-        "collateral": 1584115039.263523,
-        "share": 0.22199893735102652,
-        "yieldOnDebt": 0.04385451381426456
+        "revenueAnnual": 61819426.724968016,
+        "debt": 1632108174.648007,
+        "collateral": 1632108174.648007,
+        "share": 0.19535058192705843,
+        "yieldOnDebt": 0.0378770400670902
       },
       {
         "name": "core",
-        "revenueAnnual": 33944684.87504889,
-        "debt": 325983997.1579106,
-        "collateral": 799263705.0391595,
-        "share": 0.10847300191941245,
-        "yieldOnDebt": 0.10412991180854095
+        "revenueAnnual": 33533100.302161787,
+        "debt": 321968905.98755723,
+        "collateral": 811101500.3659959,
+        "share": 0.10596524433960793,
+        "yieldOnDebt": 0.10415012033322778
       },
       {
         "name": "obex",
-        "revenueAnnual": 9033310.087374205,
-        "debt": 227252929.598619,
-        "collateral": 227252929.598619,
-        "share": 0.028866677244267055,
-        "yieldOnDebt": 0.039750027
+        "revenueAnnual": 9179653.013336904,
+        "debt": 228699854.598619,
+        "collateral": 228699854.598619,
+        "share": 0.029007880743086387,
+        "yieldOnDebt": 0.0401384296
       },
       {
         "name": "osero",
-        "revenueAnnual": 928172.2576282213,
-        "debt": 45015851.03543996,
-        "collateral": 45015851.03543996,
-        "share": 0.0029660499560936466,
-        "yieldOnDebt": 0.0206187873
+        "revenueAnnual": 2009611.1475870656,
+        "debt": 50066540.03543996,
+        "collateral": 50066540.03543996,
+        "share": 0.006350410023612849,
+        "yieldOnDebt": 0.040138806199999995
       },
       {
         "name": "keel",
@@ -410,19 +410,19 @@
       {
         "name": "legacy-rwa",
         "revenueAnnual": 0,
-        "debt": 79250093.72426845,
-        "collateral": 79250093.72426845,
+        "debt": 78857243.93069898,
+        "collateral": 78857243.93069898,
         "share": 0,
         "yieldOnDebt": 0
       }
     ],
-    "groupsTotalRevenueAnnual": 312932105.449311,
+    "groupsTotalRevenueAnnual": 316453762.84597224,
     "ratios": {
-      "revenueOverFees": 0.3165678787132406,
-      "ssrCostOverFees": 0.5022629138574756,
-      "holdersOverRevenue": 0.481147346950924,
-      "protocolRetainedOverRevenue": 0.518852653049076,
-      "holdersOverFees": 0.1523157949727576
+      "revenueOverFees": 0.3184206271092585,
+      "ssrCostOverFees": 0.5023671876879566,
+      "holdersOverRevenue": 0.47891069873754877,
+      "protocolRetainedOverRevenue": 0.5210893012624512,
+      "holdersOverFees": 0.15249504502134345
     },
     "officialNetDaily": [
       [
@@ -3771,22 +3771,50 @@
       ],
       [
         1797811200,
-        489310.2757014567
+        474819.5783653316
+      ],
+      [
+        1797897600,
+        483941.9687586893
+      ],
+      [
+        1797984000,
+        481858.7718481768
+      ],
+      [
+        1798070400,
+        472742.5364645328
+      ],
+      [
+        1798156800,
+        439820.4464585441
+      ],
+      [
+        1798243200,
+        438394.9477618462
+      ],
+      [
+        1798329600,
+        435742.78273585666
+      ],
+      [
+        1798416000,
+        433478.1384050163
       ]
     ],
     "note": "净收入主口径=官方 total_net_revenue（稳定费+清算+PSM−SSR成本−dai_expenses）年化÷365；DefiLlama revenue 不扣 dai_expenses 仅作参考；MSC 月结为实收"
   },
   "valueCapture": {
-    "holdersRevenueAnnual": 87559914,
+    "holdersRevenueAnnual": 88545756,
     "buyback": {
-      "usdsCumulative": 141211643.206,
-      "skyCumulative": 2297613585.3725653,
-      "avgCostUsd": 0.06146013590144319,
-      "unrealizedProfitUsd": -35663506.838685885,
-      "last24hUsd": 135300,
-      "last7dSky": 21066196.011485703,
-      "last30dSky": 177509558.4010513,
-      "last30dUsdEst": 8142260.4883123515,
+      "usdsCumulative": 142185143.206,
+      "skyCumulative": 2319676408.5852213,
+      "avgCostUsd": 0.061295249061363355,
+      "unrealizedProfitUsd": -36944809.66415855,
+      "last24hUsd": 145200,
+      "last7dSky": 22143947.801286377,
+      "last30dSky": 90384576.87090455,
+      "last30dUsdEst": 4073456.6296467697,
       "monthlyUsds": [
         {
           "month": "2025-12",
@@ -3838,73 +3866,65 @@
         },
         {
           "month": "2026-12",
-          "usds": 2742300
+          "usds": 3715800
         }
       ],
-      "dailyUsdsFromSplitter": 132000,
-      "annualUsdsFromSplitter": 48180000,
-      "annualSkyFromRecentPace": 2159699627.212791,
-      "skyBoughtPctOfSupply": 0.09800156702287469,
+      "dailyUsdsFromSplitter": 145200,
+      "annualUsdsFromSplitter": 52998000,
+      "annualSkyFromRecentPace": 1099679018.5960054,
+      "skyBoughtPctOfSupply": 0.09951519498568019,
       "burnShareOfBuyback": 0.18181818181818182,
       "activity": {
         "weekRange": {
-          "start": 1797206400,
-          "end": 1797811200,
-          "prevStart": 1796601600,
-          "prevEnd": 1797206400
+          "start": 1797811200,
+          "end": 1798416000,
+          "prevStart": 1797206400,
+          "prevEnd": 1797811200
         },
         "complete": true,
-        "weekCount": 284,
-        "weekUsd": 1704000,
-        "currentDailyCount": 40,
-        "currentDay": "2026-12-20",
+        "weekCount": 293,
+        "weekUsd": 1758000,
+        "currentDailyCount": 44,
+        "currentDay": "2026-12-27",
         "lotUsd": 6000,
         "basis": "官方逐日实际回购次数×每次USDS假设；同源量级核对，非独立链上资金流"
       },
       "splitter": {
         "burn": 0.55,
-        "hop": 2119,
+        "hop": 1944,
         "kickLot": 6000,
         "farm": "0x38e4254bd82ed5ee97cd1c4278faae748d998865",
         "flapReceiver": "0xbe8e3e3618f7474f8cb1d074a26affef007e98fb",
-        "dailyKicks": 40,
-        "theoreticalKicks": 40.77394997640396,
-        "kicksSource": "官方最近完整日活动次数（2026-12-20），非当前参数反推整周"
+        "dailyKicks": 44,
+        "theoreticalKicks": 44.44444444444444,
+        "kicksSource": "官方最近完整日活动次数（2026-12-27），非当前参数反推整周"
       },
-      "impliedBurnAnnualUsd": 8760000,
-      "impliedBurnAnnualSky": 190976907.92689332
+      "impliedBurnAnnualUsd": 9636000,
+      "impliedBurnAnnualSky": 213810005.0922993
     },
     "usdsRewards": {
-      "cumulative": 49070282.270054035,
-      "last30d": 3084703.436963126,
-      "annualFromRate": 40182727.70174611,
-      "annualFromSplitter": 39419999.99999999,
-      "annualFromSplitterTheoretical": 40182727.7017461,
-      "stakedInFarm": 11053747261.327927
+      "cumulative": 49867173.47797083,
+      "last30d": 3259753.6922228336,
+      "annualFromRate": 43800000,
+      "annualFromSplitter": 43361999.99999999,
+      "annualFromSplitterTheoretical": 43799999.99999999,
+      "stakedInFarm": 10988157449.686863
     },
     "skyRewards": {
       "activeStreams": [
         {
-          "id": 19,
-          "from": "2026-11-23",
-          "to": "2027-02-21",
-          "tot": 104897852,
-          "released": 32445812.14824691,
-          "perDay": 1165531.688888889
+          "id": 20,
+          "from": "2026-12-25",
+          "to": "2027-03-25",
+          "tot": 146313119,
+          "released": 3386.8777546296296,
+          "perDay": 1625701.322222222
         }
       ],
-      "annualSky": 425419066.4444445,
-      "annualUsd": 19513725.83474813,
-      "onchainRateSkyPerYear": 425419066.4196548,
+      "annualSky": 593380982.611111,
+      "annualUsd": 26742523.79336668,
+      "onchainRateSkyPerYear": 425469055.10037744,
       "schedule": [
-        {
-          "id": 12,
-          "from": "2026-04-27",
-          "to": "2026-05-11",
-          "tot": 8393259.215444444,
-          "perDay": 599566.1,
-          "active": false
-        },
         {
           "id": 13,
           "from": "2026-05-11",
@@ -3956,29 +3976,37 @@
         {
           "id": 19,
           "from": "2026-11-23",
-          "to": "2027-02-21",
-          "tot": 104897852,
+          "to": "2026-12-25",
+          "tot": 37446428.73178395,
           "perDay": 1165531.6888888888,
+          "active": false
+        },
+        {
+          "id": 20,
+          "from": "2026-12-25",
+          "to": "2027-03-25",
+          "tot": 146313119,
+          "perDay": 1625701.322222222,
           "active": true
         }
       ],
-      "totalDistributedToDate": 1363994272.9282992,
-      "prevStreamPerDay": 1105843.1333333335,
+      "totalDistributedToDate": 1368998276.3895907,
+      "prevStreamPerDay": 1165531.6888888888,
       "basis": "按当前季度 vest 流外推（各季度流速差可达 3 倍）"
     },
     "valuation": {
-      "peHolders": 12.174921562851239,
-      "peHoldersFdv": 12.28213692626514,
-      "peCurrentRate": 12.026875198899466,
-      "holdersRevenueCurrentRate": 88637744,
-      "holdersYieldCurrent": 0.08314711705759666,
-      "peNetRevenueMsc12m": 6.544756859732817,
-      "peRevenueDl1y": 5.681050088042187,
-      "psFees": 2.827669407466125,
-      "holdersYield": 0.08213605277353513,
-      "buybackYield": 0.04519551061492502,
-      "stakingApyUsds": 0.07912151,
-      "stakingApySky": 0.06749366,
+      "peHolders": 11.753534014662431,
+      "peHoldersFdv": 11.864215299037031,
+      "peCurrentRate": 11.414478742390699,
+      "holdersRevenueCurrentRate": 91175916,
+      "holdersYieldCurrent": 0.08760803034187048,
+      "peNetRevenueMsc12m": 6.389372930615593,
+      "peRevenueDl1y": 5.569482007704919,
+      "psFees": 2.771557053943892,
+      "holdersYield": 0.08508079346624672,
+      "buybackYield": 0.050924088243417834,
+      "stakingApyUsds": 0.08784194,
+      "stakingApySky": 0.06738414,
       "note": "PE 主口径=流通市值÷(回购+USDS 奖励)8 周中位×52（与六项目一致）；当前速率口径=最近一整周×52；附注 PE=市值÷MSC 近 12 月净收入(实收)"
     },
     "tmf": {
@@ -4004,22 +4032,26 @@
     "mintAnnual": 0,
     "mintVestEnded": true,
     "lastMintStreamEnd": "2025-06-02",
-    "emissionToStakersAnnualSky": 425419066.4444445,
-    "buybackFromMarketAnnualSky": 2159699627.212791,
-    "netCircChangeAnnualSky": -1734280560.7683465,
-    "netInflationRateCirc": -0.08150465643099626,
+    "emissionToStakersAnnualSky": 593380982.611111,
+    "buybackFromMarketAnnualSky": 1099679018.5960054,
+    "netCircChangeAnnualSky": -506298035.9848944,
+    "netInflationRateCirc": -0.0238050159385782,
     "treasuryRunwayDays": null,
     "totalSupplyRef": 23459804203.6,
-    "totalSupplyDeltaVsRef": -15142498.994029999,
-    "burnObserved": 15142498.994029999,
+    "totalSupplyDeltaVsRef": -150033178.99403,
+    "burnObserved": 150033178.99403,
     "tmfBurnShare": 0.1,
     "basis": "净流通=当前季度 vest 流×4 − 近 30 天回购×12 外推；季度流改动会翻符号",
     "note": "无增发：可增发流(MCD_VEST_SKY)已于 2025-06-02 结束；SKY 质押奖励=回购回来的 SKY 由金库再发放，不是新币。Atlas 规定 Step3 的 10% 买回后销毁，是否真烧看 totalSupply 是否下降。"
   },
   "supplyActual": {
     "status": "ok",
-    "weeks": 12,
+    "weeks": 13,
     "weekly": [
+      {
+        "weekStart": "2026-12-21",
+        "net": 134890680
+      },
       {
         "weekStart": "2026-12-14",
         "net": 0
@@ -4069,37 +4101,37 @@
         "net": 0
       }
     ],
-    "burnedTokens": 15142498.999996185,
-    "annualTokens": 65617495.66665013,
-    "rateOfCirc": 0.003083775232885789,
-    "basis": "实际：近 12 个完整自然周总量下降合计，按周数年化；无增发"
+    "burnedTokens": 150033178.9999962,
+    "annualTokens": 600132715.9999847,
+    "rateOfCirc": 0.028216915441615687,
+    "basis": "实际：近 13 个完整自然周总量下降合计，按周数年化；无增发"
   },
   "treasury": {
-    "coreSurplusChain": -46462341.30116475,
-    "officialSkySurplus": -46462341.301164895,
-    "aggregateBackstopCapital": 109309649.15156518,
-    "aggregateCapitalBuffer": 47720990.854639396,
+    "coreSurplusChain": -39841502.01331973,
+    "officialSkySurplus": -39837578.611468896,
+    "aggregateBackstopCapital": 117157383.3385291,
+    "aggregateCapitalBuffer": 57126753.54433539,
     "agentProxies": {
-      "spark": 44591674.205806285,
-      "grove": 23770208.949998,
-      "obex": 25821449
+      "spark": 45724259.205806285,
+      "grove": 24994961.949998,
+      "obex": 26245111
     },
-    "officialSurplusBuffer": 47721836.99667924,
-    "targetBackstop": 60285496.10660846,
+    "officialSurplusBuffer": 57126753.54433539,
+    "targetBackstop": 63426103.48481285,
     "turboFillFloor": 150000000,
-    "fillPctOfFloor": 0.7287309943437679,
-    "fillPctOfTarget": 1.8131997944955573,
+    "fillPctOfFloor": 0.7810492222568607,
+    "fillPctOfTarget": 1.8471477341593594,
     "step2RetainPct": 0.5,
-    "backstopChange30d": 1607470.429460138,
-    "backstopChange90d": 4421926.383466437,
-    "monthsToFloorBy90d": 27.242618722897642,
+    "backstopChange30d": 2868150.9503235966,
+    "backstopChange90d": 16354307.556928456,
+    "monthsToFloorBy90d": 5.945310161693677,
     "vat": {
-      "daiVow": 745065891.7346427,
-      "sinVow": 791528233.0358075,
+      "daiVow": 764876101.2157645,
+      "sinVow": 804717603.2290843,
       "sinQueued": 230178921.460601,
       "ash": 0,
-      "debt": 9659020795.354223,
-      "line": 13309808139.040741
+      "debt": 9976191531.108728,
+      "line": 13581552420.402117
     },
     "waterfall": {
       "period": "Aug 26",
@@ -4116,11 +4148,11 @@
       "skyBuybackBurn": 630802.2614252418,
       "mscNetProfit": 12620996.535631046
     },
-    "step3ActualMonthly": 7437168.475696082,
+    "step3ActualMonthly": 8106666.666666667,
     "inflows": [
       {
         "name": "稳定费（Prime Agent 借款利息 + 加密金库利息 + 稳定币抵押收益）",
-        "annual": 339959388.5266744
+        "annual": 332497584.2327234
       },
       {
         "name": "清算收入",
@@ -4134,11 +4166,11 @@
     "outflows": [
       {
         "name": "Sky Savings Rate 利息（付给 sUSDS/DSR 储户）",
-        "annual": 121388168.51394647
+        "annual": 130249768.3331963
       },
       {
         "name": "DAI 相关支出（dai_expenses）",
-        "annual": 40707105.91744428
+        "annual": 44762431.91744428
       },
       {
         "name": "Step1 安全维护 20%（Core Council 10% + Fortification 10%）",
@@ -4150,13 +4182,13 @@
       },
       {
         "name": "Step3 回购+质押奖励（Splitter 理论上限年化）",
-        "annual": 89246021.70835298
+        "annual": 97280000
       }
     ],
     "opexMonthly": [
       {
         "month": "2025-12",
-        "usd": 80899
+        "usd": 41058
       },
       {
         "month": "2026-01",
@@ -4201,9 +4233,13 @@
       {
         "month": "2026-11",
         "usd": 4720082
+      },
+      {
+        "month": "2026-12",
+        "usd": 4055326
       }
     ],
-    "opexTrailing12m": 43546314.905221924
+    "opexTrailing12m": 47520741.905221924
   },
   "teamRevenue": {
     "basis": "TMF Step1 = 净收入 20%（Core Council 10%：治理/开发/代表；Fortification Foundation 10%：法律/安全），来源=协议收入非代币增发",
@@ -4211,11 +4247,11 @@
     "step1AnnualUsd": 32576766.649923183,
     "coreCouncilAnnualUsd": 16288383.324961592,
     "fortificationAnnualUsd": 16288383.324961592,
-    "opexActualTrailing12m": 43546314.905221924,
+    "opexActualTrailing12m": 47520741.905221924,
     "opexMonthly": [
       {
         "month": "2025-12",
-        "usd": 80899
+        "usd": 41058
       },
       {
         "month": "2026-01",
@@ -4260,6 +4296,10 @@
       {
         "month": "2026-11",
         "usd": 4720082
+      },
+      {
+        "month": "2026-12",
+        "usd": 4055326
       }
     ],
     "agentFoundationGrants": [
@@ -4295,62 +4335,62 @@
     "conclusion": "团队赚的是协议收入（20% 净收入的治理/安全拨款）与 Agent 代币/持币增值；SKY 无团队解锁、无增发，工资不来自铸币。"
   },
   "risk": {
-    "coreSurplusChain": -46462341.30116475,
+    "coreSurplusChain": -39841502.01331973,
     "coreSurplusNegative": true,
-    "unbackedDebt": 561349311.5752065,
+    "unbackedDebt": 574538681.7684833,
     "queuedLiquidationDebt": 230178921.460601,
-    "collateralRatio": 1.1474629188899443,
-    "collateralUsd": 9268926835.266033,
-    "debtUsd": 8077757182.979642,
-    "debtCeilingUtilization": 0.7257069894961209,
+    "collateralRatio": 1.1414380117945344,
+    "collateralUsd": 9548682741.686754,
+    "debtUsd": 8365485153.832053,
+    "debtCeilingUtilization": 0.7345398539361789,
     "concentration": [
       {
         "name": "stablecoins",
-        "debt": 3537697875.62775,
-        "share": 0.44240462599629266
+        "debt": 3758127795.974882,
+        "share": 0.4535546739708197
       },
       {
         "name": "spark",
-        "debt": 2197205198.5638247,
-        "share": 0.2747701410017247
+        "debt": 2216113647.150893,
+        "share": 0.2674546362665857
       },
       {
         "name": "grove",
-        "debt": 1584115039.263523,
-        "share": 0.19810052924774527
+        "debt": 1632108174.648007,
+        "share": 0.19697315557773917
       },
       {
         "name": "core",
-        "debt": 325983997.1579106,
-        "share": 0.04076572771716162
+        "debt": 321968905.98755723,
+        "share": 0.038857247574266375
       },
       {
         "name": "obex",
-        "debt": 227252929.598619,
-        "share": 0.02841897495494831
+        "debt": 228699854.598619,
+        "share": 0.027600947498578304
       },
       {
         "name": "legacy-rwa",
-        "debt": 79250093.72426845,
-        "share": 0.009910571593973317
+        "debt": 78857243.93069898,
+        "share": 0.00951699183820534
       },
       {
         "name": "osero",
-        "debt": 45015851.03543996,
-        "share": 0.005629429488154006
+        "debt": 50066540.03543996,
+        "share": 0.006042347273805357
       }
     ],
     "top1": {
       "name": "stablecoins",
-      "debt": 3537697875.62775,
-      "share": 0.44240462599629266
+      "debt": 3758127795.974882,
+      "share": 0.4535546739708197
     },
     "usdsDaiSupplyChange": {
-      "d30": 0.19302785746006723,
-      "d90": -0.21435318756848465,
-      "d365": -0.2389291304209441
+      "d30": 0.24879013945101014,
+      "d90": -0.199204840849304,
+      "d365": -0.1814321405249092
     },
-    "liquidations30dUsd": 1160811.4220021318,
+    "liquidations30dUsd": 1122358.3705516113,
     "liquidations90dUsd": 1983299.591090076,
     "lastLiquidation": {
       "date": "2026-12-05",
@@ -4361,7 +4401,7 @@
       "ssr": 0.037999998803906365,
       "dsr": 0.012500001331042565
     },
-    "backstopVsFloor": 0.7287309943437679,
+    "backstopVsFloor": 0.7810492222568607,
     "historicEvents": [
       {
         "date": "2020-03-12",
@@ -4393,10 +4433,6 @@
   },
   "charts": {
     "feesWeekly": [
-      {
-        "t": 1734912000,
-        "v": 9542613
-      },
       {
         "t": 1735516800,
         "v": 9540986
@@ -4808,13 +4844,13 @@
       {
         "t": 1797206400,
         "v": 6548050
+      },
+      {
+        "t": 1797811200,
+        "v": 6404985
       }
     ],
     "revenueWeekly": [
-      {
-        "t": 1734912000,
-        "v": 5791286
-      },
       {
         "t": 1735516800,
         "v": 5260253
@@ -5226,13 +5262,13 @@
       {
         "t": 1797206400,
         "v": 3605079
+      },
+      {
+        "t": 1797811200,
+        "v": 3657140
       }
     ],
     "netRevenueOfficialWeekly": [
-      {
-        "t": 1734912000,
-        "v": 4216335.448222336
-      },
       {
         "t": 1735516800,
         "v": 3707026.532786303
@@ -5644,13 +5680,13 @@
       {
         "t": 1797206400,
         "v": 3491996.5962755326
+      },
+      {
+        "t": 1797811200,
+        "v": 3227321.0323929777
       }
     ],
     "hrevWeekly": [
-      {
-        "t": 1734912000,
-        "v": 0
-      },
       {
         "t": 1735516800,
         "v": 0
@@ -6062,13 +6098,13 @@
       {
         "t": 1797206400,
         "v": 1704572
+      },
+      {
+        "t": 1797811200,
+        "v": 1753383
       }
     ],
     "protocolRevWeekly": [
-      {
-        "t": 1734912000,
-        "v": 5791286
-      },
       {
         "t": 1735516800,
         "v": 5260253
@@ -6480,13 +6516,13 @@
       {
         "t": 1797206400,
         "v": 1900505
+      },
+      {
+        "t": 1797811200,
+        "v": 1903758
       }
     ],
     "ssrCostWeekly": [
-      {
-        "t": 1734912000,
-        "v": 3751327
-      },
       {
         "t": 1735516800,
         "v": 4280736
@@ -6898,13 +6934,13 @@
       {
         "t": 1797206400,
         "v": 2942974
+      },
+      {
+        "t": 1797811200,
+        "v": 2747845
       }
     ],
     "stableSupplyWeekly": [
-      {
-        "t": 1735516800,
-        "v": 5793245090.47906
-      },
       {
         "t": 1736121600,
         "v": 6011185591.603559
@@ -7315,14 +7351,14 @@
       },
       {
         "t": 1797811200,
-        "v": 7552374898.218345
+        "v": 7828561013.956214
+      },
+      {
+        "t": 1798416000,
+        "v": 7823398287.5472
       }
     ],
     "usdsWeekly": [
-      {
-        "t": 1735516800,
-        "v": 1734693500.3237636
-      },
       {
         "t": 1736121600,
         "v": 1954290124.1527812
@@ -7733,15 +7769,15 @@
       },
       {
         "t": 1797811200,
-        "v": 4019033073.773897
+        "v": 4232729578.25845
+      },
+      {
+        "t": 1798416000,
+        "v": 4228406898.9875236
       }
     ],
     "susdsWeekly": [],
     "buybackSkyWeekly": [
-      {
-        "t": 1734912000,
-        "v": 0
-      },
       {
         "t": 1735516800,
         "v": 0
@@ -8153,6 +8189,10 @@
       {
         "t": 1797206400,
         "v": 21119984.81613762
+      },
+      {
+        "t": 1797811200,
+        "v": 21903222.30976369
       }
     ],
     "buybackUsdsMonthly": [
@@ -8273,8 +8313,8 @@
       },
       {
         "month": "2026-12",
-        "usds": 2742300,
-        "sky": 2742300
+        "usds": 3715800,
+        "sky": 3715800
       }
     ],
     "settlementsMonthly": [
@@ -8376,10 +8416,6 @@
       }
     ],
     "backstopWeekly": [
-      {
-        "t": 1735516800,
-        "v": 0
-      },
       {
         "t": 1736121600,
         "v": 0
@@ -8790,14 +8826,14 @@
       },
       {
         "t": 1797811200,
-        "v": 109309649.15156518
+        "v": 117487531.66186419
+      },
+      {
+        "t": 1798416000,
+        "v": 117157383.3385291
       }
     ],
     "coreSurplusWeekly": [
-      {
-        "t": 1735516800,
-        "v": 65959228.25957304
-      },
       {
         "t": 1736121600,
         "v": 73189328.063263
@@ -9208,15 +9244,15 @@
       },
       {
         "t": 1797811200,
-        "v": -46462341.301164895
+        "v": -39507430.28813381
+      },
+      {
+        "t": 1798416000,
+        "v": -39837578.611468896
       }
     ],
     "runRateWeekly": {
       "stabilityFee": [
-        {
-          "t": 1735516800,
-          "v": 506698211.5207089
-        },
         {
           "t": 1736121600,
           "v": 471659954.1739605
@@ -9627,14 +9663,14 @@
         },
         {
           "t": 1797811200,
-          "v": 339959388.5266744
+          "v": 333368311.4181174
+        },
+        {
+          "t": 1798416000,
+          "v": 332497584.2327234
         }
       ],
       "ssrCost": [
-        {
-          "t": 1735516800,
-          "v": 249094097.66925302
-        },
         {
           "t": 1736121600,
           "v": 270201342.30638045
@@ -10045,14 +10081,14 @@
         },
         {
           "t": 1797811200,
-          "v": 121388168.51394647
+          "v": 130293900.33783348
+        },
+        {
+          "t": 1798416000,
+          "v": 130249768.3331963
         }
       ],
       "netRevenue": [
-        {
-          "t": 1735516800,
-          "v": 181439006.89623147
-        },
         {
           "t": 1736121600,
           "v": 125174016.91685912
@@ -10463,58 +10499,62 @@
         },
         {
           "t": 1797811200,
-          "v": 178598250.6310317
+          "v": 159046115.6985877
+        },
+        {
+          "t": 1798416000,
+          "v": 158219520.51783094
         }
       ]
     },
     "revenueByGroup": [
       {
         "name": "stablecoins",
-        "revenueAnnual": 123930588.60469837,
-        "debt": 3537697875.62775,
-        "collateral": 3538455636.666994,
-        "share": 0.3960302776436365,
+        "revenueAnnual": 131652562.2539771,
+        "debt": 3758127795.974882,
+        "collateral": 3758885557.014126,
+        "share": 0.41602463838629233,
         "yieldOnDebt": 0.0350314224
       },
       {
         "name": "spark",
-        "revenueAnnual": 75624754.75179487,
-        "debt": 2197205198.5638247,
-        "collateral": 2197205198.5638247,
-        "share": 0.24166505588556375,
-        "yieldOnDebt": 0.0344186127
+        "revenueAnnual": 78259409.40394138,
+        "debt": 2216113647.150893,
+        "collateral": 2216113647.150893,
+        "share": 0.24730124458034217,
+        "yieldOnDebt": 0.0353138069
       },
       {
         "name": "grove",
-        "revenueAnnual": 69470594.87276642,
-        "debt": 1584115039.263523,
-        "collateral": 1584115039.263523,
-        "share": 0.22199893735102652,
-        "yieldOnDebt": 0.04385451381426456
+        "revenueAnnual": 61819426.724968016,
+        "debt": 1632108174.648007,
+        "collateral": 1632108174.648007,
+        "share": 0.19535058192705843,
+        "yieldOnDebt": 0.0378770400670902
       },
       {
         "name": "core",
-        "revenueAnnual": 33944684.87504889,
-        "debt": 325983997.1579106,
-        "collateral": 799263705.0391595,
-        "share": 0.10847300191941245,
-        "yieldOnDebt": 0.10412991180854095
+        "revenueAnnual": 33533100.302161787,
+        "debt": 321968905.98755723,
+        "collateral": 811101500.3659959,
+        "share": 0.10596524433960793,
+        "yieldOnDebt": 0.10415012033322778
       },
       {
         "name": "obex",
-        "revenueAnnual": 9033310.087374205,
-        "debt": 227252929.598619,
-        "collateral": 227252929.598619,
-        "share": 0.028866677244267055,
-        "yieldOnDebt": 0.039750027
+        "revenueAnnual": 9179653.013336904,
+        "debt": 228699854.598619,
+        "collateral": 228699854.598619,
+        "share": 0.029007880743086387,
+        "yieldOnDebt": 0.0401384296
       },
       {
         "name": "osero",
-        "revenueAnnual": 928172.2576282213,
-        "debt": 45015851.03543996,
-        "collateral": 45015851.03543996,
-        "share": 0.0029660499560936466,
-        "yieldOnDebt": 0.0206187873
+        "revenueAnnual": 2009611.1475870656,
+        "debt": 50066540.03543996,
+        "collateral": 50066540.03543996,
+        "share": 0.006350410023612849,
+        "yieldOnDebt": 0.040138806199999995
       },
       {
         "name": "keel",
@@ -10527,8 +10567,8 @@
       {
         "name": "legacy-rwa",
         "revenueAnnual": 0,
-        "debt": 79250093.72426845,
-        "collateral": 79250093.72426845,
+        "debt": 78857243.93069898,
+        "collateral": 78857243.93069898,
         "share": 0,
         "yieldOnDebt": 0
       }
@@ -10536,83 +10576,41 @@
     "debtByGroup": [
       {
         "name": "stablecoins",
-        "debt": 3537697875.62775,
-        "share": 0.44240462599629266
+        "debt": 3758127795.974882,
+        "share": 0.4535546739708197
       },
       {
         "name": "spark",
-        "debt": 2197205198.5638247,
-        "share": 0.2747701410017247
+        "debt": 2216113647.150893,
+        "share": 0.2674546362665857
       },
       {
         "name": "grove",
-        "debt": 1584115039.263523,
-        "share": 0.19810052924774527
+        "debt": 1632108174.648007,
+        "share": 0.19697315557773917
       },
       {
         "name": "core",
-        "debt": 325983997.1579106,
-        "share": 0.04076572771716162
+        "debt": 321968905.98755723,
+        "share": 0.038857247574266375
       },
       {
         "name": "obex",
-        "debt": 227252929.598619,
-        "share": 0.02841897495494831
+        "debt": 228699854.598619,
+        "share": 0.027600947498578304
       },
       {
         "name": "legacy-rwa",
-        "debt": 79250093.72426845,
-        "share": 0.009910571593973317
+        "debt": 78857243.93069898,
+        "share": 0.00951699183820534
       },
       {
         "name": "osero",
-        "debt": 45015851.03543996,
-        "share": 0.005629429488154006
+        "debt": 50066540.03543996,
+        "share": 0.006042347273805357
       }
     ],
     "groupsDebtHistory": [
-      {
-        "t": 1766275200,
-        "debt": 10292283738.52702,
-        "collateral": 12858379959.232998,
-        "revenue": 392327764.9633597
-      },
-      {
-        "t": 1766361600,
-        "debt": 10305487216.782585,
-        "collateral": 12919163648.814192,
-        "revenue": 402479656.0807804
-      },
-      {
-        "t": 1766448000,
-        "debt": 10046825417.335407,
-        "collateral": 12613150911.23188,
-        "revenue": 395372884.69487506
-      },
-      {
-        "t": 1766534400,
-        "debt": 10027573029.121105,
-        "collateral": 12627765164.249249,
-        "revenue": 397749295.13430524
-      },
-      {
-        "t": 1766620800,
-        "debt": 10017724743.374165,
-        "collateral": 12634932226.519098,
-        "revenue": 398354287.0054788
-      },
-      {
-        "t": 1766707200,
-        "debt": 9893348613.43504,
-        "collateral": 12428466150.887728,
-        "revenue": 391659189.8360228
-      },
-      {
-        "t": 1766793600,
-        "debt": 9910403463.882343,
-        "collateral": 12420235638.673525,
-        "revenue": 391445931.3251148
-      },
       {
         "t": 1766880000,
         "debt": 9924111378.936598,
@@ -12465,313 +12463,355 @@
         "t": 1793491200,
         "debt": 10254623655.672539,
         "collateral": 12262044522.445847,
-        "revenue": 410498521.7673876
+        "revenue": 403869982.6701999
       },
       {
         "t": 1793577600,
         "debt": 10343466083.739086,
         "collateral": 12289676663.567614,
-        "revenue": 409944331.04193664
+        "revenue": 403259535.378164
       },
       {
         "t": 1793664000,
         "debt": 10388179130.619417,
         "collateral": 12367848469.592407,
-        "revenue": 408756227.3547199
+        "revenue": 402088485.7478884
       },
       {
         "t": 1793750400,
         "debt": 10362290056.064121,
         "collateral": 12428327460.61184,
-        "revenue": 408187326.28323597
+        "revenue": 401698536.23437303
       },
       {
         "t": 1793836800,
         "debt": 10318699148.65355,
         "collateral": 12238908413.504215,
-        "revenue": 406984251.8496215
+        "revenue": 400467979.6687845
       },
       {
         "t": 1793923200,
         "debt": 9402248576.570602,
         "collateral": 11327502273.429026,
-        "revenue": 374051114.7783009
+        "revenue": 367919315.3213317
       },
       {
         "t": 1794009600,
         "debt": 9405807268.129316,
         "collateral": 11316520281.993017,
-        "revenue": 374877286.79348683
+        "revenue": 368694170.1862562
       },
       {
         "t": 1794096000,
         "debt": 9248020931.484459,
         "collateral": 11129239918.510578,
-        "revenue": 368044095.1136303
+        "revenue": 361827370.71293855
       },
       {
         "t": 1794182400,
         "debt": 9212560210.798548,
         "collateral": 11027630924.566866,
-        "revenue": 367251385.3335748
+        "revenue": 361163752.5276292
       },
       {
         "t": 1794268800,
         "debt": 9118901332.57135,
         "collateral": 10868621501.199856,
-        "revenue": 366116731.01306856
+        "revenue": 360133674.0921369
       },
       {
         "t": 1794355200,
         "debt": 9175172947.836626,
         "collateral": 10908227877.185852,
-        "revenue": 374055871.8378648
+        "revenue": 368117156.2255812
       },
       {
         "t": 1794441600,
         "debt": 9193744201.127773,
         "collateral": 10876717298.845726,
-        "revenue": 375994156.64856356
+        "revenue": 369917897.7176593
       },
       {
         "t": 1794528000,
         "debt": 9148843872.6826,
         "collateral": 10758696982.532267,
-        "revenue": 375102727.8579186
+        "revenue": 369075701.729672
       },
       {
         "t": 1794614400,
         "debt": 9098677569.914482,
         "collateral": 10531555589.616007,
-        "revenue": 374200900.1149276
+        "revenue": 368112024.16806656
       },
       {
         "t": 1794700800,
         "debt": 9141092871.447828,
         "collateral": 10631901780.100468,
-        "revenue": 376177407.2665417
+        "revenue": 370091924.52417475
       },
       {
         "t": 1794787200,
         "debt": 9013514518.827126,
         "collateral": 10453512652.510695,
-        "revenue": 372815026.25828236
+        "revenue": 366603898.8525784
       },
       {
         "t": 1794873600,
         "debt": 9005065426.950266,
         "collateral": 10475375066.107517,
-        "revenue": 372790074.8763505
+        "revenue": 366994759.3564891
       },
       {
         "t": 1794960000,
         "debt": 8994803178.124125,
         "collateral": 10384117655.814634,
-        "revenue": 379191908.99249935
+        "revenue": 373380423.1622593
       },
       {
         "t": 1795046400,
         "debt": 6968307343.515633,
         "collateral": 8308489518.915,
-        "revenue": 314929691.9867295
+        "revenue": 308937095.68496835
       },
       {
         "t": 1795132800,
         "debt": 6829257368.826313,
         "collateral": 8014146658.141828,
-        "revenue": 325393944.95546675
+        "revenue": 319592370.1592089
       },
       {
         "t": 1795219200,
         "debt": 6808258426.540664,
         "collateral": 8107558233.531169,
-        "revenue": 332265679.588435
+        "revenue": 326602209.7204059
       },
       {
         "t": 1795305600,
         "debt": 6951070532.340119,
         "collateral": 8237925551.486295,
-        "revenue": 353491708.7205782
+        "revenue": 347710809.6017836
       },
       {
         "t": 1795392000,
         "debt": 6854697811.141101,
         "collateral": 8116772823.708974,
-        "revenue": 349309153.5636781
+        "revenue": 343430142.4086914
       },
       {
         "t": 1795478400,
         "debt": 6863263580.478975,
         "collateral": 8100803402.1110935,
-        "revenue": 347871079.7553372
+        "revenue": 342645553.209661
       },
       {
         "t": 1795564800,
         "debt": 6805693977.195047,
         "collateral": 8056607602.882652,
-        "revenue": 345101285.90127045
+        "revenue": 340201986.27904785
       },
       {
         "t": 1795651200,
         "debt": 6793992071.691594,
         "collateral": 8142271685.485975,
-        "revenue": 344553234.1989013
+        "revenue": 339660572.1713245
       },
       {
         "t": 1795737600,
         "debt": 6783621115.661371,
         "collateral": 8218616419.280029,
-        "revenue": 344304701.0295626
+        "revenue": 339338589.5190786
       },
       {
         "t": 1795824000,
         "debt": 6789424100.514046,
         "collateral": 8108198294.10293,
-        "revenue": 344696775.94938844
+        "revenue": 339608687.0800683
       },
       {
         "t": 1795910400,
         "debt": 6770442752.613588,
         "collateral": 8078936192.986272,
-        "revenue": 344069163.79994434
+        "revenue": 338952878.6323011
       },
       {
         "t": 1795996800,
         "debt": 6771680709.860671,
         "collateral": 8216864197.0993185,
-        "revenue": 312013315.49766266
+        "revenue": 306884955.59953666
       },
       {
         "t": 1796083200,
         "debt": 7507404661.179177,
         "collateral": 8992909147.740377,
-        "revenue": 336229879.8252473
+        "revenue": 331107489.51181364
       },
       {
         "t": 1796169600,
         "debt": 7495567050.409362,
         "collateral": 8960428255.744226,
-        "revenue": 333688743.1684527
+        "revenue": 328563321.0152476
       },
       {
         "t": 1796256000,
         "debt": 7417835089.977224,
         "collateral": 8836708381.58625,
-        "revenue": 329616186.02991873
+        "revenue": 324514952.62291735
       },
       {
         "t": 1796342400,
         "debt": 7418234677.028112,
         "collateral": 8639252150.841955,
-        "revenue": 327847138.48410565
+        "revenue": 322523301.197934
       },
       {
         "t": 1796428800,
         "debt": 7214945743.594115,
         "collateral": 8307396863.836841,
-        "revenue": 309986725.7927949
+        "revenue": 304494496.51704866
       },
       {
         "t": 1796515200,
         "debt": 7510386621.410217,
         "collateral": 8672645936.281599,
-        "revenue": 314487883.00872034
+        "revenue": 309685390.4953093
       },
       {
         "t": 1796601600,
         "debt": 7722351923.6467,
         "collateral": 8895750451.13611,
-        "revenue": 313128080.1677356
+        "revenue": 308214530.8510484
       },
       {
         "t": 1796688000,
         "debt": 7717660187.412777,
         "collateral": 8863556457.044346,
-        "revenue": 308978494.95635366
+        "revenue": 303770800.0187995
       },
       {
         "t": 1796774400,
         "debt": 7591852732.196633,
         "collateral": 8779150238.005274,
-        "revenue": 307408224.1135206
+        "revenue": 301713446.9067915
       },
       {
         "t": 1796860800,
         "debt": 7574052945.82884,
         "collateral": 8681189203.214552,
-        "revenue": 311447246.9263216
+        "revenue": 305500093.70439327
       },
       {
         "t": 1796947200,
         "debt": 7641326913.436741,
         "collateral": 8724072422.99252,
-        "revenue": 321836277.94273555
+        "revenue": 316451259.074947
       },
       {
         "t": 1797033600,
         "debt": 7675039627.587819,
         "collateral": 8795396542.070383,
-        "revenue": 327368449.98278576
+        "revenue": 322083110.88780415
       },
       {
         "t": 1797120000,
         "debt": 7681536158.7188635,
         "collateral": 8831638445.55411,
-        "revenue": 336665532.7899726
+        "revenue": 331382086.42814445
       },
       {
         "t": 1797206400,
         "debt": 7659547870.214467,
         "collateral": 8772214970.024208,
-        "revenue": 341105398.51894814
+        "revenue": 335488381.1708288
       },
       {
         "t": 1797292800,
         "debt": 7939098845.822852,
         "collateral": 9027361990.672392,
-        "revenue": 352909351.199447
+        "revenue": 346875798.8015887
       },
       {
         "t": 1797379200,
         "debt": 7922438692.586977,
         "collateral": 8980639282.666468,
-        "revenue": 348352632.15229017
+        "revenue": 341818582.1788383
       },
       {
         "t": 1797465600,
         "debt": 7940424281.33173,
         "collateral": 9199150340.330395,
-        "revenue": 349062539.40541065
+        "revenue": 342509231.7921491
       },
       {
         "t": 1797552000,
         "debt": 7981176967.649891,
         "collateral": 9215527949.1137,
-        "revenue": 349191423.22611785
+        "revenue": 342603813.0362634
       },
       {
         "t": 1797638400,
         "debt": 8017552949.356527,
         "collateral": 9270616529.44204,
-        "revenue": 346417636.653618
+        "revenue": 339833003.29688585
       },
       {
         "t": 1797724800,
         "debt": 8066230853.047131,
         "collateral": 9279948660.711452,
-        "revenue": 340055714.90715367
+        "revenue": 333459441.93387324
       },
       {
         "t": 1797811200,
-        "debt": 8077757182.979642,
-        "collateral": 9268926835.266033,
-        "revenue": 339959388.5266744
+        "debt": 8044350392.490934,
+        "collateral": 9174623775.314163,
+        "revenue": 328053006.4640873
+      },
+      {
+        "t": 1797897600,
+        "debt": 8039510535.556246,
+        "collateral": 9228502285.763079,
+        "revenue": 331779971.5389277
+      },
+      {
+        "t": 1797984000,
+        "debt": 8054465653.495916,
+        "collateral": 9228164498.283848,
+        "revenue": 330827238.1478329
+      },
+      {
+        "t": 1798070400,
+        "debt": 8092377014.985594,
+        "collateral": 9244531508.043344,
+        "revenue": 327432395.0202727
+      },
+      {
+        "t": 1798156800,
+        "debt": 8212472360.634268,
+        "collateral": 9401221791.418219,
+        "revenue": 330072185.773238
+      },
+      {
+        "t": 1798243200,
+        "debt": 8361869335.258314,
+        "collateral": 9553856831.971832,
+        "revenue": 334092528.7801399
+      },
+      {
+        "t": 1798329600,
+        "debt": 8374340905.249109,
+        "collateral": 9578459496.950483,
+        "revenue": 333368311.4181174
+      },
+      {
+        "t": 1798416000,
+        "debt": 8365485153.832053,
+        "collateral": 9548682741.686754,
+        "revenue": 332497584.2327234
       }
     ],
     "opexMonthly": [
       {
         "month": "2025-12",
-        "usd": 80899
+        "usd": 41058
       },
       {
         "month": "2026-01",
@@ -12816,17 +12856,13 @@
       {
         "month": "2026-11",
         "usd": 4720082
+      },
+      {
+        "month": "2026-12",
+        "usd": 4055326
       }
     ],
     "skyRewardSchedule": [
-      {
-        "id": 12,
-        "from": "2026-04-27",
-        "to": "2026-05-11",
-        "tot": 8393259.215444444,
-        "perDay": 599566.1,
-        "active": false
-      },
       {
         "id": 13,
         "from": "2026-05-11",
@@ -12878,9 +12914,17 @@
       {
         "id": 19,
         "from": "2026-11-23",
-        "to": "2027-02-21",
-        "tot": 104897852,
+        "to": "2026-12-25",
+        "tot": 37446428.73178395,
         "perDay": 1165531.6888888888,
+        "active": false
+      },
+      {
+        "id": 20,
+        "from": "2026-12-25",
+        "to": "2027-03-25",
+        "tot": 146313119,
+        "perDay": 1625701.322222222,
         "active": true
       }
     ]
@@ -12890,9 +12934,9 @@
       "metric": "SKY 价格",
       "sourceA": "CoinGecko",
       "sourceB": "coins.llama",
-      "valueA": 0.04586942,
-      "valueB": 0.045859344999999996,
-      "deviation": 0.00021964524513292774,
+      "valueA": 0.04506805,
+      "valueB": 0.045149329,
+      "deviation": 0.001800226089738865,
       "thresholdPct": 2,
       "status": "ok",
       "signFlip": false,
@@ -12903,8 +12947,8 @@
       "metric": "SKY 总供应量",
       "sourceA": "链上 totalSupply",
       "sourceB": "CoinGecko total_supply",
-      "valueA": 23444661704.60597,
-      "valueB": 23444661704.60597,
+      "valueA": 23309771024.60597,
+      "valueB": 23309771024.60597,
       "deviation": 0,
       "thresholdPct": 0.5,
       "status": "ok",
@@ -12916,9 +12960,9 @@
       "metric": "Sky 核心净盈余",
       "sourceA": "链上 vat.dai−vat.sin(vow)",
       "sourceB": "官方 buffer.sky_surplus",
-      "valueA": -46462341.30116475,
-      "valueB": -46462341.301164895,
-      "deviation": 3.2071481497799717e-15,
+      "valueA": -39841502.01331973,
+      "valueB": -39837578.611468896,
+      "deviation": 0.00009847524949041392,
       "thresholdPct": 2,
       "status": "ok",
       "signFlip": false,
@@ -12929,9 +12973,9 @@
       "metric": "持有人收益(周=自然周)",
       "sourceA": "DefiLlama holdersRevenue",
       "sourceB": "官方同周实际回购次数×USDS假设",
-      "valueA": 1704572,
-      "valueB": 1704000,
-      "deviation": 0.00033556810741934047,
+      "valueA": 1753383,
+      "valueB": 1758000,
+      "deviation": 0.002626279863481229,
       "thresholdPct": 15,
       "status": "ok",
       "signFlip": false,
@@ -12942,9 +12986,9 @@
       "metric": "USDS 质押奖励年化",
       "sourceA": "链上 rewardRate",
       "sourceB": "Splitter 理想频次×45%",
-      "valueA": 40182727.70174611,
-      "valueB": 40182727.7017461,
-      "deviation": 3.708349842362776e-16,
+      "valueA": 43800000,
+      "valueB": 43799999.99999999,
+      "deviation": 1.7010457983844356e-16,
       "thresholdPct": 15,
       "status": "ok",
       "signFlip": false,
@@ -12955,8 +12999,8 @@
       "metric": "质押 SKY 量",
       "sourceA": "链上 lsSKY totalSupply",
       "sourceB": "官方 lsev2.total_sky",
-      "valueA": 17379198745.80876,
-      "valueB": 17379198745.80876,
+      "valueA": 17324595918.918934,
+      "valueB": 17324595918.918934,
       "deviation": 0,
       "thresholdPct": 2,
       "status": "ok",
@@ -12968,9 +13012,9 @@
       "metric": "净收入：运行率 vs 实收",
       "sourceA": "官方净收入运行率 近90天",
       "sourceB": "MSC 近3月结算(实收)",
-      "valueA": 33775318.289270945,
+      "valueA": 34836665.27853724,
       "valueB": 44682479.186885454,
-      "deviation": 0.24410375377774066,
+      "deviation": 0.22035066288886695,
       "thresholdPct": 30,
       "status": "ok",
       "signFlip": false,
@@ -12980,10 +13024,10 @@
     {
       "metric": "总费用运行率(同窗)",
       "sourceA": "DefiLlama fees 周×52",
-      "sourceB": "官方 gross 同周均值年化(2026-12-14~2026-12-20)",
-      "valueA": 340498600,
-      "valueB": 347473577.1048902,
-      "deviation": 0.02007340288434284,
+      "sourceB": "官方 gross 同周均值年化(2026-12-21~2026-12-27)",
+      "valueA": 333059220,
+      "valueB": 335397346.1566678,
+      "deviation": 0.006971212454303869,
       "thresholdPct": 5,
       "status": "ok",
       "signFlip": false,
@@ -12994,11 +13038,11 @@
   "checks": [
     {
       "level": "OK",
-      "msg": "DefiLlama 序列覆盖到 2026-12-20（滞后 1 天）"
+      "msg": "DefiLlama 序列覆盖到 2026-12-27（滞后 1 天）"
     },
     {
       "level": "OK",
-      "msg": "官方 info-sky 净收入序列覆盖到 2026-12-21（滞后 0 天）"
+      "msg": "官方 info-sky 净收入序列覆盖到 2026-12-28（滞后 0 天）"
     },
     {
       "level": "INFO",
@@ -13013,8 +13057,12 @@
       "msg": "Splitter burn=55% 与 Atlas Step3（45% SKY 奖励 + 10% 销毁）一致；farm=45% USDS 奖励"
     },
     {
+      "level": "WARN",
+      "msg": "Splitter hop 由 2119s 变为 1944s——回购节奏变动，未匹配已验证治理记录"
+    },
+    {
       "level": "INFO",
-      "msg": "Splitter 实际 40.0 次/天（官方最近完整日活动次数（2026-12-20），非当前参数反推整周）vs 理想 40.8 次/天"
+      "msg": "Splitter 实际 44.0 次/天（官方最近完整日活动次数（2026-12-27），非当前参数反推整周）vs 理想 44.4 次/天"
     },
     {
       "level": "OK",
@@ -13022,27 +13070,27 @@
     },
     {
       "level": "OK",
-      "msg": "总量较基准(23,459,804,203.6)下降 15.14M —— 观察到真实销毁"
+      "msg": "总量较基准(23,459,804,203.6)下降 150.03M —— 观察到真实销毁"
     },
     {
       "level": "WARN",
-      "msg": "核心自有盈余为负 $-46.5M，资本 $94M 在 Spark/Grove/Obex 手里（后果见看板·风险）"
+      "msg": "核心自有盈余为负 $-39.8M，资本 $96M 在 Spark/Grove/Obex 手里（后果见看板·风险）"
     },
     {
       "level": "WARN",
-      "msg": "后备资本 $109.3M 未到 $150M 地板（73%），持有人只拿净收入的 40%，约 7 个月补满"
+      "msg": "后备资本 $117.2M 未到 $150M 地板（78%），持有人只拿净收入的 40%，约 6 个月补满"
     },
     {
       "level": "WARN",
-      "msg": "USDS+DAI 供应近 90 天 -21.4%（规模缩水 = 收入基数缩水）"
+      "msg": "USDS+DAI 供应近 90 天 -19.9%（规模缩水 = 收入基数缩水）"
     },
     {
       "level": "INFO",
-      "msg": "历史MSC瀑布推算 Step3 月度 $6.31M vs 当前参数理论月度 $7.44M（跨期/理论口径对照，差 18%，不作一致性检验）"
+      "msg": "历史MSC瀑布推算 Step3 月度 $6.31M vs 当前参数理论月度 $8.11M（跨期/理论口径对照，差 29%，不作一致性检验）"
     },
     {
       "level": "OK",
-      "msg": "SKY 价格 独立源一致（偏差 0.02%，CoinGecko vs coins.llama）"
+      "msg": "SKY 价格 独立源一致（偏差 0.18%，CoinGecko vs coins.llama）"
     },
     {
       "level": "OK",
@@ -13050,11 +13098,11 @@
     },
     {
       "level": "OK",
-      "msg": "Sky 核心净盈余 独立源一致（偏差 0.00%，链上 vat.dai−vat.sin(vow) vs 官方 buffer.sky_surplus）"
+      "msg": "Sky 核心净盈余 独立源一致（偏差 0.01%，链上 vat.dai−vat.sin(vow) vs 官方 buffer.sky_surplus）"
     },
     {
       "level": "OK",
-      "msg": "持有人收益(周=自然周) 同源换算一致（偏差 0.03%，DefiLlama holdersRevenue vs 官方同周实际回购次数×USDS假设）"
+      "msg": "持有人收益(周=自然周) 同源换算一致（偏差 0.26%，DefiLlama holdersRevenue vs 官方同周实际回购次数×USDS假设）"
     },
     {
       "level": "OK",
@@ -13066,11 +13114,11 @@
     },
     {
       "level": "OK",
-      "msg": "净收入：运行率 vs 实收 独立源·口径近似一致（偏差 24.41%，官方净收入运行率 近90天 vs MSC 近3月结算(实收)）"
+      "msg": "净收入：运行率 vs 实收 独立源·口径近似一致（偏差 22.04%，官方净收入运行率 近90天 vs MSC 近3月结算(实收)）"
     },
     {
       "level": "OK",
-      "msg": "总费用运行率(同窗) 同源换算一致（偏差 2.01%，DefiLlama fees 周×52 vs 官方 gross 同周均值年化(2026-12-14~2026-12-20)）"
+      "msg": "总费用运行率(同窗) 同源换算一致（偏差 0.70%，DefiLlama fees 周×52 vs 官方 gross 同周均值年化(2026-12-21~2026-12-27)）"
     }
   ],
   "coverage": [
