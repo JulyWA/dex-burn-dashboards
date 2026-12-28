@@ -1,299 +1,299 @@
 {
-  "generatedAt": "2026-12-21T13:02:46.247Z",
-  "nowSec": 1797858005,
-  "blockNumber": 143339234,
+  "generatedAt": "2026-12-28T13:02:26.661Z",
+  "nowSec": 1798462804,
+  "blockNumber": 148357116,
   "token": {
-    "priceUsd": 0.143751,
-    "priceLlama": 0.143156759925,
-    "marketCapUsd": 95750012,
-    "fdvUsd": 95750012,
-    "priceChange7d": 0.036376,
-    "priceChange30d": 0.6129087,
-    "volume24hUsd": 27247577,
+    "priceUsd": 0.115047,
+    "priceLlama": 0.114894020175,
+    "marketCapUsd": 76535985,
+    "fdvUsd": 76535985,
+    "priceChange7d": -0.2084095,
+    "priceChange30d": 0.149696,
+    "volume24hUsd": 13235028,
     "ath": 0.971034,
     "athDate": "2026-09-05T17:13:10.000Z",
     "maxSupply": 1000000000,
     "totalSupply": 1000000000,
-    "dead": 333815148.79839504,
-    "circulating": 666184851.201605,
-    "cgCirculating": 666187944.770179,
-    "cgTotal": 666187944.770179,
-    "mcapFromChain": 95764738.54508191,
-    "holdersCount": 109255,
+    "dead": 334745398.45710194,
+    "circulating": 665254601.542898,
+    "cgCirculating": 665265329.8559895,
+    "cgTotal": 665265329.8559895,
+    "mcapFromChain": 76535546.14370579,
+    "holdersCount": 109105,
     "pools": [
-      {
-        "name": "PONS / WETH 1%",
-        "address": "0x51b6ca77deae9f17c1d89edfb301ae50053c57a5",
-        "dex": "ramses-v3-robinhood",
-        "volume24hUsd": 3096165.65059387,
-        "liquidityUsd": 395046.8597,
-        "createdAt": "2026-08-06T21:01:23Z"
-      },
       {
         "name": "PONS / USDG 0.288%",
         "address": "0xd75790f3a3f639fedb7406df6dabb5bb8605949b",
         "dex": "aero-slipstream-robinhood",
-        "volume24hUsd": 2423621.47475331,
-        "liquidityUsd": 233432.7103,
+        "volume24hUsd": 2439404.06374092,
+        "liquidityUsd": 300077.5897,
         "createdAt": "2026-10-22T03:11:20Z"
       },
       {
         "name": "PONS / WETH 1%",
-        "address": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
-        "dex": "uniswap-v3-robinhood",
-        "volume24hUsd": 309112.803522476,
-        "liquidityUsd": 1493932.8005,
-        "createdAt": "2026-07-13T20:42:21Z"
+        "address": "0x51b6ca77deae9f17c1d89edfb301ae50053c57a5",
+        "dex": "ramses-v3-robinhood",
+        "volume24hUsd": 1334202.18772243,
+        "liquidityUsd": 372477.643,
+        "createdAt": "2026-08-06T21:01:23Z"
       },
       {
         "name": "PONS / USDG 0.3%",
         "address": "0xf2a0be59ab76b96f957bd5e5b967f2b75e8db269",
         "dex": "ramses-v3-robinhood",
-        "volume24hUsd": 1102728.43723392,
-        "liquidityUsd": 399393.9865,
+        "volume24hUsd": 658272.925481805,
+        "liquidityUsd": 365356.953,
         "createdAt": "2026-08-11T03:34:02Z"
+      },
+      {
+        "name": "PONS / WETH 1%",
+        "address": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+        "dex": "uniswap-v3-robinhood",
+        "volume24hUsd": 97019.8307515478,
+        "liquidityUsd": 1259590.1022,
+        "createdAt": "2026-07-13T20:42:21Z"
       },
       {
         "name": "PONS / WETH 0.3%",
         "address": "0xed50bdeea8adc232f159486192a4157281d722ff",
         "dex": "uniswap-v3-robinhood",
-        "volume24hUsd": 673431.789216732,
-        "liquidityUsd": 504574.1614,
+        "volume24hUsd": 150718.42847946,
+        "liquidityUsd": 431486.7412,
         "createdAt": "2026-07-16T15:39:37Z"
-      },
-      {
-        "name": "PONS / USDG 0.3%",
-        "address": "0x4be9657ec9002e528f4f17a5c43edc525a07f888f7b180c2afbf75e096c4f38a",
-        "dex": "uniswap-v4-robinhood",
-        "volume24hUsd": 352853.840316487,
-        "liquidityUsd": 316712.3742,
-        "createdAt": "2026-07-18T01:42:13Z"
       },
       {
         "name": "AI / PONS 0.3%",
         "address": "0x230bc4a0fb5fb7ab27f6e72350dfa3f2489b0cdbaf34f0189d68672086ccb919",
         "dex": "uniswap-v4-robinhood",
-        "volume24hUsd": 336233.194094649,
-        "liquidityUsd": 322446.3541,
+        "volume24hUsd": 175405.34445133,
+        "liquidityUsd": 253229.8391,
         "createdAt": "2026-09-04T01:58:39Z"
       },
       {
-        "name": "PONS / USDG",
-        "address": "0x486435a1f76cd58193f854c6e6213cd05fd58d637865d02065ff558b387fa6ea",
+        "name": "PONS / USDG 0.3%",
+        "address": "0x4be9657ec9002e528f4f17a5c43edc525a07f888f7b180c2afbf75e096c4f38a",
         "dex": "uniswap-v4-robinhood",
-        "volume24hUsd": 205580.828733255,
-        "liquidityUsd": 210257.38,
-        "createdAt": "2026-09-08T13:29:28Z"
+        "volume24hUsd": 141582.744807226,
+        "liquidityUsd": 262688.4956,
+        "createdAt": "2026-07-18T01:42:13Z"
+      },
+      {
+        "name": "PONS / WETH 0.086%",
+        "address": "0x1d87bbf4643bc7569db04353fa29af8225918eb5",
+        "dex": "aero-slipstream-robinhood",
+        "volume24hUsd": 839879.443317285,
+        "liquidityUsd": 28891.0712,
+        "createdAt": "2026-10-22T03:32:11Z"
       }
     ],
-    "poolsLiquidityUsd": 4112430.9424999994,
-    "poolsVolume24h": 10201582.99445008
+    "poolsLiquidityUsd": 3624112.6801,
+    "poolsVolume24h": 6583778.638719095
   },
   "income": {
     "windows": {
       "fees": {
-        "week": 841772,
-        "month": 3214256.02,
-        "year": 208626280.02,
+        "week": 532235,
+        "month": 2794907.02,
+        "year": 209134082.01000002,
         "change": {
-          "week": 0.2828917689803582,
-          "month": -0.47198377177585443,
+          "week": -0.36772071297215875,
+          "month": -0.408452359165076,
           "year": null
         },
         "coverage": {
           "trimmedDays": 0,
           "outage": false,
-          "coveredThrough": "2026-12-21",
+          "coveredThrough": "2026-12-28",
           "lagDays": 0
         }
       },
       "revenue": {
-        "week": 115605,
-        "month": 447865.01,
-        "year": 37508216.01,
+        "week": 86439,
+        "month": 416925.01,
+        "year": 37591319.15,
         "change": {
-          "week": 0.11417914763198982,
-          "month": -0.5198471088335094,
+          "week": -0.25229012585960814,
+          "month": -0.40242951649687214,
           "year": null
         },
         "coverage": {
           "trimmedDays": 0,
           "outage": false,
-          "coveredThrough": "2026-12-21",
+          "coveredThrough": "2026-12-28",
           "lagDays": 0
         }
       },
       "holdersRevenue": {
-        "week": 37722,
-        "month": 311218,
-        "year": 24422513,
+        "week": 104112,
+        "month": 291975,
+        "year": 24526625,
         "change": {
-          "week": -0.32705378645972705,
-          "month": -0.5917365541252294,
+          "week": 1.7599809129950692,
+          "month": -0.5048963499936411,
           "year": null
         },
         "coverage": {
           "trimmedDays": 1,
           "outage": false,
-          "coveredThrough": "2026-12-20",
+          "coveredThrough": "2026-12-27",
           "lagDays": 1
         }
       },
       "supplySideRevenue": {
-        "week": 726170,
-        "month": 2766402.01,
-        "year": 171135881.01,
+        "week": 445804,
+        "month": 2378038.01,
+        "year": 171560620.85999998,
         "change": {
-          "week": 0.314572773352643,
-          "month": -0.46331767946369057,
+          "week": -0.38608865692606414,
+          "month": -0.4094773887651542,
           "year": null
         },
         "coverage": {
           "trimmedDays": 0,
           "outage": false,
-          "coveredThrough": "2026-12-21",
+          "coveredThrough": "2026-12-28",
           "lagDays": 0
         }
       },
       "volume": {
-        "week": 4355483,
-        "month": 33877270,
-        "year": 3047421913,
+        "week": 2823800,
+        "month": 23149788,
+        "year": 3050164236,
         "change": {
-          "week": -0.47645914069486783,
-          "month": -0.6757026029423515,
+          "week": -0.3516677714044573,
+          "month": -0.7052789004406331,
           "year": null
         },
         "coverage": {
           "trimmedDays": 0,
           "outage": false,
-          "coveredThrough": "2026-12-21",
+          "coveredThrough": "2026-12-28",
           "lagDays": 0
         }
       },
       "v1Revenue": {
-        "week": 4488,
-        "month": 27264,
-        "year": 7665047,
+        "week": 3694,
+        "month": 26224,
+        "year": 7668741,
         "change": {
-          "week": -0.397341211225997,
-          "month": -0.4924322814856185,
+          "week": -0.1769162210338681,
+          "month": -0.4234963067182554,
           "year": null
         },
         "coverage": {
           "trimmedDays": 0,
           "outage": false,
-          "coveredThrough": "2026-12-20",
+          "coveredThrough": "2026-12-27",
           "lagDays": 1
         }
       },
       "v2Revenue": {
-        "week": 57763,
-        "month": 340859,
-        "year": 29762611,
+        "week": 47745,
+        "month": 278020,
+        "year": 29809282,
         "change": {
-          "week": -0.22303077585279243,
-          "month": -0.6126232504011747,
+          "week": -0.1734328203175043,
+          "month": -0.5749384622441023,
           "year": null
         },
         "coverage": {
           "trimmedDays": 0,
           "outage": false,
-          "coveredThrough": "2026-12-21",
+          "coveredThrough": "2026-12-28",
           "lagDays": 0
         }
       },
       "v1Fees": {
-        "week": 29748,
-        "month": 171044,
-        "year": 31113285,
+        "week": 21431,
+        "month": 162368,
+        "year": 31134716,
         "change": {
-          "week": -0.41461686803888387,
-          "month": -0.3993250290602733,
+          "week": -0.27958182062659676,
+          "month": -0.33809747049591327,
           "year": null
         },
         "coverage": {
           "trimmedDays": 0,
           "outage": false,
-          "coveredThrough": "2026-12-20",
+          "coveredThrough": "2026-12-27",
           "lagDays": 1
         }
       },
       "v2Fees": {
-        "week": 360173,
-        "month": 2395540,
-        "year": 176860720,
+        "week": 275970,
+        "month": 1765429,
+        "year": 177127766,
         "change": {
-          "week": -0.1821703402126698,
-          "month": -0.5874149805732622,
+          "week": -0.2337848756014471,
+          "month": -0.6066984038508794,
           "year": null
         },
         "coverage": {
           "trimmedDays": 0,
           "outage": false,
-          "coveredThrough": "2026-12-21",
+          "coveredThrough": "2026-12-28",
           "lagDays": 0
         }
       },
       "v3Fees": {
-        "week": 451851,
-        "month": 652275.02,
-        "year": 652275.02,
+        "week": 234834,
+        "month": 871489.02,
+        "year": 871498.01,
         "change": {
-          "week": 1.7396033540892362,
-          "month": null,
+          "week": -0.4802844300444173,
+          "month": 96938.82424916574,
           "year": null
         },
         "coverage": {
           "trimmedDays": 0,
           "outage": false,
-          "coveredThrough": "2026-12-21",
+          "coveredThrough": "2026-12-28",
           "lagDays": 0
         }
       },
       "volumeOfficial": {
-        "week": 107533553.92,
-        "month": 452680648.70000005,
-        "year": 18560280871.179974,
+        "week": 77401130.15,
+        "month": 438814713.3899999,
+        "year": 18637682001.179974,
         "change": {
-          "week": -0.07213305117287498,
-          "month": -0.3773956457047359,
+          "week": -0.280214152360753,
+          "month": -0.23781787571997265,
           "year": null
         },
         "coverage": {
           "trimmedDays": 0,
           "outage": false,
-          "coveredThrough": "2026-12-20",
+          "coveredThrough": "2026-12-27",
           "lagDays": 1
         }
       },
       "launches": {
-        "week": 5949,
-        "month": 18159,
-        "year": 1025123,
+        "week": 5202,
+        "month": 19416,
+        "year": 1030325,
         "change": {
-          "week": 0.331170284179906,
-          "month": -0.3964502941469738,
+          "week": -0.12556732223903178,
+          "month": -0.19459078276019415,
           "year": null
         },
         "coverage": {
           "trimmedDays": 0,
           "outage": false,
-          "coveredThrough": "2026-12-20",
+          "coveredThrough": "2026-12-27",
           "lagDays": 1
         }
       }
     },
     "ratios": {
-      "revenueOverFees28d": 0.13936230783854553,
-      "hrOverRevenue28d": 0.6204892402462031,
-      "hrOverRevenue7d": 0.3263007655378228,
-      "hrOverRevenueAllTime": 0.6511243561540959,
-      "opsRetained28d": 163190.01,
-      "opsRetainedAllTime": 13085703.009999998,
-      "v1ShareOfRevenue28d": 0.07337332326514683,
-      "takeRateOnOfficialVolume28d": 0.0071202996834137415,
-      "supplySideOverFees28d": 0.8606386644543416
+      "revenueOverFees28d": 0.1498720851980345,
+      "hrOverRevenue28d": 0.6710345576261624,
+      "hrOverRevenue7d": 1.204456321799188,
+      "hrOverRevenueAllTime": 0.6524544909459502,
+      "opsRetained28d": 131122.01,
+      "opsRetainedAllTime": 13064694.149999999,
+      "v1ShareOfRevenue28d": 0.08654244594796937,
+      "takeRateOnOfficialVolume28d": 0.006484455774936178,
+      "supplySideOverFees28d": 0.850134682920167
     },
     "weekly": {
       "fees": [
@@ -375,7 +375,7 @@
         },
         {
           "t": 1795392000,
-          "v": 958197
+          "v": 958205.99
         },
         {
           "t": 1795996800,
@@ -388,6 +388,10 @@
         {
           "t": 1797206400,
           "v": 841772
+        },
+        {
+          "t": 1797811200,
+          "v": 532235
         }
       ],
       "revenue": [
@@ -469,7 +473,7 @@
         },
         {
           "t": 1795392000,
-          "v": 117851
+          "v": 117855.14
         },
         {
           "t": 1795996800,
@@ -482,6 +486,10 @@
         {
           "t": 1797206400,
           "v": 115605
+        },
+        {
+          "t": 1797811200,
+          "v": 86439
         }
       ],
       "holdersRevenue": [
@@ -576,6 +584,10 @@
         {
           "t": 1797206400,
           "v": 37722
+        },
+        {
+          "t": 1797811200,
+          "v": 104112
         }
       ],
       "supplySide": [
@@ -657,7 +669,7 @@
         },
         {
           "t": 1795392000,
-          "v": 840339
+          "v": 840343.85
         },
         {
           "t": 1795996800,
@@ -670,6 +682,10 @@
         {
           "t": 1797206400,
           "v": 726170
+        },
+        {
+          "t": 1797811200,
+          "v": 445804
         }
       ],
       "v1Revenue": [
@@ -764,6 +780,10 @@
         {
           "t": 1797206400,
           "v": 4488
+        },
+        {
+          "t": 1797811200,
+          "v": 3694
         }
       ],
       "v2Revenue": [
@@ -846,6 +866,10 @@
         {
           "t": 1797206400,
           "v": 57763
+        },
+        {
+          "t": 1797811200,
+          "v": 47745
         }
       ],
       "volumeOfficial": [
@@ -939,7 +963,11 @@
         },
         {
           "t": 1797206400,
-          "v": 107533553.92
+          "v": 107533553.77000001
+        },
+        {
+          "t": 1797811200,
+          "v": 77401130.15
         }
       ],
       "volumeLlama": [
@@ -1022,6 +1050,10 @@
         {
           "t": 1797206400,
           "v": 4355483
+        },
+        {
+          "t": 1797811200,
+          "v": 2823800
         }
       ],
       "launches": [
@@ -1116,6 +1148,10 @@
         {
           "t": 1797206400,
           "v": 5949
+        },
+        {
+          "t": 1797811200,
+          "v": 5202
         }
       ]
     },
@@ -1198,7 +1234,7 @@
       },
       {
         "t": 1795392000,
-        "v": 0.8778542396755225
+        "v": 0.877823402526186
       },
       {
         "t": 1795996800,
@@ -1211,162 +1247,161 @@
       {
         "t": 1797206400,
         "v": 0.3263007655378228
+      },
+      {
+        "t": 1797811200,
+        "v": 1.204456321799188
       }
     ],
-    "anchor": 1797811200,
-    "anchorOfficial": 1797811200,
+    "anchor": 1798416000,
+    "anchorOfficial": 1798416000,
     "win28": {
-      "fees": 3085490.02,
-      "revenue": 430001.01,
-      "holdersRevenue": 266811,
-      "supplySide": 2655492.01,
-      "v1Revenue": 25944,
-      "v2Revenue": 327645,
-      "volumeOfficial": 433337100.57000005,
-      "feesSameWindowAsOfficial": 3085490.02,
-      "from": "2026-11-23",
-      "to": "2026-12-20"
+      "fees": 2659528.02,
+      "revenue": 398589.01,
+      "holdersRevenue": 267467,
+      "supplySide": 2260957.01,
+      "v1Revenue": 24853,
+      "v2Revenue": 262324,
+      "volumeOfficial": 410138971.15000004,
+      "feesSameWindowAsOfficial": 2659528.02,
+      "from": "2026-11-30",
+      "to": "2026-12-27"
     },
     "win7": {
-      "fees": 841772,
-      "revenue": 115605,
-      "holdersRevenue": 37722,
-      "feesChildren": 841772,
+      "fees": 532235,
+      "revenue": 86439,
+      "holdersRevenue": 104112,
+      "feesChildren": 532235,
       "feesChildrenBy": {
-        "v1": 29748,
-        "v2": 360173,
-        "v3": 451851
+        "v1": 21431,
+        "v2": 275970,
+        "v3": 234834
       },
       "feesChildrenLabel": "V1+V2+V3",
       "feesChildrenFetchFailed": [],
-      "from": "2026-12-14",
-      "to": "2026-12-20",
+      "from": "2026-12-21",
+      "to": "2026-12-27",
       "weekComplete": true
     },
     "seriesLen": {
-      "fees": 162,
-      "revenue": 162,
-      "holdersRevenue": 161
+      "fees": 169,
+      "revenue": 169,
+      "holdersRevenue": 168
     },
     "coverage": {
       "llama": {
         "trimmedDays": 0,
         "outage": false,
-        "coveredThrough": "2026-12-21",
+        "coveredThrough": "2026-12-28",
         "lagDays": 0
       },
       "official": {
-        "latestDay": "2026-12-20",
-        "claimedLatestDay": "2026-12-20",
+        "latestDay": "2026-12-27",
+        "claimedLatestDay": "2026-12-27",
         "trimmedDays": 0,
         "lagDays": 0,
-        "generatedAt": "2026-12-21T12:52:35.749Z"
+        "generatedAt": "2026-12-28T12:55:29.986Z"
       }
     },
     "officialTotals": {},
     "llamaTotals": {
-      "feesAllTime": 208568215.02,
-      "revenueAllTime": 37499689.01,
-      "hrAllTime": 24422513,
-      "volumeAllTime": 3047162079
+      "feesAllTime": 209100459.01000002,
+      "revenueAllTime": 37586132.15,
+      "hrAllTime": 24526625,
+      "volumeAllTime": 3049985879
     },
-    "momFees": -0.47198377177585443
+    "momFees": -0.408452359165076
   },
   "valueCapture": {
     "valuation": {
-      "peHolders": 18.883957651029238,
-      "peHoldersFdv": 18.883957651029238,
-      "peCurrentRate": 48.8135937812254,
-      "peRevenue": 17.081835226387025,
-      "pe28d": 27.529623591231246,
-      "buybackYield": 0.05295500119624006,
-      "buybackYieldCurrent": 0.02048609664926204,
-      "buybackYield28d": 0.0363245068239335,
+      "peHolders": 15.094539095408251,
+      "peHoldersFdv": 15.094539095408251,
+      "peCurrentRate": 14.137139478490619,
+      "peRevenue": 14.730094148445328,
+      "pe28d": 21.95131976593605,
+      "buybackYield": 0.06624912451312935,
+      "buybackYieldCurrent": 0.07073566767318668,
+      "buybackYield28d": 0.04555534749905084,
       "holdersRevenueAnnual": 5070442,
-      "holdersRevenueCurrentRate": 1961544,
-      "holdersRevenue28dAnnual": 3478071.964285714,
-      "weeksOfData": 23
+      "holdersRevenueCurrentRate": 5413824,
+      "holdersRevenue28dAnnual": 3486623.3928571427,
+      "weeksOfData": 24
     },
     "buyback": {
-      "cumulativeTokensAll": 333815148.79839504,
-      "protocolShareRecent": 0.9999999999997192,
+      "cumulativeTokensAll": 334745398.45710194,
+      "protocolShareRecent": 1,
       "recentSenders": {
         "rows": 200,
-        "from": 1797793578,
-        "to": 1797857831,
+        "from": 1798428825,
+        "to": 1798462792,
         "top": [
           {
             "addr": "0x5795d227dcc305afe212bef18e81b111def7c324",
-            "share": 0.9999999999997192,
+            "share": 1,
             "label": "splitter 回购/分账合约（80% 买 PONS→dead，20% ETH→Safe#2）"
-          },
-          {
-            "addr": "0x1b5a446fe5163066312337d38ebaefbbb5af3020",
-            "share": 2.808260490589581e-13,
-            "label": "第三方/未知"
           }
         ]
       },
-      "cumulativeUsdLlama": 24422513,
-      "buybackTokensAttributable": 253405148.79839504,
+      "cumulativeUsdLlama": 24526625,
+      "buybackTokensAttributable": 254335398.45710194,
       "nonBuybackBurnTokens": 80410000,
-      "avgCostUsd": 0.09637733532963906,
-      "unrealizedUsd": 12004730.544918083,
-      "tokens7d": 260468.16617894173,
-      "usd7dChain": 36904.65842524041,
-      "usd28dChain": 262002.84460800933,
-      "usd7dLlama": 37722,
-      "usd28dLlama": 266811,
+      "avgCostUsd": 0.09643417765984642,
+      "unrealizedUsd": 4733899.586294208,
+      "tokens7d": 810101.539529264,
+      "usd7dChain": 109648.93624814268,
+      "usd28dChain": 270025.71758595854,
+      "usd7dLlama": 104112,
+      "usd28dLlama": 267467,
       "window7": {
-        "fees": 841772,
-        "revenue": 115605,
-        "holdersRevenue": 37722,
-        "feesChildren": 841772,
+        "fees": 532235,
+        "revenue": 86439,
+        "holdersRevenue": 104112,
+        "feesChildren": 532235,
         "feesChildrenBy": {
-          "v1": 29748,
-          "v2": 360173,
-          "v3": 451851
+          "v1": 21431,
+          "v2": 275970,
+          "v3": 234834
         },
         "feesChildrenLabel": "V1+V2+V3",
         "feesChildrenFetchFailed": [],
-        "from": "2026-12-14",
-        "to": "2026-12-20",
+        "from": "2026-12-21",
+        "to": "2026-12-27",
         "weekComplete": true
       },
       "window28": {
-        "from": "2026-11-23",
-        "to": "2026-12-20"
+        "from": "2026-11-30",
+        "to": "2026-12-27"
       },
       "pipeline": {
-        "totalUsd": 265561.0896907317,
+        "totalUsd": 203407.06561604337,
         "splitter": {
-          "valueUsd": 50736.08247326366,
-          "ethAmount": 7.12406003925211,
+          "valueUsd": 90667.24724336618,
+          "ethAmount": 29.716137074176654,
           "assetCount": 85,
           "top": [
             {
               "symbol": "ETH",
-              "valueUsd": 10612.840801261336
+              "valueUsd": 45472.17527040672
             },
             {
               "symbol": "INDA",
-              "valueUsd": 9155.652750131072
+              "valueUsd": 9182.974903457394
             },
             {
-              "symbol": "SPCX",
-              "valueUsd": 6430.165261872214
+              "symbol": "USDG",
+              "valueUsd": 7259.382853
             },
             {
               "symbol": "SKHY",
-              "valueUsd": 5828.066605210506
+              "valueUsd": 5338.851413808328
             },
             {
               "symbol": "BULL",
-              "valueUsd": 5033.0235598553
+              "valueUsd": 5023.258097716819
             },
             {
-              "symbol": "PYPL",
-              "valueUsd": 2250.2257734344175
+              "symbol": "SPCX",
+              "valueUsd": 3126.9398441671556
             }
           ]
         },
@@ -1377,43 +1412,43 @@
           "top": []
         },
         "escrow": {
-          "valueUsd": 214825.00721746808,
-          "ethAmount": 110.23958529501417,
-          "assetCount": 79,
+          "valueUsd": 112739.8183726772,
+          "ethAmount": 58.26759580232353,
+          "assetCount": 68,
           "top": [
             {
               "symbol": "ETH",
-              "valueUsd": 164225.89959753884
-            },
-            {
-              "symbol": "USDG",
-              "valueUsd": 13664.53311
+              "valueUsd": 89162.13848033885
             },
             {
               "symbol": "SPY",
-              "valueUsd": 9818.301240290537
-            },
-            {
-              "symbol": "NVDA",
-              "valueUsd": 5352.922442211201
+              "valueUsd": 9285.091371557999
             },
             {
               "symbol": "SPCX",
-              "valueUsd": 4826.700672554963
+              "valueUsd": 4195.21238133487
             },
             {
-              "symbol": "GME",
-              "valueUsd": 2199.925025748857
+              "symbol": "AAPL",
+              "valueUsd": 2090.717732230336
+            },
+            {
+              "symbol": "USDG",
+              "valueUsd": 2077.215137
+            },
+            {
+              "symbol": "NVDA",
+              "valueUsd": 1724.7121988026975
             }
           ]
         },
-        "ethUsd": 1489.718046,
-        "asOf": "2026-12-21T12:52:28.060Z"
+        "ethUsd": 1530.21825,
+        "asOf": "2026-12-28T12:32:08.819Z"
       },
       "executionNote": "回购由 Safe#1 人工把资产送进 intake→splitter，splitter 按 TWAP 卖资产买 PONS 送 dead；周度 HR/收入 在 40%–97% 摆动是管道时滞，看 4 周滚动",
-      "eventsAsOfBlock": 142945394,
-      "lastEventTs": 1797857831,
-      "seriesSource": "归档节点历史 balanceOf(dead) 日差分，至 2026-12-21"
+      "eventsAsOfBlock": 147974181,
+      "lastEventTs": 1798462792,
+      "seriesSource": "归档节点历史 balanceOf(dead) 日差分，至 2026-12-28"
     },
     "policy": {
       "buybackShareOfProtocolRevenue": 0.8,
@@ -1429,31 +1464,31 @@
   "supplyDynamics": {
     "maxSupply": 1000000000,
     "totalSupply": 1000000000,
-    "dead": 333815148.79839504,
-    "circulating": 666184851.201605,
-    "burnedPctOfMax": 0.333815148798395,
+    "dead": 334745398.45710194,
+    "circulating": 665254601.542898,
+    "burnedPctOfMax": 0.33474539845710194,
     "mintPossible": false,
     "mintNote": "合约无 mint 函数，totalSupply 恒 10 亿；销毁 = 转入 dead（永久锁，不减 totalSupply）",
-    "burn28dPctOfCirc": 0.0037425145728257007,
-    "burnAnnualTokens": 41467650.5047338,
+    "burn28dPctOfCirc": 0.003324931039094901,
+    "burnAnnualTokens": 39076779.49026573,
     "burnAnnualBasis": "完整自然周销毁枚数近 8 周中位 ×52",
     "burnAnnualRange": {
       "min": 13544344.64130497,
-      "max": 56751883.74836755
+      "max": 42125280.05552173
     },
-    "burnCurrentTokens": 13544344.64130497,
-    "netDeflationRate": 0.06224646271967629,
+    "burnCurrentTokens": 42125280.05552173,
+    "netDeflationRate": 0.058739585415322995,
     "netDeflationBasis": "实际（已发生的销毁，无增发、无解锁）",
     "netDeflationForward": null,
     "netDeflationRateRange": {
-      "min": 0.020331210799637497,
-      "max": 0.08518939397376502
+      "min": 0.020359640669740758,
+      "max": 0.06332204235464478
     },
-    "netDeflationRateCurrent": 0.020331210799637497,
-    "netDeflationRateUsd28d": 0.0363245068239335,
-    "netDeflationRateAtCurrentPrice": 0.052946857862646954,
-    "burn7dTokens": 260468.16617894173,
-    "burn28dTokens": 2493206.5138177276,
+    "netDeflationRateCurrent": 0.06332204235464478,
+    "netDeflationRateUsd28d": 0.04555534749905084,
+    "netDeflationRateAtCurrentPrice": 0.066249504386884,
+    "burn7dTokens": 810101.539529264,
+    "burn28dTokens": 2211925.6735706925,
     "eventsCollected": true,
     "unlocks": null,
     "unlockNote": "无团队/投资人分配、无解锁表（PONS 以普通 v1 发币方式创建，部署者现持 0 PONS）"
@@ -1461,126 +1496,126 @@
   "treasury": {
     "holdings": {
       "safe1": {
-        "eth": 19.906182128715965,
-        "pons": 0,
-        "escrowClaimableEth": 10.212240840801142,
+        "eth": 22.0762080169913,
+        "pons": 4.386434415455778,
+        "escrowClaimableEth": 1.1019961278562258,
         "tokens": {
-          "stableUsd": 405.857519,
-          "stockUsd": 1789.2507367524447,
-          "otherUsd": 22897.54517099473,
-          "unpricedCount": 141,
+          "stableUsd": 417.89752,
+          "stockUsd": 1804.6962118153986,
+          "otherUsd": 20496.796966705126,
+          "unpricedCount": 140,
           "top": [
             {
               "symbol": "WETH",
-              "usd": 7009.424906295304
-            },
-            {
-              "symbol": "富贵",
-              "usd": 4648.751445085731
+              "usd": 7214.218855435915
             },
             {
               "symbol": "DELTA",
-              "usd": 4635.358723258475
+              "usd": 3872.5026539847527
+            },
+            {
+              "symbol": "富贵",
+              "usd": 3514.749347645107
             },
             {
               "symbol": "HMM",
-              "usd": 3584.695399483057
+              "usd": 2853.4030191220277
             },
             {
               "symbol": "LOCK",
-              "usd": 1575.2154356481656
+              "usd": 1693.1630985822999
             },
             {
               "symbol": "WEBSITE",
-              "usd": 1444.0992612239966
+              "usd": 1348.7599919350243
             }
           ],
           "morePages": true
         },
-        "usdApprox": 69929.9497014673
+        "usdApprox": 58283.83643837041
       },
       "safe2": {
-        "eth": 1069.4881787334352,
+        "eth": 1087.9325823974457,
         "tokens": {
-          "stableUsd": 1013509.649225,
-          "stockUsd": 1507294.775418349,
-          "otherUsd": 24234.775064768004,
+          "stableUsd": 1018522.115751,
+          "stockUsd": 1501091.3670898192,
+          "otherUsd": 26279.23866488944,
           "unpricedCount": 44,
           "top": [
             {
               "symbol": "USDG",
-              "usd": 1013509.649225
+              "usd": 1018522.115751
             },
             {
               "symbol": "NVDA",
-              "usd": 213162.44482106564
+              "usd": 206304.1539836439
             },
             {
               "symbol": "SPCX",
-              "usd": 203752.37616079272
+              "usd": 204826.19884245715
             },
             {
               "symbol": "SPY",
-              "usd": 180718.4446974672
+              "usd": 182614.83518782904
             },
             {
               "symbol": "GME",
-              "usd": 116847.96839827058
+              "usd": 121247.42802818496
             },
             {
               "symbol": "GOOGL",
-              "usd": 70323.81778289257
+              "usd": 69247.17671681846
             },
             {
               "symbol": "GLD",
-              "usd": 64900.48262962902
+              "usd": 64384.569291126536
             },
             {
               "symbol": "QQQ",
-              "usd": 57122.32234966924
+              "usd": 56641.675689805124
             }
           ],
           "morePages": false
         },
-        "usdApprox": 4137186.2513885815
+        "usdApprox": 4215183.837958877
       },
       "pipeline": {
-        "usd": 265561.0896907317,
-        "splitterUsd": 50736.08247326366,
+        "usd": 203407.06561604337,
+        "splitterUsd": 90667.24724336618,
         "intakeUsd": null,
-        "escrowUsd": 214825.00721746808,
-        "splitterEth": 7.12406003925211,
-        "escrowEthTotal": 110.23958529501417
+        "escrowUsd": 112739.8183726772,
+        "splitterEth": 29.716137074176654,
+        "escrowEthTotal": 58.26759580232353
       },
-      "ethUsd": 1488.7,
+      "ethUsd": 1534.37,
       "note": "escrow 总 ETH 含创作者未领份额；协议可领部分 = escrowClaimableEth。pipeline 估值来自官方 buyback-status（配对资产按参考价）。"
     },
     "flows": {
-      "window": "近 28 天（2026-11-23 ~ 2026-12-20）",
+      "window": "近 28 天（2026-11-30 ~ 2026-12-27）",
       "inflows": [
         {
           "name": "协议收入（V1 10%/30% + V2 30% + 发币费）",
-          "usd": 430001.01,
+          "usd": 398589.01,
           "source": "DefiLlama revenue"
         },
         {
           "name": "  其中 V1",
-          "usd": 25944
+          "usd": 24853
         },
         {
           "name": "  其中 V2",
-          "usd": 327645
+          "usd": 262324
         }
       ],
       "outflows": [
         {
           "name": "买回 PONS 销毁（持有人）",
-          "usd": 266811,
+          "usd": 267467,
           "source": "DefiLlama holdersRevenue = 链上 dead 事件"
         },
         {
           "name": "团队 20%（splitter → Safe#2 ETH + 代币）",
-          "usd": 93061.31595912576,
+          "usd": 115776.12921637217,
           "source": "链上 Safe#2 内部转入 + ERC-20 转入"
         },
         {
@@ -1590,7 +1625,7 @@
         },
         {
           "name": "Safe#1/Safe#2 直接支付（USDG）",
-          "usd": 179157.346713,
+          "usd": 188437.03939,
           "source": "链上 ERC-20 转出"
         },
         {
@@ -1599,106 +1634,106 @@
           "source": "链上，见告警"
         }
       ],
-      "residual": 59171.34732787426,
+      "residual": -4891.1586063721625,
       "residualNote": "余额 = 收入 − 销毁 − 团队三项，为正即仍在管道/多签里（配对资产未变现、escrow 未领）或统计时滞",
       "passThrough": {
-        "creatorsAndOthers": 2655492.01,
-        "fees": 3085490.02
+        "creatorsAndOthers": 2260957.01,
+        "fees": 2659528.02
       }
     },
     "ledger": {
       "window": {
-        "from": "2026-11-23",
-        "to": "2026-12-20"
+        "from": "2026-11-30",
+        "to": "2026-12-27"
       },
       "upstream": {
-        "fees": 3085490.02,
-        "creators": 2655492.01,
-        "revenue": 430001.01,
-        "revenuePctOfFees": 0.13936230783854553
+        "fees": 2659528.02,
+        "creators": 2260957.01,
+        "revenue": 398589.01,
+        "revenuePctOfFees": 0.1498720851980345
       },
       "income": [
         {
           "name": "V2（curve + Uniswap v4 hook，协议份额 30%）",
-          "usd": 327645,
-          "pct": 0.7619633265512562
+          "usd": 262324,
+          "pct": 0.6581315425631028
         },
         {
           "name": "V1（Uniswap v3 池，协议份额 10%/30%）+ 发币费",
-          "usd": 25944,
-          "pct": 0.0603347420044432
+          "usd": 24853,
+          "pct": 0.06235244669691219
         }
       ],
       "uses": [
         {
           "key": "burn",
           "name": "① 给持有人：买回 PONS 销毁",
-          "usd": 266811,
-          "pct": 0.6204892402462031,
+          "usd": 267467,
+          "pct": 0.6710345576261624,
           "policy": 0.8,
           "detail": "splitter TWAP 买入 → dead"
         },
         {
           "key": "team",
           "name": "② 给团队：回购合约按 20% 实物分账",
-          "usd": 93061.31595912576,
-          "pct": 0.21642115668315698,
+          "usd": 115776.12921637217,
+          "pct": 0.2904649308227845,
           "policy": 0.2,
           "detail": "splitter → 团队多签 Safe#2，下列四项之和",
           "items": [
             {
               "name": "ETH",
-              "usd": 74148.34373097765,
-              "pct": 0.17243760364883248
+              "usd": 90734.35505612326,
+              "pct": 0.22763887809180502
             },
             {
               "name": "USDG",
-              "usd": 5292.91853,
-              "pct": 0.012309083948430725
+              "usd": 8618.485861000001,
+              "pct": 0.02162248743636961
             },
             {
               "name": "股票代币（NVDA/SPY/GME 等，ERC-8056，官方参考现价）",
-              "usd": 12942.389914970496,
-              "pct": 0.030098510501104393
+              "usd": 15585.889426473841,
+              "pct": 0.03910265721193327
             },
             {
               "name": "其他代币（现价近似）",
-              "usd": 677.6637831776097,
-              "pct": 0.0015759585847893933
+              "usd": 837.398872775073,
+              "pct": 0.002100908082676622
             }
           ]
         },
         {
           "key": "residual",
           "name": "③ 尚未分配（留在协议多签与回购管道）",
-          "usd": 70128.69404087425,
-          "pct": 0.16308960307063988,
-          "detail": "= 收入 − ① − ②：本期新增、还留在回购合约与协议多签里的部分（回购合约 ETH 同期 -9 ETH）；含计价时点差"
+          "usd": 15345.880783627843,
+          "pct": 0.038500511551053156,
+          "detail": "= 收入 − ① − ②：本期新增、还留在回购合约与协议多签里的部分（回购合约 ETH 同期 +23 ETH）；含计价时点差"
         }
       ],
       "stocks": [
         {
           "name": "协议多签 Safe#1",
           "owner": "待分配",
-          "usd": 69929.9497014673,
-          "detail": "19.9 ETH + 0K PONS + V2 escrow 可领 10.2 ETH + 稳定币 $0K + 股票代币 $2K + 其他代币约 $23K（参考现价；无价的 meme 尘埃不计）"
+          "usd": 58283.83643837041,
+          "detail": "22.1 ETH + 0K PONS + V2 escrow 可领 1.1 ETH + 稳定币 $0K + 股票代币 $2K + 其他代币约 $20K（参考现价；无价的 meme 尘埃不计）"
         },
         {
           "name": "回购合约 splitter（在途）",
           "owner": "待回购（80%）/ 待分团队（20%）",
-          "usd": 50736.08247326366,
-          "detail": "7.1 ETH + 配对资产，等 TWAP 执行"
+          "usd": 90667.24724336618,
+          "detail": "29.7 ETH + 配对资产，等 TWAP 执行"
         },
         {
           "name": "团队多签 Safe#2",
           "owner": "团队",
-          "usd": 4137186.2513885815,
-          "detail": "1069.5 ETH + 稳定币 $1014K + 股票代币 $1507K + 其他代币约 $24K（参考现价；无价的 meme 尘埃不计）"
+          "usd": 4215183.837958877,
+          "detail": "1087.9 ETH + 稳定币 $1019K + 股票代币 $1501K + 其他代币约 $26K（参考现价；无价的 meme 尘埃不计）"
         }
       ],
-      "onchainThroughput28": 346869.1516407428,
-      "splitterEthDelta28": -8.734576689986532,
-      "stocksUnallocated": 120666.03217473096,
+      "onchainThroughput28": 418503.34312548896,
+      "splitterEthDelta28": 22.980255029176018,
+      "stocksUnallocated": 148951.08368173658,
       "offBalance": [
         {
           "name": "协议多签 Safe#1 直接划稳定币给团队多签 Safe#2（不经回购合约，动用多签期初存量）",
@@ -1708,9 +1743,9 @@
         },
         {
           "name": "协议多签 Safe#1 直接付 USDG 给个人地址",
-          "usd": 10957.346712999999,
+          "usd": 20237.039389999998,
           "level": "INFO",
-          "detail": "2 笔"
+          "detail": "3 笔"
         },
         {
           "name": "协议多签 Safe#1 直接转出 PONS（处置存量资产，不是本期收入分配）",
@@ -1743,20 +1778,20 @@
   "teamRevenue": {
     "primary": {
       "label": "splitter 按 20% 实物分给 Safe#2（ETH + USDG + 其他配对资产）",
-      "tokens28dUsd": 18912.972228148104,
-      "tokens7dUsd": 5567.276621774857,
-      "tokensAllUsd": 2262340.664093126,
-      "tokensStable28d": 5292.91853,
-      "tokensStock28dUsd": 12942.389914970496,
-      "tokensUnpriced28d": 1,
-      "splitterAll28dUsd": 93061.31595912576,
-      "splitterAll7dUsd": 34184.04642784799,
+      "tokens28dUsd": 25041.774160248915,
+      "tokens7dUsd": 11031.038142253801,
+      "tokensAllUsd": 2219411.266836469,
+      "tokensStable28d": 8618.485861000001,
+      "tokensStock28dUsd": 15585.889426473841,
+      "tokensUnpriced28d": 2,
+      "splitterAll28dUsd": 115776.12921637217,
+      "splitterAll7dUsd": 39816.14241998445,
       "otherTokenInflows": [
         {
           "date": "2026-09-06",
           "symbol": "SPY",
           "amount": 60.106587603383225,
-          "usd": 44095.12949614432,
+          "usd": 44489.90734093652,
           "from": "0xfdde5a1e3cdf791da71e49f817d70c7ced72cc36",
           "fromLabel": "EOA：V2 escrow/vault 部署者；09-06 向 Safe#2 直转 147.45 ETH（疑似团队侧）"
         },
@@ -1764,7 +1799,7 @@
           "date": "2026-09-06",
           "symbol": "SPCX",
           "amount": 236.95636041275355,
-          "usd": 36630.94892244158,
+          "usd": 36444.643244500025,
           "from": "0xfdde5a1e3cdf791da71e49f817d70c7ced72cc36",
           "fromLabel": "EOA：V2 escrow/vault 部署者；09-06 向 Safe#2 直转 147.45 ETH（疑似团队侧）"
         },
@@ -1772,7 +1807,7 @@
           "date": "2026-09-06",
           "symbol": "GME",
           "amount": 422.88367836763575,
-          "usd": 9070.528506701685,
+          "usd": 9389.297238806932,
           "from": "0xfdde5a1e3cdf791da71e49f817d70c7ced72cc36",
           "fromLabel": "EOA：V2 escrow/vault 部署者；09-06 向 Safe#2 直转 147.45 ETH（疑似团队侧）"
         },
@@ -1788,7 +1823,7 @@
           "date": "2026-09-06",
           "symbol": "DJT",
           "amount": 1405.4234345604737,
-          "usd": 12747.190551463496,
+          "usd": 2815.7761223463326,
           "from": "0xfdde5a1e3cdf791da71e49f817d70c7ced72cc36",
           "fromLabel": "EOA：V2 escrow/vault 部署者；09-06 向 Safe#2 直转 147.45 ETH（疑似团队侧）"
         },
@@ -1796,7 +1831,7 @@
           "date": "2026-09-06",
           "symbol": "NVDA",
           "amount": 34.60082002942201,
-          "usd": 4973.937551440625,
+          "usd": 4786.727817677117,
           "from": "0xfdde5a1e3cdf791da71e49f817d70c7ced72cc36",
           "fromLabel": "EOA：V2 escrow/vault 部署者；09-06 向 Safe#2 直转 147.45 ETH（疑似团队侧）"
         },
@@ -1820,7 +1855,7 @@
           "date": "2026-09-06",
           "symbol": "AAPL",
           "amount": 5.426486390438287,
-          "usd": 1831.8079144181138,
+          "usd": 1881.1774743603196,
           "from": "0xfdde5a1e3cdf791da71e49f817d70c7ced72cc36",
           "fromLabel": "EOA：V2 escrow/vault 部署者；09-06 向 Safe#2 直转 147.45 ETH（疑似团队侧）"
         },
@@ -1828,7 +1863,7 @@
           "date": "2026-09-06",
           "symbol": "TSLA",
           "amount": 4.268917283394848,
-          "usd": 1711.7965182086239,
+          "usd": 1519.0515261232226,
           "from": "0xfdde5a1e3cdf791da71e49f817d70c7ced72cc36",
           "fromLabel": "EOA：V2 escrow/vault 部署者；09-06 向 Safe#2 直转 147.45 ETH（疑似团队侧）"
         },
@@ -1859,12 +1894,12 @@
       ],
       "collected": true,
       "annualBasis": "8 周中位×52",
-      "usd7d": 28616.769806073138,
-      "usd28d": 74148.34373097765,
-      "eth7d": 18.520859508311723,
-      "eth28d": 47.78558123993428,
-      "ethAll": 1172.6389083163988,
-      "usdAll": 2890520.917346802,
+      "usd7d": 28785.104277730647,
+      "usd28d": 90734.35505612326,
+      "eth7d": 18.44440366401052,
+      "eth28d": 58.971301938536996,
+      "ethAll": 1191.0833119804092,
+      "usdAll": 2919306.0216245325,
       "annualUsd": 887309.6633826166,
       "since": "2026-09-03",
       "complete": true,
@@ -1885,25 +1920,25 @@
       ]
     },
     "shareCheck": {
-      "d28": 0.28050254103889016,
-      "d7": 0.4753987755695756,
-      "splitterOnly28d": 0.25859537350379475,
-      "splitterOnly7d": 0.4753987755695756,
+      "d28": 0.3371000093416341,
+      "d7": 0.34838250088675815,
+      "splitterOnly28d": 0.3020957726055072,
+      "splitterOnly7d": 0.2766390349414804,
       "policy": 0.2,
       "components28d": {
-        "splitterEthUsd": 74148.34373097765,
-        "splitterTokensUsd": 18912.972228148104,
+        "splitterEthUsd": 90734.35505612326,
+        "splitterTokensUsd": 25041.774160248915,
         "safe1ToSafe2Stable": 0,
-        "safe1DirectPayouts": 10957.346712999999,
-        "total": 104018.66267212575
+        "safe1DirectPayouts": 20237.039389999998,
+        "total": 136013.16860637217
       }
     },
-    "impliedFromRevenue28d": 86000.202,
+    "impliedFromRevenue28d": 79717.80200000001,
     "payouts": {
       "safe1": {
-        "all": 558112.751283,
-        "d28": 10957.346712999999,
-        "count": 21,
+        "all": 573959.323541,
+        "d28": 20237.039389999998,
+        "count": 23,
         "recipients": 11
       },
       "safe2": {
@@ -2262,69 +2297,61 @@
     "conclusion": "团队赚的是协议收入（政策 20%，以 ETH、USDG、股票代币等实物形态进团队多签 Safe#2+ 未来 V2 BuybackVault 里 meme 币回购的协议份额（5 年 vest）；不是代币增发，也不是 PONS 池创作者费（该费已 redirect 给回购）。"
   },
   "holders": {
-    "holdersCount": 109255,
+    "holdersCount": 109105,
     "top": [
       {
         "address": "0x000000000000000000000000000000000000dEaD",
-        "tokens": 333815148.79839504,
-        "pctOfMax": 0.333815148798395,
-        "pctOfCirc": 0.5010848688562776,
+        "tokens": 334743402.6455865,
+        "pctOfMax": 0.3347434026455865,
+        "pctOfCirc": 0.5031808902474777,
         "kind": "dead",
         "label": "销毁地址 (dead)"
       },
       {
         "address": "0xDade89b2B59F0c5828366945E291f3923E41288E",
-        "tokens": 67850186.83457503,
-        "pctOfMax": 0.06785018683457503,
-        "pctOfCirc": 0.10184888880645199,
+        "tokens": 65366980.318166964,
+        "pctOfMax": 0.06536698031816697,
+        "pctOfCirc": 0.09825859177308052,
         "kind": "eoa",
         "label": "未知地址（疑似大户）"
       },
       {
         "address": "0xC882b111A75C0c657fC507C04FbFcD2cC984F071",
-        "tokens": 34435543.803933434,
-        "pctOfMax": 0.03443554380393343,
-        "pctOfCirc": 0.05169067375492202,
-        "kind": "eoa",
-        "label": "未知地址（疑似大户）"
-      },
-      {
-        "address": "0xc0E17AD342AFABD36b3971F8305fF147006962ae",
-        "tokens": 29299071.939692397,
-        "pctOfMax": 0.029299071939692396,
-        "pctOfCirc": 0.043980393560203807,
+        "tokens": 36854124.967576146,
+        "pctOfMax": 0.036854124967576146,
+        "pctOfCirc": 0.055398526943070917,
         "kind": "eoa",
         "label": "未知地址（疑似大户）"
       },
       {
         "address": "0x295C2684FE7D5d583A8AbA9Aac012442D3E0AA36",
-        "tokens": 24846385.55261066,
-        "pctOfMax": 0.02484638555261066,
-        "pctOfCirc": 0.03729653339879309,
+        "tokens": 24820953.820846405,
+        "pctOfMax": 0.024820953820846405,
+        "pctOfCirc": 0.037310457925853004,
+        "kind": "eoa",
+        "label": "未知地址（疑似大户）"
+      },
+      {
+        "address": "0x4e19698c366f7DCD1cfAd4D7f621B4D275Bb1a6C",
+        "tokens": 24000098,
+        "pctOfMax": 0.024000098,
+        "pctOfCirc": 0.03607656067968195,
         "kind": "eoa",
         "label": "未知地址（疑似大户）"
       },
       {
         "address": "0x73D8bD54F7Cf5FAb43fE4Ef40A62D390644946Db",
-        "tokens": 19829087.165282812,
-        "pctOfMax": 0.01982908716528281,
-        "pctOfCirc": 0.02976514270703825,
+        "tokens": 19704821.86863233,
+        "pctOfMax": 0.01970482186863233,
+        "pctOfCirc": 0.029619970794537515,
         "kind": "contract",
         "label": "合约 ERC1967Proxy"
-      },
-      {
-        "address": "0xF376dC73F048766a85f88d3B5C62393d66aC3A7b",
-        "tokens": 13237747.08463402,
-        "pctOfMax": 0.013237747084634021,
-        "pctOfCirc": 0.01987098184649043,
-        "kind": "eoa",
-        "label": "未知地址（疑似大户）"
       },
       {
         "address": "0x58E0D6ca88845dd8F5B73251883C4B76a94f0590",
         "tokens": 12797451.98679826,
         "pctOfMax": 0.01279745198679826,
-        "pctOfCirc": 0.019210061537297575,
+        "pctOfCirc": 0.01923692366368853,
         "kind": "eoa",
         "label": "未知地址（疑似大户）"
       },
@@ -2332,79 +2359,79 @@
         "address": "0xa4856E07D14045014B2c3FEce5460bD37B310F10",
         "tokens": 12614364.12083226,
         "pctOfMax": 0.01261436412083226,
-        "pctOfCirc": 0.018935231112024827,
+        "pctOfCirc": 0.01896170893305552,
+        "kind": "eoa",
+        "label": "未知地址（疑似大户）"
+      },
+      {
+        "address": "0x841ed663F2636863D40be4EE76243377dff13a34",
+        "tokens": 11988514.30002929,
+        "pctOfMax": 0.01198851430002929,
+        "pctOfCirc": 0.01802094156466534,
+        "kind": "eoa",
+        "label": "未知地址（疑似大户）"
+      },
+      {
+        "address": "0xF376dC73F048766a85f88d3B5C62393d66aC3A7b",
+        "tokens": 11219184.303651093,
+        "pctOfMax": 0.011219184303651092,
+        "pctOfCirc": 0.016864497107770306,
         "kind": "eoa",
         "label": "未知地址（疑似大户）"
       },
       {
         "address": "0x0a6EBEd0155EDB4b21D92AD02897A626CD90119E",
-        "tokens": 10958995.07970496,
-        "pctOfMax": 0.01095899507970496,
-        "pctOfCirc": 0.016450381692015514,
+        "tokens": 10958995.76220619,
+        "pctOfMax": 0.01095899576220619,
+        "pctOfCirc": 0.01647338588382468,
         "kind": "contract",
         "label": "合约（未命名）"
-      },
-      {
-        "address": "0x841ed663F2636863D40be4EE76243377dff13a34",
-        "tokens": 9260780.803747647,
-        "pctOfMax": 0.009260780803747646,
-        "pctOfCirc": 0.01390121793830027,
-        "kind": "eoa",
-        "label": "未知地址（疑似大户）"
       },
       {
         "address": "0xDE52C75041371b5E08d8a50b82C63734850628C1",
         "tokens": 8999999.980473917,
         "pctOfMax": 0.008999999980473917,
-        "pctOfCirc": 0.01350976379039619,
+        "pctOfCirc": 0.013528654983521468,
         "kind": "eoa",
         "label": "未知地址（疑似大户）"
       },
       {
         "address": "0x33d35d84372a97dA6Bbd32D101bDcC48074cC102",
-        "tokens": 8388109.744413867,
-        "pctOfMax": 0.008388109744413867,
-        "pctOfCirc": 0.012591264615645553,
+        "tokens": 8533402.916510226,
+        "pctOfMax": 0.008533402916510226,
+        "pctOfCirc": 0.012827273793701013,
         "kind": "contract",
         "label": "合约（未命名）"
       },
       {
         "address": "0x24B12457d3a68ECa9Daca48F0628276592bEbCDD",
-        "tokens": 6780368.0027538,
-        "pctOfMax": 0.0067803680027538,
-        "pctOfCirc": 0.010177907814210988,
+        "tokens": 6872806.872265,
+        "pctOfMax": 0.006872806872265,
+        "pctOfCirc": 0.010331092571663807,
         "kind": "eoa",
         "label": "未知地址（疑似大户）"
       },
       {
         "address": "0xE9e5e9B8b74566d879e5e3A4CD437aD3A59D1B5B",
-        "tokens": 5777499.860492036,
-        "pctOfMax": 0.0057774998604920354,
-        "pctOfCirc": 0.00867251762040385,
+        "tokens": 6632989.386204086,
+        "pctOfMax": 0.006632989386204087,
+        "pctOfCirc": 0.009970602790000194,
         "kind": "eoa",
         "label": "未知地址（疑似大户）"
       },
       {
-        "address": "0x0D0707963952f2fBA59dD06f2b425ace40b492Fe",
-        "tokens": 5769840.817192716,
-        "pctOfMax": 0.0057698408171927154,
-        "pctOfCirc": 0.008661020746397324,
-        "kind": "eoa",
-        "label": "未知地址（疑似大户）"
-      },
-      {
-        "address": "0x1A18a8b96eac3F980133A18402d04194f1FAA4E7",
-        "tokens": 5223380.956381,
-        "pctOfMax": 0.005223380956380999,
-        "pctOfCirc": 0.00784073811789555,
-        "kind": "eoa",
-        "label": "未知地址（疑似大户）"
+        "address": "0x10CC6BD38112cAc182db90B6a71d8Bb5939526bA",
+        "tokens": 5543846.448405585,
+        "pctOfMax": 0.005543846448405585,
+        "pctOfCirc": 0.008333420671646564,
+        "kind": "known",
+        "label": "Uniswap v3 PONS/WETH 1% 池（PONS 发行池，legacy 90/10）"
       },
       {
         "address": "0xb86ee70587143bB4AEB440b7e41e41Bb58FF0d09",
         "tokens": 5142227.006372844,
         "pctOfMax": 0.005142227006372844,
-        "pctOfCirc": 0.007718919151490389,
+        "pctOfCirc": 0.0077297127963439636,
         "kind": "contract",
         "label": "合约 SafeProxy"
       },
@@ -2412,7 +2439,7 @@
         "address": "0xecB887922765C979bf8F3C69D9A2B40853e82858",
         "tokens": 5114093.31943397,
         "pctOfMax": 0.005114093319433971,
-        "pctOfCirc": 0.007676688099721307,
+        "pctOfCirc": 0.007687422691362166,
         "kind": "eoa",
         "label": "未知地址（疑似大户）"
       },
@@ -2420,36 +2447,44 @@
         "address": "0x1Bcc5f67CD17e13770F199fA03bC043b0cde1143",
         "tokens": 5074097.679732445,
         "pctOfMax": 0.0050740976797324444,
-        "pctOfCirc": 0.007616651250145119,
+        "pctOfCirc": 0.007627301890079821,
         "kind": "contract",
         "label": "合约（未命名）"
+      },
+      {
+        "address": "0x3809587F68DDdA941195806cba20E9FCE6DFbB3E",
+        "tokens": 5000110,
+        "pctOfMax": 0.00500011,
+        "pctOfCirc": 0.007516084801823915,
+        "kind": "eoa",
+        "label": "未知地址（疑似大户）"
       }
     ],
     "concentration": {
-      "top10NonDeadPctOfCirc": 0.35294950635353783,
-      "unknownEoaTop20PctOfCirc": 0.46087554741999437,
-      "contractsTop20PctOfCirc": 0.14070957308586976,
+      "top10NonDeadPctOfCirc": 0.3462215652692283,
+      "unknownEoaTop20PctOfCirc": 0.44175315865092324,
+      "contractsTop20PctOfCirc": 0.15027555858358427,
       "largestEoa": {
         "address": "0xDade89b2B59F0c5828366945E291f3923E41288E",
-        "pctOfCirc": 0.10184888880645199
+        "pctOfCirc": 0.09825859177308052
       }
     },
     "composition": [
       {
         "name": "已销毁（dead）",
-        "tokens": 333815148.79839504
+        "tokens": 334745398.45710194
       },
       {
         "name": "疑似大户 EOA（top20 内未知地址）",
-        "tokens": 307028307.9804472
+        "tokens": 293878321.53863657
       },
       {
         "name": "流动性/合约（top20 内）",
-        "tokens": 93738586.00885151
+        "tokens": 99971506.84715879
       },
       {
         "name": "其余流通",
-        "tokens": 265417957.21230632
+        "tokens": 271404773.15710276
       }
     ],
     "note": "疑似 = 非合约、无标签、持仓进 top20；不能断言归属团队。Uniswap Labs 持仓钱包未披露，无法单列。"
@@ -2491,16 +2526,16 @@
     "dlHacks": [],
     "dlAudits": [],
     "feesTrend": {
-      "last4w": 3085490.02,
-      "prior4w": 5296592,
-      "change": -0.4174574858701595,
+      "last4w": 2659528.02,
+      "prior4w": 4280365.99,
+      "change": -0.3786680797358639,
       "peakWeek": 51046666,
-      "drawdownFromPeak": 0.983509755563664
+      "drawdownFromPeak": 0.9895735600048787
     },
     "buybackPolicy": {
-      "hrOverRevenue28d": 0.6204892402462031,
-      "teamShare28d": 0.28050254103889016,
-      "splitterOnlyShare28d": 0.25859537350379475,
+      "hrOverRevenue28d": 0.6710345576261624,
+      "teamShare28d": 0.3371000093416341,
+      "splitterOnlyShare28d": 0.3020957726055072,
       "policyTeamShare": 0.2,
       "warnBelow": 0.6,
       "splitterAlertAbove": 0.25
@@ -2808,12 +2843,12 @@
       }
     ],
     "concentration": {
-      "top10NonDeadPctOfCirc": 0.35294950635353783,
-      "unknownEoaTop20PctOfCirc": 0.46087554741999437,
-      "contractsTop20PctOfCirc": 0.14070957308586976,
+      "top10NonDeadPctOfCirc": 0.3462215652692283,
+      "unknownEoaTop20PctOfCirc": 0.44175315865092324,
+      "contractsTop20PctOfCirc": 0.15027555858358427,
       "largestEoa": {
         "address": "0xDade89b2B59F0c5828366945E291f3923E41288E",
-        "pctOfCirc": 0.10184888880645199
+        "pctOfCirc": 0.09825859177308052
       }
     },
     "centralization": {
@@ -2838,8 +2873,8 @@
       "note": "Safe#1 可改 V1/V2 费率、收款地址、发币开关；80/20 比例、团队收款和销毁地址由 splitter 的 owner（单个 EOA）控制；无治理投票"
     },
     "priceVsRevenue": {
-      "priceChange30d": 0.6129087,
-      "revenueChange30d": -0.5198471088335094
+      "priceChange30d": 0.149696,
+      "revenueChange30d": -0.40242951649687214
     }
   },
   "governance": {
@@ -3006,7 +3041,7 @@
       },
       {
         "t": 1795392000,
-        "v": 958197
+        "v": 958205.99
       },
       {
         "t": 1795996800,
@@ -3019,6 +3054,10 @@
       {
         "t": 1797206400,
         "v": 841772
+      },
+      {
+        "t": 1797811200,
+        "v": 532235
       }
     ],
     "revenueWeekly": [
@@ -3100,7 +3139,7 @@
       },
       {
         "t": 1795392000,
-        "v": 117851
+        "v": 117855.14
       },
       {
         "t": 1795996800,
@@ -3113,6 +3152,10 @@
       {
         "t": 1797206400,
         "v": 115605
+      },
+      {
+        "t": 1797811200,
+        "v": 86439
       }
     ],
     "hrevWeekly": [
@@ -3207,6 +3250,10 @@
       {
         "t": 1797206400,
         "v": 37722
+      },
+      {
+        "t": 1797811200,
+        "v": 104112
       }
     ],
     "supplySideWeekly": [
@@ -3288,7 +3335,7 @@
       },
       {
         "t": 1795392000,
-        "v": 840339
+        "v": 840343.85
       },
       {
         "t": 1795996800,
@@ -3301,6 +3348,10 @@
       {
         "t": 1797206400,
         "v": 726170
+      },
+      {
+        "t": 1797811200,
+        "v": 445804
       }
     ],
     "v1RevenueWeekly": [
@@ -3395,6 +3446,10 @@
       {
         "t": 1797206400,
         "v": 4488
+      },
+      {
+        "t": 1797811200,
+        "v": 3694
       }
     ],
     "v2RevenueWeekly": [
@@ -3477,6 +3532,10 @@
       {
         "t": 1797206400,
         "v": 57763
+      },
+      {
+        "t": 1797811200,
+        "v": 47745
       }
     ],
     "volumeOfficialWeekly": [
@@ -3570,7 +3629,11 @@
       },
       {
         "t": 1797206400,
-        "v": 107533553.92
+        "v": 107533553.77000001
+      },
+      {
+        "t": 1797811200,
+        "v": 77401130.15
       }
     ],
     "volumeLlamaWeekly": [
@@ -3653,6 +3716,10 @@
       {
         "t": 1797206400,
         "v": 4355483
+      },
+      {
+        "t": 1797811200,
+        "v": 2823800
       }
     ],
     "launchesWeekly": [
@@ -3747,6 +3814,10 @@
       {
         "t": 1797206400,
         "v": 5949
+      },
+      {
+        "t": 1797811200,
+        "v": 5202
       }
     ],
     "hrRatioWeekly": [
@@ -3828,7 +3899,7 @@
       },
       {
         "t": 1795392000,
-        "v": 0.8778542396755225
+        "v": 0.877823402526186
       },
       {
         "t": 1795996800,
@@ -3841,6 +3912,10 @@
       {
         "t": 1797206400,
         "v": 0.3263007655378228
+      },
+      {
+        "t": 1797811200,
+        "v": 1.204456321799188
       }
     ],
     "burnWeeklyTokens": [
@@ -3935,6 +4010,10 @@
       {
         "t": 1797206400,
         "v": 260468.16617894173
+      },
+      {
+        "t": 1797811200,
+        "v": 810101.539529264
       }
     ],
     "burnWeeklyUsdChain": [
@@ -4029,37 +4108,13 @@
       {
         "t": 1797206400,
         "v": 36904.65842524041
+      },
+      {
+        "t": 1797811200,
+        "v": 109648.93624814268
       }
     ],
     "burnDailyTokens": [
-      [
-        1787443200,
-        525341.994856
-      ],
-      [
-        1787529600,
-        335414.1154308915
-      ],
-      [
-        1787616000,
-        2528448.128118396
-      ],
-      [
-        1787702400,
-        1177.8983145356178
-      ],
-      [
-        1787788800,
-        349151.1602242589
-      ],
-      [
-        1787875200,
-        1602431.9652125835
-      ],
-      [
-        1787961600,
-        287007.3280723691
-      ],
       [
         1788048000,
         80788.37210577726
@@ -4511,6 +4566,34 @@
       [
         1797724800,
         27610.87315696478
+      ],
+      [
+        1797811200,
+        38620.67358916998
+      ],
+      [
+        1797897600,
+        41772.449191987514
+      ],
+      [
+        1797984000,
+        43198.615093648434
+      ],
+      [
+        1798070400,
+        42244.395935475826
+      ],
+      [
+        1798156800,
+        168106.584792912
+      ],
+      [
+        1798243200,
+        232797.7959535718
+      ],
+      [
+        1798329600,
+        243361.02497249842
       ]
     ],
     "teamWeeklyEth": [
@@ -4577,103 +4660,83 @@
       {
         "t": 1797206400,
         "v": 18.520859508311723
+      },
+      {
+        "t": 1797811200,
+        "v": 18.44440366401052
       }
     ],
     "teamWeeklyUsd": [
       {
         "t": 1788134400,
-        "v": 1635621.3240344261
+        "v": 1605126.6772817157
       },
       {
         "t": 1788739200,
-        "v": 1152898.286136128
+        "v": 1140746.8598905941
       },
       {
         "t": 1789344000,
-        "v": 816226.9247464971
+        "v": 811125.9467422864
       },
       {
         "t": 1789948800,
-        "v": 708058.5459934252
+        "v": 704922.2220708334
       },
       {
         "t": 1790553600,
-        "v": 274392.6007163709
+        "v": 273091.92659463204
       },
       {
         "t": 1791158400,
-        "v": 76033.94673605944
+        "v": 75893.79304311838
       },
       {
         "t": 1791763200,
-        "v": 170790.28760583242
+        "v": 170428.3039946293
       },
       {
         "t": 1792368000,
-        "v": 72440.11600714775
+        "v": 72273.2769368558
       },
       {
         "t": 1792972800,
-        "v": 65089.32677405094
+        "v": 64898.32880937368
       },
       {
         "t": 1793577600,
-        "v": 16961.400753111135
+        "v": 16899.348592537368
       },
       {
         "t": 1794182400,
-        "v": 42014.242990589555
+        "v": 41965.85816916826
       },
       {
         "t": 1794787200,
-        "v": 29273.26298715938
+        "v": 28810.997030706163
       },
       {
         "t": 1795392000,
-        "v": 16827.490826726258
+        "v": 16757.62008818171
       },
       {
         "t": 1795996800,
-        "v": 24231.793584823885
+        "v": 23999.7058984018
       },
       {
         "t": 1796601600,
-        "v": 17817.9851197276
+        "v": 17803.306413727758
       },
       {
         "t": 1797206400,
-        "v": 34184.046427848
+        "v": 34156.97448425817
+      },
+      {
+        "t": 1797811200,
+        "v": 39816.14241998445
       }
     ],
     "volumeOfficialDaily": [
-      [
-        1787443200,
-        43841841.46
-      ],
-      [
-        1787529600,
-        73698437.92
-      ],
-      [
-        1787616000,
-        108429092.89
-      ],
-      [
-        1787702400,
-        142767930.49
-      ],
-      [
-        1787788800,
-        154765148.35999998
-      ],
-      [
-        1787875200,
-        145634536.18
-      ],
-      [
-        1787961600,
-        298834844.77
-      ],
       [
         1788048000,
         459926418.08000004
@@ -5124,38 +5187,38 @@
       ],
       [
         1797724800,
-        15687646.05
+        15687645.9
+      ],
+      [
+        1797811200,
+        11335358.95
+      ],
+      [
+        1797897600,
+        16638271.16
+      ],
+      [
+        1797984000,
+        11988758.09
+      ],
+      [
+        1798070400,
+        13800451.030000001
+      ],
+      [
+        1798156800,
+        8467691.39
+      ],
+      [
+        1798243200,
+        7417251.16
+      ],
+      [
+        1798329600,
+        7753348.37
       ]
     ],
     "launchesDaily": [
-      [
-        1787443200,
-        1488
-      ],
-      [
-        1787529600,
-        2860
-      ],
-      [
-        1787616000,
-        5524
-      ],
-      [
-        1787702400,
-        8179
-      ],
-      [
-        1787788800,
-        12674
-      ],
-      [
-        1787875200,
-        11518
-      ],
-      [
-        1787961600,
-        15998
-      ],
       [
         1788048000,
         22629
@@ -5607,6 +5670,34 @@
       [
         1797724800,
         554
+      ],
+      [
+        1797811200,
+        645
+      ],
+      [
+        1797897600,
+        823
+      ],
+      [
+        1797984000,
+        905
+      ],
+      [
+        1798070400,
+        958
+      ],
+      [
+        1798156800,
+        676
+      ],
+      [
+        1798243200,
+        651
+      ],
+      [
+        1798329600,
+        544
       ]
     ]
   },
@@ -5615,9 +5706,9 @@
       "metric": "PONS 价格",
       "sourceA": "CoinGecko",
       "sourceB": "coins.llama",
-      "valueA": 0.143751,
-      "valueB": 0.143156759925,
-      "deviation": 0.004133815243024411,
+      "valueA": 0.115047,
+      "valueB": 0.114894020175,
+      "deviation": 0.0013297158987196226,
       "thresholdPct": 2,
       "status": "ok",
       "signFlip": false,
@@ -5629,9 +5720,9 @@
       "metric": "流通量",
       "sourceA": "链上 总量−dead",
       "sourceB": "CoinGecko circulating",
-      "valueA": 666184851.201605,
-      "valueB": 666187944.770179,
-      "deviation": 0.000004643687413374235,
+      "valueA": 665254601.542898,
+      "valueB": 665265329.8559895,
+      "deviation": 0.000016126367345371286,
       "thresholdPct": 0.5,
       "status": "ok",
       "signFlip": false,
@@ -5640,12 +5731,12 @@
       "note": "CoinGecko 同口径(总量−dead)，抓的是 CG 停更或口径被改"
     },
     {
-      "metric": "持有人收益(周=自然周 2026-12-14~2026-12-20)",
+      "metric": "持有人收益(周=自然周 2026-12-21~2026-12-27)",
       "sourceA": "DefiLlama holdersRevenue",
       "sourceB": "链上销毁枚数×当日价",
-      "valueA": 37722,
-      "valueB": 36904.65842524041,
-      "deviation": 0.02166750370498877,
+      "valueA": 104112,
+      "valueB": 109648.93624814268,
+      "deviation": 0.05049694449941797,
       "thresholdPct": 15,
       "status": "ok",
       "signFlip": false,
@@ -5657,9 +5748,9 @@
       "metric": "持有人收益(近28天)",
       "sourceA": "DefiLlama holdersRevenue",
       "sourceB": "链上销毁枚数×当日价",
-      "valueA": 266811,
-      "valueB": 262002.84460800933,
-      "deviation": 0.018020828946297838,
+      "valueA": 267467,
+      "valueB": 270025.71758595854,
+      "deviation": 0.009475829224096078,
       "thresholdPct": 10,
       "status": "ok",
       "signFlip": false,
@@ -5671,8 +5762,8 @@
       "metric": "手续费父子一致(周)",
       "sourceA": "父 slug pons",
       "sourceB": "V1+V2+V3 子协议之和",
-      "valueA": 841772,
-      "valueB": 841772,
+      "valueA": 532235,
+      "valueB": 532235,
       "deviation": 0,
       "thresholdPct": 1,
       "status": "ok",
@@ -5686,7 +5777,7 @@
       "sourceA": "官方 Dune protocolRevenueUsd",
       "sourceB": "DefiLlama revenue allTime",
       "valueA": null,
-      "valueB": 37499689.01,
+      "valueB": 37586132.15,
       "status": "missing",
       "independent": true,
       "note": "口径近似：Dune 含/不含发币费与 TVL≥$200 过滤不同"
@@ -5695,11 +5786,11 @@
       "metric": "协议收入(近28天)：DefiLlama vs 链上吞吐",
       "sourceA": "DefiLlama revenue",
       "sourceB": "链上 销毁+团队分账+回购合约ETH存量变化",
-      "valueA": 430001.01,
-      "valueB": 346869.1516407428,
-      "deviation": 0.1933294490616597,
+      "valueA": 398589.01,
+      "valueB": 418503.34312548896,
+      "deviation": 0.047584645266543546,
       "thresholdPct": 15,
-      "status": "warn",
+      "status": "ok",
       "signFlip": false,
       "independent": true,
       "approx": true,
@@ -5709,9 +5800,9 @@
       "metric": "ETH 价格",
       "sourceA": "CoinGecko",
       "sourceB": "官方 buyback-status ethUsd",
-      "valueA": 1488.7,
-      "valueB": 1489.718046,
-      "deviation": 0.0006833816659021079,
+      "valueA": 1534.37,
+      "valueB": 1530.21825,
+      "deviation": 0.002705833664631082,
       "thresholdPct": 3,
       "status": "ok",
       "signFlip": false,
@@ -5756,27 +5847,27 @@
     },
     {
       "level": "OK",
-      "msg": "DefiLlama 序列覆盖到 2026-12-21（滞后 0 天）"
+      "msg": "DefiLlama 序列覆盖到 2026-12-28（滞后 0 天）"
     },
     {
       "level": "OK",
-      "msg": "官方 Dune 交易量有效数据到 2026-12-20（接口声称 2026-12-20，末尾 0 天为滚动半成品已剔；页面生成 2026-12-21T12:52Z）"
+      "msg": "官方 Dune 交易量有效数据到 2026-12-27（接口声称 2026-12-27，末尾 0 天为滚动半成品已剔；页面生成 2026-12-28T12:55Z）"
     },
     {
       "level": "INFO",
-      "msg": "比率/收支/互核统一窗口：周（自然周）2026-12-14~2026-12-20、近 28 天 2026-11-23~2026-12-20（公共锚点 = 各序列有效末日最小值 +1；卡片里各口径自身的 7/30 天窗末日可能晚 1 天）"
+      "msg": "比率/收支/互核统一窗口：周（自然周）2026-12-21~2026-12-27、近 28 天 2026-11-30~2026-12-27（公共锚点 = 各序列有效末日最小值 +1；卡片里各口径自身的 7/30 天窗末日可能晚 1 天）"
     },
     {
       "level": "OK",
-      "msg": "dead 归档末点 2026-12-21 00:00 = 333.795M，今日已销毁 0.021M（近 7 天日均 0.037M）"
+      "msg": "dead 归档末点 2026-12-28 00:00 = 334.605M，今日已销毁 0.141M（近 7 天日均 0.116M）"
     },
     {
       "level": "ALERT",
-      "msg": "回购合约实物分账 25.9%（近 28 天，团队 ÷ 团队+销毁）> 25% —— 分配比例可能已被改"
+      "msg": "回购合约实物分账 30.2%（近 28 天，团队 ÷ 团队+销毁）> 25% —— 分配比例可能已被改"
     },
     {
       "level": "WARN",
-      "msg": "算上协议多签直接划给团队多签的稳定币与直接支付，团队近 28 天合计占比 28.1%（≥ 23%）—— 超出政策的部分动用的是多签期初存量，见表外事项"
+      "msg": "算上协议多签直接划给团队多签的稳定币与直接支付，团队近 28 天合计占比 33.7%（≥ 23%）—— 超出政策的部分动用的是多签期初存量，见表外事项"
     },
     {
       "level": "INFO",
@@ -5788,7 +5879,7 @@
     },
     {
       "level": "OK",
-      "msg": "近 28 天 销毁/协议收入 = 62.0%（政策 80%；差额 = 管道在途 $0.27M（含创作者未领 escrow） + 时滞）；上线以来累计 65.1%"
+      "msg": "近 28 天 销毁/协议收入 = 67.1%（政策 80%；差额 = 管道在途 $0.20M（含创作者未领 escrow） + 时滞）；上线以来累计 65.2%"
     },
     {
       "level": "OK",
@@ -5817,15 +5908,15 @@
     },
     {
       "level": "OK",
-      "msg": "totalSupply 恒 10 亿，无 mint；dead 累计 333.82M（33.4%，其中 ≈80.4M 为发币夜/部署者非回购销毁）"
+      "msg": "totalSupply 恒 10 亿，无 mint；dead 累计 334.75M（33.5%，其中 ≈80.4M 为发币夜/部署者非回购销毁）"
     },
     {
       "level": "WARN",
-      "msg": "手续费近 4 周 vs 前 4 周 -42%，距峰值周回撤 98%（meme 周期退潮）"
+      "msg": "手续费近 4 周 vs 前 4 周 -38%，距峰值周回撤 99%（meme 周期退潮）"
     },
     {
       "level": "INFO",
-      "msg": "上线仅 23 周：年窗口 = 上线以来累计（PE 汇总约定），年环比不可算；PE 8 周中位口径含 8 月低谷，并列\"当前速率\"口径"
+      "msg": "上线仅 24 周：年窗口 = 上线以来累计（PE 汇总约定），年环比不可算；PE 8 周中位口径含 8 月低谷，并列\"当前速率\"口径"
     },
     {
       "level": "OK",
@@ -5833,7 +5924,7 @@
     },
     {
       "level": "OK",
-      "msg": "PONS 价格 同源/口径一致性一致（偏差 0.41%，CoinGecko vs coins.llama） · coins.llama 的 coingecko: 键即转发 CoinGecko，只能抓停更/错版本"
+      "msg": "PONS 价格 同源/口径一致性一致（偏差 0.13%，CoinGecko vs coins.llama） · coins.llama 的 coingecko: 键即转发 CoinGecko，只能抓停更/错版本"
     },
     {
       "level": "OK",
@@ -5841,11 +5932,11 @@
     },
     {
       "level": "OK",
-      "msg": "持有人收益(周=自然周 2026-12-14~2026-12-20) 独立源一致（偏差 2.17%，DefiLlama holdersRevenue vs 链上销毁枚数×当日价） · 同窗同锚：DefiLlama 事件索引 vs 归档节点日差分 × CoinGecko 日价"
+      "msg": "持有人收益(周=自然周 2026-12-21~2026-12-27) 独立源一致（偏差 5.05%，DefiLlama holdersRevenue vs 链上销毁枚数×当日价） · 同窗同锚：DefiLlama 事件索引 vs 归档节点日差分 × CoinGecko 日价"
     },
     {
       "level": "OK",
-      "msg": "持有人收益(近28天) 独立源一致（偏差 1.80%，DefiLlama holdersRevenue vs 链上销毁枚数×当日价） · 同窗同锚，28 天窗把单日价差摊平"
+      "msg": "持有人收益(近28天) 独立源一致（偏差 0.95%，DefiLlama holdersRevenue vs 链上销毁枚数×当日价） · 同窗同锚，28 天窗把单日价差摊平"
     },
     {
       "level": "OK",
@@ -5853,15 +5944,15 @@
     },
     {
       "level": "WARN",
-      "msg": "累计协议收入 互核缺源（官方 Dune protocolRevenueUsd=n/a / DefiLlama revenue allTime=37.50M）"
-    },
-    {
-      "level": "INFO",
-      "msg": "协议收入(近28天)：DefiLlama vs 链上吞吐 独立源·口径近似偏差 19.3% > 15%（DefiLlama revenue=430,001 vs 链上 销毁+团队分账+回购合约ETH存量变化=346,869） · 链上口径不含回购合约里非 ETH 资产的存量变化与协议多签存量变化；股票代币按官方参考现价"
+      "msg": "累计协议收入 互核缺源（官方 Dune protocolRevenueUsd=n/a / DefiLlama revenue allTime=37.59M）"
     },
     {
       "level": "OK",
-      "msg": "ETH 价格 同源/口径一致性一致（偏差 0.07%，CoinGecko vs 官方 buyback-status ethUsd） · 官方也取公开价源，基本恒真，只抓官方接口串位"
+      "msg": "协议收入(近28天)：DefiLlama vs 链上吞吐 独立源·口径近似一致（偏差 4.76%，DefiLlama revenue vs 链上 销毁+团队分账+回购合约ETH存量变化） · 链上口径不含回购合约里非 ETH 资产的存量变化与协议多签存量变化；股票代币按官方参考现价"
+    },
+    {
+      "level": "OK",
+      "msg": "ETH 价格 同源/口径一致性一致（偏差 0.27%，CoinGecko vs 官方 buyback-status ethUsd） · 官方也取公开价源，基本恒真，只抓官方接口串位"
     }
   ],
   "coverage": [
@@ -5914,7 +6005,7 @@
   "sourcesMeta": {
     "chainErrors": [],
     "officialErrors": [],
-    "deadDays": 161,
-    "deadLastKey": "2026-12-21"
+    "deadDays": 168,
+    "deadLastKey": "2026-12-28"
   }
 }
