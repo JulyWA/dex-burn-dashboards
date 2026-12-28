@@ -1,220 +1,220 @@
 {
-  "generatedAt": "2026-12-21T12:30:12.053Z",
+  "generatedAt": "2026-12-28T12:30:16.285Z",
   "volume": {
-    "cumulativeAllPlatform": 6504174816544.592,
+    "cumulativeAllPlatform": 6548515349338.289,
     "daily": {
-      "allPlatform": 6465747352.142423,
-      "mainPerp": 4719487908.9682665,
-      "hip3": 1641149755.080367,
+      "allPlatform": 6186399089.026353,
+      "mainPerp": 4548778669.798938,
+      "hip3": 1515706854.47782,
       "hip3Top": [
         {
           "dex": "xyz",
-          "vol24h": 1600371763.8318021
+          "vol24h": 1483688250.75735
         },
         {
           "dex": "io",
-          "vol24h": 36994123.996896
+          "vol24h": 27672318.43998299
         },
         {
           "dex": "para",
-          "vol24h": 3679830.7944890005
+          "vol24h": 4329504.263086999
         }
       ],
-      "spotOfficial": 105843167.37892236,
-      "spotDefiLlama": 80678892,
-      "hip3Share24h": 0.258016545158108,
-      "hip3ShareSmooth": 0.27766951758094327,
+      "spotOfficial": 100948336.06187187,
+      "spotDefiLlama": 68525514,
+      "hip3Share24h": 0.2499316468660515,
+      "hip3ShareSmooth": 0.2652890963128177,
       "hip3ShareSmoothPoints": 4
     },
     "windows": {
       "allPlatform": {
         "week": {
-          "value": 57095580001.41699,
+          "value": 44340532793.697266,
           "actualDays": 7
         },
         "month": {
-          "value": 368040336092.3301,
+          "value": 329895661965.5586,
           "actualDays": 35
         },
         "year": null
       },
       "perpDerived": {
         "week": {
-          "value": 56375438497.41699,
+          "value": 43730559384.697266,
           "actualDays": 7
         },
         "month": {
-          "value": 361668725251.3301,
+          "value": 324290634319.5586,
           "actualDays": 35
         },
         "year": null
       },
       "spot": {
-        "week": 814015113,
+        "week": 694785959,
         "weekRange": {
-          "start": 1797206400,
-          "end": 1797811200,
+          "start": 1797811200,
+          "end": 1798416000,
           "complete": true
         },
-        "coveredThrough": "2026-12-20",
-        "month": 5569208178,
-        "year": 53430457302,
-        "allTime": 182460728684,
+        "coveredThrough": "2026-12-27",
+        "month": 5072548558,
+        "year": 53486580749,
+        "allTime": 183155514643,
         "change": {
-          "week": -0.08899709644143781,
-          "month": 0.09193202583482989,
-          "year": -0.5543019131557556
+          "week": -0.146470442742259,
+          "month": -0.09419362615479569,
+          "year": -0.5470494705756489
         },
         "yoyAvailable": true,
-        "yoy30d": -0.10796042997596002
+        "yoy30d": 0.017252302542984103
       }
     },
-    "nUsers": 3622161,
+    "nUsers": 3669309,
     "note": "全平台窗口=官方累计量自建归档差分(积累中→null)；spot 有完整日序；HIP-3(xyz 股票市场)已占日成交量约一半"
   },
   "feesRevenue": {
     "fees": {
-      "week": 22179987,
+      "week": 19931629,
       "weekRange": {
-        "start": 1797206400,
-        "end": 1797811200,
+        "start": 1797811200,
+        "end": 1798416000,
         "complete": true
       },
-      "coveredThrough": "2026-12-20",
-      "month": 116514371,
-      "year": 921788199.69,
-      "allTime": 1869009796.6900005,
+      "coveredThrough": "2026-12-27",
+      "month": 110839186,
+      "year": 932456331.69,
+      "allTime": 1888941425.6900005,
       "change": {
-        "week": 0.04626745517604569,
-        "month": 0.06623172767140716,
-        "year": null
+        "week": -0.10136876996366138,
+        "month": -0.03927393608623244,
+        "year": -0.016873149186256046
       },
-      "yoyAvailable": false,
-      "yoy30d": 0.6608723293812061
+      "yoyAvailable": true,
+      "yoy30d": 0.8671442013435013
     },
     "holdersRevenue": {
-      "week": 16648791,
+      "week": 14734010,
       "weekRange": {
-        "start": 1797206400,
-        "end": 1797811200,
+        "start": 1797811200,
+        "end": 1798416000,
         "complete": true
       },
-      "coveredThrough": "2026-12-20",
-      "month": 88571688,
-      "year": 727286278,
-      "allTime": 1558941105,
+      "coveredThrough": "2026-12-27",
+      "month": 83836527,
+      "year": 734611429,
+      "allTime": 1573675115,
       "change": {
-        "week": 0.04235094566878619,
-        "month": 0.045865209897203336,
-        "year": null
+        "week": -0.11501021305390884,
+        "month": -0.0589387377302119,
+        "year": -0.11639779682979937
       },
-      "yoyAvailable": false,
-      "yoy30d": 0.5573885239128872
+      "yoyAvailable": true,
+      "yoy30d": 0.7536723166441756
     },
     "perpFees": {
-      "week": 21605461,
+      "week": 19050858,
       "weekRange": {
-        "start": 1797206400,
-        "end": 1797811200,
+        "start": 1797811200,
+        "end": 1798416000,
         "complete": true
       },
-      "coveredThrough": "2026-12-20",
-      "month": 112553816,
-      "year": 880643216,
-      "allTime": 1741572667,
+      "coveredThrough": "2026-12-27",
+      "month": 106876008,
+      "year": 890988779,
+      "allTime": 1760623525,
       "change": {
-        "week": 0.05146163431952052,
-        "month": 0.06967212643466514,
-        "year": null
+        "week": -0.11823876380142964,
+        "month": -0.03764772148239878,
+        "year": 0.031923152050932845
       },
-      "yoyAvailable": false,
-      "yoy30d": 0.7075620252962148
+      "yoyAvailable": true,
+      "yoy30d": 0.914598103627946
     },
-    "holdersShare30d": 0.7601782272849416,
+    "holdersShare30d": 0.756379851075413,
     "sources": {
       "m30": {
-        "perp": 112553816,
-        "spot": 3066198,
-        "other": 894357,
-        "perpShare": 0.9660080128656404,
-        "spotShare": 0.026316049888815862,
-        "otherShare": 0.007675937245543728
+        "perp": 106876008,
+        "spot": 2836208,
+        "other": 1126970,
+        "perpShare": 0.9642438911451406,
+        "spotShare": 0.025588495390068997,
+        "otherShare": 0.010167613464790332
       },
       "allTime": {
-        "perp": 1741572667,
-        "spot": 102175346,
-        "other": 25261783.690000534,
-        "perpShare": 0.9318156973196767,
-        "spotShare": 0.0546681703760738,
-        "otherShare": 0.013516132304249515
+        "perp": 1760623525,
+        "spot": 102623957,
+        "other": 25693943.690000534,
+        "perpShare": 0.932068883161304,
+        "spotShare": 0.054328819096395795,
+        "otherShare": 0.013602297742300262
       }
     },
     "destinations": {
-      "af": 88571688,
-      "hlpEst": 894663.5151515151,
-      "ecoEst": 27048019.484848484,
-      "afShare": 0.7601782272849416,
-      "hlpShare": 0.007678567952373146,
-      "ecoShare": 0.23214320476268532,
+      "af": 83836527,
+      "hlpEst": 846833.6060606061,
+      "ecoEst": 26155825.393939395,
+      "afShare": 0.756379851075413,
+      "hlpShare": 0.007640200515913262,
+      "ecoShare": 0.23597994840867376,
       "note": "AF=DL计提实测；HLP按当期分配比例估计；生态=残差推断，协议留存=0"
     },
     "protocolRevenueNote": "protocolRevenue=0；holdersRevenue=DL计提进入AF部分，AF到账另列",
     "windowBasis": "UTC日序同一截止日；周为报告日前完整自然周；累计为可用历史日序之和"
   },
-  "tvl": 7077285113.226629,
+  "tvl": 7111481912.887983,
   "burn": {
     "onchain": {
-      "totalTokens": 1465498.9784917831,
-      "annualTokens": 1554719.6299227385,
+      "totalTokens": 1497651.0220179558,
+      "annualTokens": 1610566.763562593,
       "rateWindowDays": 91,
-      "lifetimeAvgAnnualTokens": 710820.2254747803
+      "lifetimeAvgAnnualTokens": 719720.2048506914
     },
     "af": {
-      "tokens": 50445259.13473923,
-      "costUsd": 1535076035.4572892,
-      "valueUsd": 3331329245.3694763,
-      "annualTokensMeasured": 13443120.159523793,
-      "usdcUsd": 9624.42937526
+      "tokens": 50593329.27473923,
+      "costUsd": 1545148524.4392195,
+      "valueUsd": 3444874493.6523566,
+      "annualTokensMeasured": 13491517.131746035,
+      "usdcUsd": 8523.51015647
     },
     "buyback": {
-      "annualTokens": 13443120.159523793,
-      "annualUsd": 928556365.966292,
+      "annualTokens": 13491517.131746035,
+      "annualUsd": 923461946.6403562,
       "basis": "AF到账实测(63天窗)",
-      "dlAnnualUsd": 1077622204,
-      "dlAnnualTokens": 16318090.265526928,
-      "trailing1yUsd": 727286278,
+      "dlAnnualUsd": 1020011078.5,
+      "dlAnnualTokens": 14980446.00856226,
+      "trailing1yUsd": 734611429,
       "note": "回购主源=AF entryNtl/持仓增量(到账口径)；DL holdersRevenue(计提制)降为互核(dlAnnual*)"
     },
-    "effectiveRemovedTotal": 51910758.11323101
+    "effectiveRemovedTotal": 52090980.296757184
   },
   "etf": {
-    "cumUsd": 280000000,
+    "cumUsd": 289000000,
     "byFundCum": {
-      "BHYP": 105000000,
-      "THYP": 15900000,
-      "HYPG": 159200000
+      "BHYP": 108300000,
+      "THYP": 19800000,
+      "HYPG": 160400000
     },
-    "last7dUsd": 9700000,
-    "last30dUsd": 6400000,
-    "cumTokensAtPrice": 4239950.937710578,
-    "lastDate": "21 Dec 2026",
+    "last7dUsd": 8400000,
+    "last30dUsd": 19300000,
+    "cumTokensAtPrice": 4244413.602684702,
+    "lastDate": "24 Dec 2026",
     "note": "T+1 披露且最新行可能未更新；折算枚数按现价近似。需求端单列参照，不并入净通缩口径"
   },
   "token": {
-    "priceUsd": 66.0385,
+    "priceUsd": 68.0895,
     "priceSources": {
-      "officialMidPx": 66.0385,
-      "coingecko": 66.03,
-      "defillama": 66.01317979999999
+      "officialMidPx": 68.0895,
+      "coingecko": 68.15,
+      "defillama": 68.13711194000001
     },
     "maxSupply": 1000000000,
-    "totalSupply": 998534501.0215082,
-    "circulatingOfficial": 300477027.02592283,
-    "circulatingCoinGecko": 235281456.90670002,
-    "futureEmissions": 408938389.88799536,
-    "mcapOfficial": 19843052149.251404,
-    "mcapCoinGecko": 15536431198,
-    "fdv": 66038500000,
+    "totalSupply": 998502348.977982,
+    "circulatingOfficial": 300385114.665893,
+    "circulatingCoinGecko": 234978229.16666973,
+    "futureEmissions": 408750293.11577016,
+    "mcapOfficial": 20453072265.043324,
+    "mcapCoinGecko": 16013163399,
+    "fdv": 68089500000,
     "officialAllocation": [
       {
         "label": "创世空投",
@@ -260,25 +260,25 @@
       }
     ],
     "holders": {
-      "count": 274855,
-      "growth7d": 0.005119672340970105,
-      "growth30d": 0.022712473628005103
+      "count": 275858,
+      "growth7d": 0.0036491968492478044,
+      "growth30d": 0.020985387952092704
     },
     "circNote": "流通量主口径=官方API；CoinGecko 把 AF 视同销毁另扣非流通(差约25%)，绝对值勿混用"
   },
   "unlocks": {
     "status": "ok",
     "horizonDays": 365,
-    "next12mTokens": 25590.429255394265,
-    "next12mUsd": 1689953.5623823542,
-    "past12mTokens": 9129974.038636088,
+    "next12mTokens": 25581.54539496638,
+    "next12mUsd": 1741834.6351705634,
+    "past12mTokens": 9131013.637425588,
     "byCategory": [
       {
         "label": "Validator Rewards",
-        "unlockedTotal": 10014023.749686765,
-        "next12mTokens": 25590.429255394265,
-        "past12mTokens": 1093549.0386360884,
-        "next12mUsd": 1689953.5623823542
+        "unlockedTotal": 10193057.240640352,
+        "next12mTokens": 25581.54539496638,
+        "past12mTokens": 1094591.6374255884,
+        "next12mUsd": 1741834.6351705634
       },
       {
         "label": "Hyper Foundation Budget",
@@ -310,9 +310,9 @@
       },
       {
         "label": "Core Contributors",
-        "unlockedTotal": 8036425,
+        "unlockedTotal": 8036422,
         "next12mTokens": 0,
-        "past12mTokens": 8036425,
+        "past12mTokens": 8036422,
         "next12mUsd": 0
       }
     ],
@@ -325,111 +325,111 @@
     "quarters": [
       {
         "label": "26Q4",
-        "validatorTok": 273387.2596590221,
+        "validatorTok": 273647.9093563971,
         "teamTok": 0,
-        "buybackTok": 3360780.039880948
+        "buybackTok": 3372879.282936509
       },
       {
         "label": "27Q1",
-        "validatorTok": 273387.2596590221,
-        "teamTok": 24433629.84375,
-        "buybackTok": 3360780.039880948
+        "validatorTok": 273647.9093563971,
+        "teamTok": 24433630.162499998,
+        "buybackTok": 3372879.282936509
       },
       {
         "label": "27Q2",
-        "validatorTok": 273387.2596590221,
-        "teamTok": 24433629.84375,
-        "buybackTok": 3360780.039880948
+        "validatorTok": 273647.9093563971,
+        "teamTok": 24433630.162499998,
+        "buybackTok": 3372879.282936509
       },
       {
         "label": "27Q3",
-        "validatorTok": 273387.2596590221,
-        "teamTok": 24433629.84375,
-        "buybackTok": 3360780.039880948
+        "validatorTok": 273647.9093563971,
+        "teamTok": 24433630.162499998,
+        "buybackTok": 3372879.282936509
       },
       {
         "label": "27Q4",
-        "validatorTok": 273387.2596590221,
-        "teamTok": 24433629.84375,
-        "buybackTok": 3360780.039880948
+        "validatorTok": 273647.9093563971,
+        "teamTok": 24433630.162499998,
+        "buybackTok": 3372879.282936509
       },
       {
         "label": "28Q1",
-        "validatorTok": 273387.2596590221,
-        "teamTok": 24433629.84375,
-        "buybackTok": 3360780.039880948
+        "validatorTok": 273647.9093563971,
+        "teamTok": 24433630.162499998,
+        "buybackTok": 3372879.282936509
       },
       {
         "label": "28Q2",
-        "validatorTok": 273387.2596590221,
-        "teamTok": 24433629.84375,
-        "buybackTok": 3360780.039880948
+        "validatorTok": 273647.9093563971,
+        "teamTok": 24433630.162499998,
+        "buybackTok": 3372879.282936509
       },
       {
         "label": "28Q3",
-        "validatorTok": 273387.2596590221,
-        "teamTok": 24433629.84375,
-        "buybackTok": 3360780.039880948
+        "validatorTok": 273647.9093563971,
+        "teamTok": 24433630.162499998,
+        "buybackTok": 3372879.282936509
       },
       {
         "label": "28Q4",
-        "validatorTok": 273387.2596590221,
-        "teamTok": 24433629.84375,
-        "buybackTok": 3360780.039880948
+        "validatorTok": 273647.9093563971,
+        "teamTok": 24433630.162499998,
+        "buybackTok": 3372879.282936509
       },
       {
         "label": "29Q1",
-        "validatorTok": 273387.2596590221,
-        "teamTok": 4311817.031250001,
-        "buybackTok": 3360780.039880948
+        "validatorTok": 273647.9093563971,
+        "teamTok": 4311817.0875,
+        "buybackTok": 3372879.282936509
       },
       {
         "label": "29Q2",
-        "validatorTok": 273387.2596590221,
-        "teamTok": 4311817.031250001,
-        "buybackTok": 3360780.039880948
+        "validatorTok": 273647.9093563971,
+        "teamTok": 4311817.0875,
+        "buybackTok": 3372879.282936509
       },
       {
         "label": "29Q3",
-        "validatorTok": 273387.2596590221,
-        "teamTok": 4311817.031250001,
-        "buybackTok": 3360780.039880948
+        "validatorTok": 273647.9093563971,
+        "teamTok": 4311817.0875,
+        "buybackTok": 3372879.282936509
       },
       {
         "label": "29Q4",
-        "validatorTok": 273387.2596590221,
-        "teamTok": 4311817.031250001,
-        "buybackTok": 3360780.039880948
+        "validatorTok": 273647.9093563971,
+        "teamTok": 4311817.0875,
+        "buybackTok": 3372879.282936509
       },
       {
         "label": "30Q1",
-        "validatorTok": 273387.2596590221,
-        "teamTok": 4311817.031250001,
-        "buybackTok": 3360780.039880948
+        "validatorTok": 273647.9093563971,
+        "teamTok": 4311817.0875,
+        "buybackTok": 3372879.282936509
       },
       {
         "label": "30Q2",
-        "validatorTok": 273387.2596590221,
-        "teamTok": 4311817.031250001,
-        "buybackTok": 3360780.039880948
+        "validatorTok": 273647.9093563971,
+        "teamTok": 4311817.0875,
+        "buybackTok": 3372879.282936509
       },
       {
         "label": "30Q3",
-        "validatorTok": 273387.2596590221,
-        "teamTok": 4311817.031250001,
-        "buybackTok": 3360780.039880948
+        "validatorTok": 273647.9093563971,
+        "teamTok": 4311817.0875,
+        "buybackTok": 3372879.282936509
       },
       {
         "label": "30Q4",
-        "validatorTok": 273387.2596590221,
-        "teamTok": 4311817.031250001,
-        "buybackTok": 3360780.039880948
+        "validatorTok": 273647.9093563971,
+        "teamTok": 4311817.0875,
+        "buybackTok": 3372879.282936509
       }
     ],
     "peak": {
       "label": "27Q1",
-      "totalTok": 24707017.103409022,
-      "vsBuyback": 7.351572197591437
+      "totalTok": 24707278.071856394,
+      "vsBuyback": 7.325277900353923
     },
     "assumptions": "情景推演非官方排期。官方对团队 233M 仅表述'主要 2027–2028 vest，部分延至 2028 后'(hyperliquid-docs)；本情景为该表述的数字直译。验证者奖励按过去12月实测速率外推。38.888% 未来排放无任何依据，不入图仅标注。"
   },
@@ -437,12 +437,12 @@
     "status": "ok",
     "protocolRevenueShareUsd": 0,
     "teamTotalTokens": 238000000,
-    "unlockedTokens": 8036425,
-    "unlockedPct": 0.03376649159663866,
-    "remainingTokens": 229963575,
-    "remainingUsd": 15186449547.637499,
-    "past12mTokens": 8036425,
-    "past12mUsd": 530713452.3625,
+    "unlockedTokens": 8036422,
+    "unlockedPct": 0.03376647899159664,
+    "remainingTokens": 229963578,
+    "remainingUsd": 15658105044.231,
+    "past12mTokens": 8036422,
+    "past12mUsd": 547195955.769,
     "next12mTokens": 0,
     "next12mUsd": 0,
     "note": "团队收益=代币增值(23.8% 创世分配)，协议收入分成为 $0；解锁洪峰 2027-2028，当前年化释放远小于届时"
@@ -451,9 +451,9 @@
     "af": {
       "sourceNote": "来源=99% 协议费自动回购；2025-12-24 后为纯销毁池，仅余少量 USDC 周转",
       "expectMaxUsdcUsd": 1000000,
-      "hypeTokens": 50445259.13473923,
-      "hypeCostUsd": 1535076035.4572892,
-      "usdcUsd": 9624.42937526
+      "hypeTokens": 50593329.27473923,
+      "hypeCostUsd": 1545148524.4392195,
+      "usdcUsd": 8523.51015647
     },
     "foundation": {
       "sourceNote": "来源=创世 6% 预算(60M)+0.3% grants；流出=生态 grants、事件补偿(JELLY 非标记地址用户)、运营，无公开报表",
@@ -466,12 +466,12 @@
         "address": "0xd57ecca444a9acb7208d286be439de12dd09de5d",
         "kind": "创世 6% 预算(60M)+质押收益；流出=动用预算(grants/补偿/运营)=运营性抛压前瞻",
         "spotTok": 4.4e-7,
-        "stakedTok": 60758139.96273325,
-        "totalTok": 60758139.962733686,
-        "totalUsd": 4012376425.9289885,
-        "deltaTok": 25376.863002866507,
-        "deltaUsd": 1675849.9674147998,
-        "prevDate": "2026-12-14",
+        "stakedTok": 60783466.48066301,
+        "totalTok": 60783466.48066345,
+        "totalUsd": 4138715840.935134,
+        "deltaTok": 25326.517929762602,
+        "deltaUsd": 1724469.9425785707,
+        "prevDate": "2026-12-21",
         "error": null
       },
       {
@@ -479,12 +479,12 @@
         "address": "0x43e9abea1910387c4292bca4b94de81462f8a251",
         "kind": "团队锁仓+未来分配托管(=供应构成'其他非流通'残差)；流出=解锁转出，实时互核 emissions 数据集",
         "spotTok": 0.00327328,
-        "stakedTok": 238672148.12703907,
-        "totalTok": 238672148.13031235,
-        "totalUsd": 15761550654.303633,
-        "deltaTok": 100022.7853179574,
-        "deltaUsd": 6605354.70821993,
-        "prevDate": "2026-12-14",
+        "stakedTok": 238771935.075768,
+        "totalTok": 238771935.07904127,
+        "totalUsd": 16257861673.56438,
+        "deltaTok": 99786.94872891903,
+        "deltaUsd": 6794443.445477732,
+        "prevDate": "2026-12-21",
         "error": null
       }
     ],
@@ -556,66 +556,66 @@
       "38.888% 未来排放无时间表，供给端最大悬顶"
     ],
     "unstaking": {
-      "next7dTokens": 1712821.38403079,
-      "next7dUsd": 113112154.96931733,
-      "next24hTokens": 411730.20693669,
-      "wallets": 645,
-      "top5Share": 0.7654854708104232,
-      "shareOfStaked": 0.0039050136440183817,
+      "next7dTokens": 2120669.8482394572,
+      "next7dUsd": 144395349.63170052,
+      "next24hTokens": 780309.34212438,
+      "wallets": 541,
+      "top5Share": 0.5614980806634524,
+      "shareOfStaked": 0.0048381811096065335,
       "note": "解押≠必卖，但出冷却期的币是短期可流通增量；高集中度=单一地址可制造冲击"
     },
     "hlp": {
-      "tvl": 134996626.984999,
-      "apr": 0.08446270039969869,
-      "pnlDay": 321764.865935,
-      "pnlMonth": 818220.771403,
-      "pnlAllTime": 141864318.604999,
+      "tvl": 140116707.135587,
+      "apr": 0.07699746384786987,
+      "pnlDay": 21405.474934,
+      "pnlMonth": 815906.182001,
+      "pnlAllTime": 142011786.235587,
       "note": "HLP=用户资金池(做市+清算兜底)，非协议金库；累计 PnL 为正=清算兜底业务整体盈利"
     },
     "validators": {
       "count": 35,
       "active": 27,
-      "totalStakedTokens": 438621101.0182907,
-      "top5Share": 0.5268719381827116,
+      "totalStakedTokens": 438319649.5122361,
+      "top5Share": 0.5264988415481116,
       "note": "质押含基金会等非流通地址委托(质押量可大于流通量)；top5>50% = 共识由头部把持"
     }
   },
   "valuation": {
-    "priceUsd": 66.0385,
-    "circOfficial": 300477027.02592283,
-    "mcapOfficial": 19843052149.251404,
-    "fdv": 66038500000,
-    "mcapCoinGecko": 15536431198,
-    "annualHoldersRevenueUsd": 928556365.966292,
-    "annualFeesUsd": 1417591513.8333333,
-    "pe": 21.369787421145887,
-    "peTrailing1y": 27.283688348718446,
-    "buybackYield": 0.046795037325007616,
+    "priceUsd": 68.0895,
+    "circOfficial": 300385114.665893,
+    "mcapOfficial": 20453072265.043324,
+    "fdv": 68089500000,
+    "mcapCoinGecko": 16013163399,
+    "annualHoldersRevenueUsd": 923461946.6403562,
+    "annualFeesUsd": 1348543429.6666665,
+    "pe": 22.148256719677057,
+    "peTrailing1y": 27.842028394365375,
+    "buybackYield": 0.045150280342902804,
     "totalHolderReturn": {
-      "buybackAnnualUsd": 928556365.966292,
-      "burnAnnualUsd": 102671352.28065276,
+      "buybackAnnualUsd": 923461946.6403562,
+      "burnAnnualUsd": 109662685.64759517,
       "burnBasis": "实测差分(91天窗)",
-      "annualUsd": 1031227718.2469448,
-      "yieldRate": 0.0519692086928194
+      "annualUsd": 1033124632.2879514,
+      "yieldRate": 0.05051195335840481
     },
-    "psFdv": 46.58499952600885,
+    "psFdv": 50.49114363104375,
     "netDeflation": {
-      "removeAnnualTokens": 14997839.78944653,
+      "removeAnnualTokens": 15102083.895308629,
       "onchainBasis": "measured",
       "isLowerBound": false,
       "unlockBasis": "全量排放:验证者官方futureEmissions周差分+其他类别DL过去12m",
-      "unlockAnnualTokens": 17822728.214143515,
-      "scheduledUnlock12mTokens": 25590.429255394265,
-      "netTokens": -2824888.424696984,
-      "rateOfCirc": -0.009401345762294414,
-      "actualNetTokens": -3592437.8971002223,
-      "actualRateOfCirc": -0.011955782219551495,
-      "actualWindowDays": 165,
+      "unlockAnnualTokens": 17844325.123171203,
+      "scheduledUnlock12mTokens": 25581.54539496638,
+      "netTokens": -2742241.227862574,
+      "rateOfCirc": -0.009129084944547486,
+      "actualNetTokens": -3251469.8433176763,
+      "actualRateOfCirc": -0.01082433744073558,
+      "actualWindowDays": 172,
       "actualBasis": "实际：官方流通 2026-07-09 至今差分年化",
       "forwardBasis": "前瞻：销毁年化 − 官方验证者排放年化 − 其他类别排期/外推解锁",
       "overhangNote": "验证者排放已用官方futureEmissions(全量排放口径)；团队 2027-28 解锁洪峰仍是额外上行风险，届时净通胀加剧"
     },
-    "yearsToZeroFootnote": 66.5785549812409,
+    "yearsToZeroFootnote": 66.1168588321881,
     "note": "PE=流通市值(官方口径)/年化holdersRevenue；holdersRevenue=进AF回购部分，是Hyperliquid持币人价值捕获的真实现金流"
   },
   "charts": {
@@ -1035,6 +1035,10 @@
       [
         1797811200,
         22179987
+      ],
+      [
+        1798416000,
+        19931629
       ]
     ],
     "hrevWeekly": [
@@ -1453,6 +1457,10 @@
       [
         1797811200,
         16648791
+      ],
+      [
+        1798416000,
+        14734010
       ]
     ],
     "buybackWeekly": [
@@ -1551,6 +1559,10 @@
       [
         1797856212,
         11716749.147058846
+      ],
+      [
+        1798461016,
+        10072422.365380222
       ]
     ],
     "spotVolWeekly": [
@@ -2025,6 +2037,10 @@
       [
         1797811200,
         814015113
+      ],
+      [
+        1798416000,
+        694785959
       ]
     ],
     "srcWeekly": [
@@ -2651,6 +2667,12 @@
         21605461,
         410229,
         164297
+      ],
+      [
+        1798416000,
+        19050858,
+        448611,
+        432160
       ]
     ],
     "dstWeekly": [
@@ -3277,6 +3299,12 @@
         16648791,
         5363026.393939394,
         168169.60606060605
+      ],
+      [
+        1798416000,
+        14734010,
+        5048790.6161616165,
+        148828.38383838383
       ]
     ],
     "hypurrCumFees": [
@@ -3701,8 +3729,12 @@
         1596062234.664898
       ],
       [
-        1797855697,
-        1603160441.679911
+        1798069326,
+        1608208559.918036
+      ],
+      [
+        1798459911,
+        1613777659.676223
       ]
     ],
     "hlpPnl": [
@@ -4123,8 +4155,12 @@
         141379687.669441
       ],
       [
-        1797856201,
-        141864318.604999
+        1798015250,
+        141906732.937751
+      ],
+      [
+        1798461004,
+        142011786.235587
       ]
     ],
     "hlpAccountValue": [
@@ -4545,8 +4581,12 @@
         139958973.289441
       ],
       [
-        1797856201,
-        134996626.984999
+        1798015250,
+        136450179.987751
+      ],
+      [
+        1798461004,
+        140116707.135587
       ]
     ],
     "unlockCumulative": {
@@ -4785,207 +4825,211 @@
         ],
         [
           1767916800,
-          1125760
+          1125757
         ],
         [
           1768521600,
-          1125760
+          1125757
         ],
         [
           1769126400,
-          1125760
+          1125757
         ],
         [
           1769731200,
-          1125760
+          1125757
         ],
         [
           1770336000,
-          1266093
+          1266090
         ],
         [
           1770940800,
-          1266093
+          1266090
         ],
         [
           1771545600,
-          1266093
+          1266090
         ],
         [
           1772150400,
-          1266093
+          1266090
         ],
         [
           1772755200,
-          1266093
+          1266090
         ],
         [
           1773360000,
-          1439310
+          1439307
         ],
         [
           1773964800,
-          1439310
+          1439307
         ],
         [
           1774569600,
-          1439310
+          1439307
         ],
         [
           1775174400,
-          1439310
+          1439307
         ],
         [
           1775779200,
-          1772645
+          1772642
         ],
         [
           1776384000,
-          1772645
+          1772642
         ],
         [
           1776988800,
-          1772645
+          1772642
         ],
         [
           1777593600,
-          1772645
+          1772642
         ],
         [
           1778198400,
-          2194524
+          2194521
         ],
         [
           1778803200,
-          2194524
+          2194521
         ],
         [
           1779408000,
-          2194524
+          2194521
         ],
         [
           1780012800,
-          2194524
+          2194521
         ],
         [
           1780617600,
-          2194524
+          2194521
         ],
         [
           1781222400,
-          2728276
+          2728273
         ],
         [
           1781827200,
-          2728276
+          2728273
         ],
         [
           1782432000,
-          2728276
+          2728273
         ],
         [
           1783036800,
-          2728276
+          2728273
         ],
         [
           1783641600,
-          3180276
+          3180273
         ],
         [
           1784246400,
-          3180276
+          3180273
         ],
         [
           1784851200,
-          3180276
+          3180273
         ],
         [
           1785456000,
-          3180276
+          3180273
         ],
         [
           1786060800,
-          3613300
+          3613297
         ],
         [
           1786665600,
-          3613300
+          3613297
         ],
         [
           1787270400,
-          3613300
+          3613297
         ],
         [
           1787875200,
-          3613300
+          3613297
         ],
         [
           1788480000,
-          3613300
+          3613297
         ],
         [
           1789084800,
-          4046719
+          4046716
         ],
         [
           1789689600,
-          4046719
+          4046716
         ],
         [
           1790294400,
-          4046719
+          4046716
         ],
         [
           1790899200,
-          4046719
+          4046716
         ],
         [
           1791504000,
-          7796719
+          7796716
         ],
         [
           1792108800,
-          7796719
+          7796716
         ],
         [
           1792713600,
-          7796719
+          7796716
         ],
         [
           1793318400,
-          7796719
+          7796716
         ],
         [
           1793923200,
-          7976425
+          7976422
         ],
         [
           1794528000,
-          7976425
+          7976422
         ],
         [
           1795132800,
-          7976425
+          7976422
         ],
         [
           1795737600,
-          7976425
+          7976422
         ],
         [
           1796342400,
-          7976425
+          7976422
         ],
         [
           1796947200,
-          8036425
+          8036422
         ],
         [
           1797552000,
-          8036425
+          8036422
         ],
         [
-          1797897600,
-          8036425
+          1798156800,
+          8036422
+        ],
+        [
+          1798502400,
+          8036422
         ]
       ],
       "Validator Rewards": [
@@ -5422,31 +5466,35 @@
           9937460.299363282
         ],
         [
-          1797897600,
-          10039614.178942159
+          1798156800,
+          10116322.816046668
+        ],
+        [
+          1798502400,
+          10218638.786035318
         ]
       ]
     },
     "composition": [
       {
         "label": "流通",
-        "tokens": 300477027.02592283
+        "tokens": 300385114.665893
       },
       {
         "label": "AF 持仓(视同销毁)",
-        "tokens": 50445259.13473923
+        "tokens": 50593329.27473923
       },
       {
         "label": "链上已销毁",
-        "tokens": 1465498.9784917831
+        "tokens": 1497651.0220179558
       },
       {
         "label": "未来排放(未排期)",
-        "tokens": 408938389.88799536
+        "tokens": 408750293.11577016
       },
       {
         "label": "HyperLabs 托管池(团队锁仓+未来分配)",
-        "tokens": 238673824.9728508
+        "tokens": 238773611.92157954
       }
     ],
     "holdersSeries": [
@@ -6365,6 +6413,10 @@
       [
         1797856212,
         274855
+      ],
+      [
+        1798461016,
+        275858
       ]
     ],
     "etfWeekly": [
@@ -6478,10 +6530,10 @@
     {
       "metric": "价格",
       "sourceA": "CoinGecko",
-      "valueA": 66.03,
+      "valueA": 68.15,
       "sourceB": "DefiLlama",
-      "valueB": 66.01317979999999,
-      "deviation": 0.00025476817546334437,
+      "valueB": 68.13711194000001,
+      "deviation": 0.00018913101637473202,
       "thresholdPct": 1,
       "signFlip": false,
       "status": "ok",
@@ -6490,10 +6542,10 @@
     {
       "metric": "价格(官方)",
       "sourceA": "官方 midPx",
-      "valueA": 66.0385,
+      "valueA": 68.0895,
       "sourceB": "CoinGecko",
-      "valueB": 66.03,
-      "deviation": 0.00012872108034842454,
+      "valueB": 68.15,
+      "deviation": 0.0008881418384536738,
       "thresholdPct": 1,
       "signFlip": false,
       "status": "ok",
@@ -6502,10 +6554,10 @@
     {
       "metric": "累计手续费",
       "sourceA": "DefiLlama可用日序累计",
-      "valueA": 1869009796.6900005,
+      "valueA": 1888941425.6900005,
       "sourceB": "Hypurrscan",
-      "valueB": 1603160441.679911,
-      "deviation": 0.1531315210713278,
+      "valueB": 1613777659.676223,
+      "deviation": 0.15711437846292947,
       "thresholdPct": 20,
       "signFlip": false,
       "status": "ok",
@@ -6514,10 +6566,10 @@
     {
       "metric": "总供应量(扣AF恒等)",
       "sourceA": "官方 totalSupply−AF",
-      "valueA": 948089241.8867689,
+      "valueA": 947909019.7032428,
       "sourceB": "CoinGecko total",
-      "valueB": 948091348.5215992,
-      "deviation": 0.00000222197700038976,
+      "valueB": 947914434.0367252,
+      "deviation": 0.000005711854098759678,
       "thresholdPct": 1,
       "signFlip": false,
       "status": "ok",
@@ -6526,10 +6578,10 @@
     {
       "metric": "现货24h量",
       "sourceA": "DefiLlama",
-      "valueA": 80678892,
+      "valueA": 68525514,
       "sourceB": "官方 spotCtx",
-      "valueB": 105843167.37892236,
-      "deviation": 0.2698262657265729,
+      "valueB": 100948336.06187187,
+      "deviation": 0.38262920267681266,
       "thresholdPct": 60,
       "signFlip": false,
       "status": "ok",
@@ -6538,10 +6590,10 @@
     {
       "metric": "全平台24h成交量",
       "sourceA": "官方 globalStats",
-      "valueA": 6465747352.142423,
+      "valueA": 6186399089.026353,
       "sourceB": "逐dex求和(主+HIP3+spot)",
-      "valueB": 6466480831.427556,
-      "deviation": 0.00011343432465338432,
+      "valueB": 6165433860.33863,
+      "deviation": 0.0033946749075490046,
       "thresholdPct": 5,
       "signFlip": false,
       "status": "ok",
@@ -6618,7 +6670,7 @@
   "checks": [
     {
       "level": "OK",
-      "msg": "解押队列 7 天到期占质押 0.39%（<1%，常态）"
+      "msg": "解押队列 7 天到期占质押 0.48%（<1%，常态）"
     },
     {
       "level": "OK",
@@ -6626,27 +6678,27 @@
     },
     {
       "level": "OK",
-      "msg": "链上真实销毁 1,465,499 HYPE（<1% 供给，与机制预期一致）"
+      "msg": "链上真实销毁 1,497,651 HYPE（<1% 供给，与机制预期一致）"
     },
     {
       "level": "OK",
-      "msg": "AF USDC 周转余额 $9,624（<$1M，自动回购机制在跑）"
+      "msg": "AF USDC 周转余额 $8,524（<$1M，自动回购机制在跑）"
     },
     {
       "level": "OK",
-      "msg": "质押 43.9% 总供给（区间 10–80%）；验证者 35 个，top5 占 52.7%"
+      "msg": "质押 43.8% 总供给（区间 10–80%）；验证者 35 个，top5 占 52.6%"
     },
     {
       "level": "OK",
-      "msg": "HLP APR 8.45% 在合理区间(-50%–100%)"
+      "msg": "HLP APR 7.70% 在合理区间(-50%–100%)"
     },
     {
       "level": "OK",
-      "msg": "Hyper Foundation 金库 持仓 60.76M HYPE，自 2026-12-14 变动 +25.4K（阈值内）"
+      "msg": "Hyper Foundation 金库 持仓 60.78M HYPE，自 2026-12-21 变动 +25.3K（阈值内）"
     },
     {
       "level": "OK",
-      "msg": "HyperLabs 团队托管池 持仓 238.67M HYPE，自 2026-12-14 变动 +100.0K（阈值内）"
+      "msg": "HyperLabs 团队托管池 持仓 238.77M HYPE，自 2026-12-21 变动 +99.8K（阈值内）"
     },
     {
       "level": "OK",
@@ -6654,35 +6706,43 @@
     },
     {
       "level": "OK",
-      "msg": "供应构成恒等式闭合：非流通残差 238.7M（=HyperLabs 托管池，已链上验证；基金会 60M 在官方流通口径内）"
+      "msg": "供应构成恒等式闭合：非流通残差 238.8M（=HyperLabs 托管池，已链上验证；基金会 60M 在官方流通口径内）"
+    },
+    {
+      "level": "WARN",
+      "msg": "手续费(DefiLlama) 末尾 1 天为占位值（远低于前 7 日中位数）已剔除，汇总值已按 2026-12-27 重算 —— 若协议真实停摆也会走到这里，需人工确认"
     },
     {
       "level": "OK",
-      "msg": "手续费(DefiLlama) 序列新鲜：末点 2026-12-20（滞后 1 天）"
+      "msg": "手续费(DefiLlama) 序列新鲜：末点 2026-12-27（滞后 1 天）"
+    },
+    {
+      "level": "WARN",
+      "msg": "holdersRevenue(DefiLlama) 末尾 1 天为占位值（远低于前 7 日中位数）已剔除，汇总值已按 2026-12-27 重算 —— 若协议真实停摆也会走到这里，需人工确认"
     },
     {
       "level": "OK",
-      "msg": "holdersRevenue(DefiLlama) 序列新鲜：末点 2026-12-20（滞后 1 天）"
+      "msg": "holdersRevenue(DefiLlama) 序列新鲜：末点 2026-12-27（滞后 1 天）"
     },
     {
       "level": "OK",
-      "msg": "现货量(DefiLlama) 序列新鲜：末点 2026-12-20（滞后 1 天）"
+      "msg": "现货量(DefiLlama) 序列新鲜：末点 2026-12-27（滞后 1 天）"
     },
     {
       "level": "OK",
-      "msg": "perp手续费(DefiLlama) 序列新鲜：末点 2026-12-20（滞后 1 天）"
+      "msg": "perp手续费(DefiLlama) 序列新鲜：末点 2026-12-27（滞后 1 天）"
     },
     {
       "level": "OK",
-      "msg": "自建归档覆盖 165 天（全平台量周窗口需≥7天、月≥30、年≥365；不足处面板标\"积累中\"）"
+      "msg": "自建归档覆盖 172 天（全平台量周窗口需≥7天、月≥30、年≥365；不足处面板标\"积累中\"）"
     },
     {
       "level": "OK",
-      "msg": "价格 双源一致（偏差 0.03%，CoinGecko vs DefiLlama）"
+      "msg": "价格 双源一致（偏差 0.02%，CoinGecko vs DefiLlama）"
     },
     {
       "level": "OK",
-      "msg": "价格(官方) 双源一致（偏差 0.01%，官方 midPx vs CoinGecko）"
+      "msg": "价格(官方) 双源一致（偏差 0.09%，官方 midPx vs CoinGecko）"
     },
     {
       "level": "OK",
@@ -6690,31 +6750,31 @@
     },
     {
       "level": "OK",
-      "msg": "现货24h量 量级互核一致（偏差 26.98%，DefiLlama vs 官方 spotCtx）"
+      "msg": "现货24h量 量级互核一致（偏差 38.26%，DefiLlama vs 官方 spotCtx）"
     },
     {
       "level": "OK",
-      "msg": "全平台24h成交量 双源一致（偏差 0.01%，官方 globalStats vs 逐dex求和(主+HIP3+spot)）"
-    },
-    {
-      "level": "OK",
-      "code": "fee-state-consistency",
-      "msg": "收入来源拆分闭合：perp 96.6% + spot 2.6% + 长尾 0.8%（同截止日30天）"
+      "msg": "全平台24h成交量 双源一致（偏差 0.34%，官方 globalStats vs 逐dex求和(主+HIP3+spot)）"
     },
     {
       "level": "OK",
       "code": "fee-state-consistency",
-      "msg": "holdersRevenue/fees = 76.0%（同截止日30天；区间50–100%；超范围须核实费用分配）"
+      "msg": "收入来源拆分闭合：perp 96.4% + spot 2.6% + 长尾 1.0%（同截止日30天）"
     },
     {
       "level": "OK",
       "code": "fee-state-consistency",
-      "msg": "累计手续费 量级互核通过（可用日序累计 vs Hypurrscan；偏差15.31%；起点不同，非精确同窗核对）"
+      "msg": "holdersRevenue/fees = 75.6%（同截止日30天；区间50–100%；超范围须核实费用分配）"
+    },
+    {
+      "level": "OK",
+      "code": "fee-state-consistency",
+      "msg": "累计手续费 量级互核通过（可用日序累计 vs Hypurrscan；偏差15.71%；起点不同，非精确同窗核对）"
     }
   ],
   "feeStateAudit": {
-    "reportSec": 1797856212,
-    "coveredThrough": "2026-12-20",
+    "reportSec": 1798461016,
+    "coveredThrough": "2026-12-27",
     "issues": []
   }
 }
